@@ -1,12 +1,12 @@
 TRICKS = ("impersonation", "fear", "urgency", "isolation", "secret", "transfer", "install", "profit")
 
 NAMES = {
-    "impersonation": "przedstawia się jako bank, policja lub ktoś bliski",
+    "impersonation": "podaje się za kogoś",
     "fear": "straszy",
     "urgency": "pogania",
     "isolation": "odcina od pomocy",
-    "secret": "chce kodu, hasła lub danych karty",
+    "secret": "chce kodu lub hasła",
     "transfer": "chce pieniędzy",
-    "install": "każe zainstalować program lub otworzyć link",
-    "profit": "obiecuje łatwy zysk",
+    "install": "każe coś zainstalować",
+    "profit": "kusi łatwym zyskiem",
 }

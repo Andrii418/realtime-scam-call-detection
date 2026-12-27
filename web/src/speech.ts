@@ -2,7 +2,8 @@ import { createModel, type KaldiRecognizer, type Model } from "vosk-browser";
 
 export interface Ears {
   partial: (text: string) => void;
-  sentence: (text: string) => void;
+  sentence: (text: string, from: number, to: number) => void;
+  sound: (loudness: number, seconds: number) => void;
 }
 
 let loading: Promise<Model> | undefined;
@@ -15,15 +16,19 @@ export function loadSpeech(): Promise<Model> {
 async function attach(context: AudioContext, source: AudioNode, ears: Ears): Promise<KaldiRecognizer> {
   const model = await loadSpeech();
   const recogniser = new model.KaldiRecognizer(context.sampleRate);
+  recogniser.setWords(true);
   recogniser.on("partialresult", (message) => {
     if (message.event === "partialresult") ears.partial(message.result.partial);
   });
   recogniser.on("result", (message) => {
-    if (message.event === "result" && message.result.text) ears.sentence(message.result.text);
+    if (message.event !== "result" || !message.result.text) return;
+    const { text, result: words } = message.result;
+    ears.sentence(text, words[0].start, words[words.length - 1].end);
   });
   await context.audioWorklet.addModule("/pcm.js");
   const tap = new AudioWorkletNode(context, "tap", { channelCount: 1, channelCountMode: "explicit" });
   tap.port.onmessage = ({ data }: MessageEvent<Float32Array>) => {
+    ears.sound(Math.sqrt(data.reduce((sum, sample) => sum + sample * sample, 0) / data.length), data.length / context.sampleRate);
     recogniser.acceptWaveformFloat(data, context.sampleRate);
   };
   source.connect(tap).connect(context.destination);

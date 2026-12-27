@@ -62,6 +62,21 @@ def voice_and_hear(name: str, calls: list[tuple[int, dict]]) -> dict[str, list[s
     return heard
 
 
+def outline(sound: np.ndarray, points: int = 64) -> list[int]:
+    loudness = [float(np.sqrt(np.mean(part**2))) for part in np.array_split(sound, points)]
+    return [round(100 * value / max(loudness)) for value in loudness]
+
+
+def list_samples(calls: list[dict]) -> None:
+    listed = []
+    for call in calls:
+        sound, rate = soundfile.read(ROOT / "web" / "public" / "calls" / f"{call['id']}.mp3")
+        about = {"seconds": round(len(sound) / rate, 1), "outline": outline(sound)}
+        listed.append({"id": call["id"], "name": call["name"], **about})
+    shown = ",\n".join(f"  {json.dumps(call, ensure_ascii=False)}" for call in listed)
+    (ROOT / "web" / "src" / "calls.json").write_text(f"[\n{shown}\n]\n", encoding="utf-8")
+
+
 def main() -> None:
     options = argparse.ArgumentParser()
     options.add_argument("calls", choices=("samples", "long", "exam"))
@@ -76,9 +91,7 @@ def main() -> None:
     target = BUILD / "calls" / f"{chosen.calls}.json"
     target.write_text(json.dumps(heard, ensure_ascii=False, indent=2), encoding="utf-8")
     if chosen.calls == "samples":
-        listed = [{"id": call["id"], "name": call["name"]} for call in calls]
-        shown = ROOT / "web" / "src" / "calls.json"
-        shown.write_text(json.dumps(listed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        list_samples(calls)
     print(f"{len(heard)} calls recorded and heard")
 
 

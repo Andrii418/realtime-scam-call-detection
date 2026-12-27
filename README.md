@@ -2,9 +2,15 @@
 
 **Listens to a phone call and warns, while it is still going on, that the caller may be a scammer.**
 
-Put the phone on loudspeaker next to a laptop and open the page. Ringtrue writes the conversation down, marks the
-sentences in which a known manipulation appears and shows one of three states: *Spokojnie* (calm), *Uważaj* (be
-careful), *Rozłącz się* (hang up). It works in Polish.
+![The start page, a warning, an alarm and the summary after a call](docs/ringtrue.png)
+
+Put the phone on loudspeaker next to a laptop and open the page. Ringtrue writes the conversation down and shows one of
+three states, large enough to read from across the room: *Spokojnie* (calm), *Uważaj* (be careful), *Rozłącz się* (hang
+up). It works in Polish.
+
+The voice draws a mountain horizon as the call goes on, and the colour of the sky is the state. When a call becomes
+suspicious, the sentences that gave the caller away are highlighted and named on the horizon like peaks on a panorama.
+After the call, a summary shows which techniques were used, in which sentences, and what to do next.
 
 Everything runs in the browser. The sound and the text of the call never leave the computer and are not stored.
 
@@ -80,4 +86,5 @@ recognition makes mistakes, and an unusual scam can go unnoticed.
 
 ## Licenses
 
-The models that Ringtrue builds on and the changes made to them are listed in [`licenses`](licenses/README.md).
+The models and typefaces that Ringtrue builds on, and the changes made to the models, are listed in
+[`licenses`](licenses/README.md).

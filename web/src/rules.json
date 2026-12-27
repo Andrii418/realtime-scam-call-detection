@@ -2,7 +2,7 @@
   "tricks": [
     {
       "id": "impersonation",
-      "name": "przedstawia się jako bank, policja lub ktoś bliski",
+      "name": "podaje się za kogoś",
       "weight": 1
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "id": "secret",
-      "name": "chce kodu, hasła lub danych karty",
+      "name": "chce kodu lub hasła",
       "weight": 4
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "id": "install",
-      "name": "każe zainstalować program lub otworzyć link",
+      "name": "każe coś zainstalować",
       "weight": 3
     },
     {
       "id": "profit",
-      "name": "obiecuje łatwy zysk",
+      "name": "kusi łatwym zyskiem",
       "weight": 2
     }
   ],

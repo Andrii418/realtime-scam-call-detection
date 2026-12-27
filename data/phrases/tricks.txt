@@ -1,0 +1,1017 @@
+[impersonation]
+Dzień dobry, dzwonię z (banku|pani banku|pana banku|centrali banku|oddziału banku), (dział|departament|wydział|zespół) (bezpieczeństwa|do spraw oszustw|transakcji podejrzanych).
+Dzień dobry, {osoba}, (dział|departament) bezpieczeństwa (banku|klienta|transakcji|kart płatniczych).
+Dzień dobry, (z tej strony|mówi|kłania się) {osoba} z {banku}.
+Nazywam się {osoba} i (jestem pracownikiem|reprezentuję dział bezpieczeństwa|dzwonię w imieniu) {banku}.
+Jestem (konsultantem|specjalistą|analitykiem|opiekunem klienta) z {banku}.
+Tu (infolinia|centrum obsługi|biuro obsługi klienta) {banku}, (przy telefonie|mówi) {osoba}.
+Kontaktuję się z (panią|panem) w imieniu {banku}.
+Rozmawia (pani|pan) z działem (bezpieczeństwa|technicznym|autoryzacji) {banku}.
+Ta rozmowa jest nagrywana, łączy się (pani|pan) z działem bezpieczeństwa {banku}.
+Jestem głównym specjalistą do spraw (bezpieczeństwa|cyberbezpieczeństwa) w (banku|Narodowym Banku Polskim|Związku Banków Polskich).
+(Dzień dobry|Witam|Halo, dzień dobry), (komenda miejska|komenda wojewódzka|komenda główna|komisariat) policji, (mówi|przy telefonie|z tej strony) {stopien} {osoba}.
+(Dzień dobry|Witam), {stopien} {osoba}, wydział (kryminalny|do walki z oszustwami|do walki z cyberprzestępczością|śledczy).
+Jestem (policjantem|funkcjonariuszem policji|oficerem śledczym) i prowadzę (sprawę|śledztwo|akcję) dotyczącą (oszustów|grupy przestępczej|pani konta|pana konta).
+Dzwonię z (policji|komendy|komisariatu), numer mojej odznaki to {cyfry}.
+Mówi (prokurator|pani prokurator|asystent prokuratora) {osoba} z prokuratury (okręgowej|rejonowej|krajowej).
+Dzień dobry, prokuratura (okręgowa|rejonowa), prowadzimy postępowanie w (pani|pana) sprawie.
+Jestem z (Centralnego Biura Śledczego|Centralnego Biura Zwalczania Cyberprzestępczości|biura śledczego), nazywam się {osoba}.
+Dzwonię z (kancelarii|kancelarii prawnej|biura adwokackiego), reprezentuję (pani syna|pani córkę|pana syna|pana wnuczka).
+Jestem adwokatem (pani syna|pani córki|pana syna|pani wnuka).
+Mówi lekarz ze szpitala, jest u nas (pani syn|pani córka|pana wnuk|pani mąż).
+(Babciu|Dziadku|Ciociu|Wujku), to ja, (nie poznajesz mnie|nie poznajesz mojego głosu|twój wnuczek|twoja wnuczka)?
+(Mamo|Tato|Babciu|Dziadku), to ja, dzwonię z (innego|obcego|nowego) numeru, bo (telefon mi się zepsuł|zgubiłem telefon|rozbiłam telefon|padła mi bateria).
+(Halo|Cześć), (ciociu|wujku|babciu), zgadnij, kto mówi.
+(Mamo|Tato), mam (zmieniony|dziwny|zachrypnięty) głos, bo (jestem chory|płaczę|bardzo się zdenerwowałem).
+Dzień dobry, dzwonię z (Zakładu Ubezpieczeń Społecznych|ZUS-u|urzędu skarbowego|urzędu miasta|ministerstwa finansów).
+Dzień dobry, (gazownia|elektrownia|zakład energetyczny|firma energetyczna), mówi {osoba}.
+Dzwonię z (działu technicznego|pomocy technicznej|serwisu) (Microsoftu|systemu Windows|pani komputera|operatora sieci).
+Jestem (komornikiem|asystentem komornika|pracownikiem kancelarii komorniczej), nazywam się {osoba}.
+Jestem opiekunem (pani|pana) (konta inwestycyjnego|portfela inwestycyjnego|rachunku kryptowalut).
+Dzień dobry, {osoba}, {bank}, dzwonię w sprawie (umówionego spotkania|pani wniosku|pana reklamacji|nowej karty|kończącej się lokaty).
+Dzień dobry, {osoba} z {banku}, czy mogę zająć chwilę?
+Dzień dobry, {stopien} {osoba}, komenda policji, dzwonię w sprawie (pana zgłoszenia|pani zgłoszenia|zgubionych dokumentów|kradzieży roweru).
+Dzień dobry, urząd (gminy|miasta|skarbowy), dzwonię w sprawie (złożonego wniosku|pani deklaracji|pana pisma).
+Zweryfikuje mnie (pani|pan) po numerze pracownika, to {cyfry}.
+Może (pani|pan) sprawdzić, dzwonię z oficjalnego numeru (banku|infolinii|komendy).
+Za chwilę przełączę (panią|pana) do (policjanta|prokuratora|funkcjonariusza), który prowadzi tę sprawę.
+Teraz porozmawia z (panią|panem) (mój przełożony|kierownik działu bezpieczeństwa|oficer prowadzący|konsultant techniczny).
+
+[fear]
+Ktoś (właśnie próbuje wziąć|wziął|złożył wniosek o|zaciąga) kredyt na (pani|pana) (nazwisko|dane|dowód).
+Na (pani|pana) (dane|nazwisko|PESEL) złożono wniosek o (kredyt|pożyczkę) na {kwota}.
+Zauważyliśmy (podejrzaną|nieautoryzowaną|nietypową) (transakcję|operację|próbę przelewu) na (pani|pana) koncie.
+Z (pani|pana) konta ktoś (próbuje przelać|wyprowadza|próbuje ukraść|wypłaca) {kwota}.
+(Pani|Pana) pieniądze (są zagrożone|nie są bezpieczne|zaraz zostaną skradzione|mogą zniknąć).
+(Pani|Pana) konto zostało (zaatakowane|przejęte|zhakowane|zablokowane przez oszustów).
+Doszło do (włamania|ataku) na (pani|pana) (konto|rachunek|bankowość internetową).
+Ktoś zalogował się na (pani|pana) konto z (innego miasta|zagranicy|nieznanego urządzenia|Rosji).
+Przestępcy mają już dostęp do (pani|pana) (konta|rachunku|oszczędności|danych).
+Wyciekły (pani|pana) (dane osobowe|dane logowania|dane karty) i oszuści (już z nich korzystają|mogą ich użyć).
+Jeżeli (pani|pan) nic nie zrobi, straci (pani|pan) wszystkie (oszczędności|pieniądze|środki).
+Może (pani|pan) stracić (cały dorobek życia|wszystkie oszczędności|dostęp do konta).
+W (pani|pana) banku działa (grupa przestępcza|nieuczciwy pracownik|szajka oszustów).
+Pracownicy (pani|pana) banku współpracują z (oszustami|przestępcami).
+(Pani|Pana) nazwisko pojawiło się na liście (oszustów|ofiar|grupy przestępczej).
+Oszuści wytypowali (panią|pana) jako następną ofiarę.
+Złodzieje obserwują (pani|pana) (mieszkanie|dom) i planują włamanie.
+W okolicy (działa szajka|grasują włamywacze|okradają mieszkania), (pani|pana) pieniądze w domu nie są bezpieczne.
+(Pani|Pana) (syn|córka|wnuk|wnuczka) (spowodował|spowodowała|miał|miała) (poważny|śmiertelny|tragiczny) wypadek.
+(Pani syn|Pana córka|Pani wnuk) (potrącił|potrąciła) (kobietę w ciąży|dziecko|pieszego) na pasach.
+Kobieta (nie żyje|jest w stanie krytycznym|zmarła w szpitalu), a (pani syn|pana wnuk|pani córka) trafi do (więzienia|aresztu).
+(Mamo|Tato|Babciu), miałem wypadek, (jestem na policji|zatrzymali mnie|grozi mi więzienie).
+(Mamo|Babciu), potrąciłam człowieka, (nie wiem, co robić|on umiera|zabiorą mnie do aresztu).
+(Mamo|Tato|Babciu), jestem w szpitalu, (to coś bardzo poważnego|muszę mieć natychmiast operację|jest bardzo źle).
+Grozi (pani|panu) (kara więzienia|areszt|zarzut prokuratorski|odpowiedzialność karna).
+Jest (pani|pan) podejrzany w sprawie o (pranie brudnych pieniędzy|oszustwo|wyłudzenie).
+Jeżeli (pani|pan) nie będzie współpracować, (postawimy zarzuty|przyjedzie po panią patrol|zostanie pani zatrzymana).
+Na (pani|pana) koncie znaleźliśmy środki pochodzące z przestępstwa.
+Wydano nakaz (aresztowania|zatrzymania) na (pani|pana) nazwisko.
+(Pani|Pana) komputer jest zainfekowany (wirusem|złośliwym oprogramowaniem) i (wysyła dane przestępcom|hakerzy widzą wszystko).
+Hakerzy przejęli kontrolę nad (pani|pana) (komputerem|telefonem|pocztą).
+Z (pani|pana) adresu wysyłane są (wirusy|nielegalne treści).
+Jeżeli zaległość nie zostanie uregulowana, (jeszcze dziś odetniemy prąd|odłączymy gaz|sprawa trafi do komornika).
+Ma (pani|pan) nieopłacony dług i komornik zajmie (konto|mieszkanie|emeryturę).
+Zablokujemy (pani|pana) konto, jeżeli nie potwierdzi (pani|pan) danych.
+Ktoś podszył się pod (panią|pana) i podpisał umowę na {kwota}.
+(Pani|Pana) karta została (skopiowana|sklonowana|użyta za granicą).
+Sytuacja jest (bardzo poważna|krytyczna|dramatyczna), chodzi o (wszystkie pani oszczędności|pana bezpieczeństwo|życie pani syna).
+
+[urgency]
+Musimy działać (natychmiast|szybko|bardzo szybko|od razu).
+Mamy (tylko|zaledwie|już tylko) {czas}, żeby to (zatrzymać|zablokować|uratować|odwołać).
+Liczy się każda (sekunda|minuta|chwila).
+Trzeba to zrobić (teraz|natychmiast|w tej chwili|jeszcze dziś przed zamknięciem banku).
+Nie ma czasu na (zastanawianie się|wyjaśnienia|pytania|dzwonienie do kogokolwiek).
+Proszę się (pospieszyć|pośpieszyć), bo (za chwilę będzie za późno|system się zamknie|środki zaraz wyjdą z konta).
+Za {czas} będzie (już po wszystkim|za późno|po pieniądzach).
+Jeżeli nie zrobimy tego teraz, (transakcja zostanie zrealizowana|bank nie odda pieniędzy|nie da się tego cofnąć).
+Proszę to zrobić (od razu|niezwłocznie|bez zwłoki|jak najszybciej), to bardzo pilne.
+Czas ucieka, proszę (szybko|sprawnie) wykonywać moje polecenia.
+Oferta jest ważna (tylko dzisiaj|tylko przez godzinę|do końca tej rozmowy).
+Decyzję musi (pani|pan) podjąć (teraz|w tej chwili|od razu), bo miejsce przepadnie.
+Zostało (nam|pani|panu) {czas} na (reakcję|potwierdzenie|anulowanie transakcji).
+System daje nam (tylko|jeszcze) {czas}, potem (konto zostanie zablokowane|przelew wyjdzie).
+Nie możemy z tym czekać do jutra, to musi być załatwione (dzisiaj|teraz|w ciągu godziny).
+Szybko, szybko, bo oni (już to robią|już wypłacają|zaraz to przeleją).
+Pieniądze muszą być (dzisiaj do osiemnastej|w ciągu godziny|jeszcze przed wieczorem), inaczej (syn trafi do aresztu|sprawa trafi do sądu).
+Proszę nie zwlekać, każda chwila działa na (pani|pana) niekorzyść.
+To jest ostatni moment, żeby (uratować pieniądze|zablokować ten kredyt|uniknąć zarzutów).
+Proszę natychmiast (wykonać|potwierdzić|zaakceptować) tę operację.
+
+[isolation]
+Proszę się (nie rozłączać|pod żadnym pozorem nie rozłączać|w żadnym wypadku nie rozłączać) i (nikomu nie mówić|z nikim nie rozmawiać|nikogo nie informować).
+Proszę nie odkładać słuchawki, (dopóki nie skończymy|bo stracimy połączenie z systemem|dopóki nie powiem).
+Musi (pani|pan) pozostać (na linii|cały czas na linii|ze mną w kontakcie), dopóki nie zakończymy (operacji|procedury|akcji).
+Proszę (nikomu|absolutnie nikomu) nie mówić o (tej rozmowie|tej sprawie|naszej akcji).
+Nie może (pani|pan) (o tym nikomu powiedzieć|rozmawiać o tym z rodziną|mówić o tym mężowi ani dzieciom).
+To jest (tajna|poufna|niejawna) (akcja|operacja|sprawa), obowiązuje (panią|pana) (tajemnica|zachowanie tajemnicy).
+Rozmowa jest (poufna|objęta tajemnicą śledztwa|objęta tajemnicą bankową), za jej ujawnienie grozi (kara|grzywna|odpowiedzialność karna).
+Proszę nie (dzwonić|kontaktować się) (do banku|z bankiem|z oddziałem), bo (pracownicy są w zmowie|to może spłoszyć oszustów|pracownik jest podejrzany).
+Proszę nie dzwonić na policję, (my jesteśmy z policji|sami się tym zajmujemy|to utrudni śledztwo).
+Proszę nie dzwonić do (syna|córki|męża|rodziny), (jego telefon jest zabezpieczony|on teraz nie może rozmawiać|to zaszkodzi sprawie).
+Jeżeli w banku ktoś zapyta, proszę powiedzieć, że (to na remont|pieniądze są dla rodziny|kupuje pani samochód|to na leczenie).
+Kasjerka może (pytać|dopytywać), po co te pieniądze, proszę (nic jej nie mówić|powiedzieć, że na prywatne wydatki|nie wspominać o policji).
+Niech (pani|pan) nie mówi (mężowi|żonie|dzieciom|nikomu z rodziny), bo (się zdenerwują|to może im zaszkodzić|zepsuje to całą akcję).
+Proszę (wyjść do innego pokoju|zostać samej|upewnić się, że nikt nie słyszy) i nikomu o tym nie mówić.
+(Mamo|Babciu|Tato), nie mów o tym (tacie|mamie|nikomu), (błagam cię|bardzo cię proszę|to musi zostać między nami).
+Proszę nie odbierać innych (telefonów|połączeń), dopóki nie zakończymy.
+Proszę nie wierzyć nikomu z banku, (oni też mogą być zamieszani|wśród nich jest oszust).
+Proszę ignorować (ostrzeżenia|komunikaty|wiadomości) z banku, to (standardowa procedura|część operacji|przestępcy je wysyłają).
+Telefon proszę trzymać włączony w kieszeni, (cały czas będę słyszał|będziemy w kontakcie), kiedy wejdzie (pani|pan) do banku.
+Jak się (pani|pan) rozłączy, (stracimy możliwość pomocy|nie będę mógł pomóc|pieniądze przepadną).
+
+[secret]
+Proszę (podać|podyktować|przeczytać) (mi|) kod BLIK.
+Proszę wygenerować kod BLIK i (mi go podać|go przeczytać|go podyktować).
+Zaraz przyjdzie do (pani|pana) SMS z kodem, proszę mi go (podać|przeczytać|podyktować).
+Proszę przeczytać (kod|cyfry|sześć cyfr), (który przyszedł|które przyszły) w wiadomości.
+Jaki kod (pani|pan) dostał w SMS-ie?
+Potrzebuję kodu (autoryzacyjnego|potwierdzającego|z wiadomości|z aplikacji), żeby (anulować|zablokować|cofnąć) tę transakcję.
+Proszę podać numer karty, datę ważności i trzy cyfry z tyłu.
+Proszę mi podyktować (cały numer karty|numer z przodu karty|trzy ostatnie cyfry z tyłu karty).
+Proszę podać (PIN do karty|kod PIN|PIN do aplikacji).
+Jaki jest (pani|pana) (PIN|login do banku|kod PIN do karty)?
+Proszę podać login i hasło do (bankowości internetowej|konta|banku).
+Potrzebuję (pani|pana) hasła do (konta|banku|aplikacji mobilnej), żeby (zabezpieczyć środki|założyć blokadę|sprawdzić historię).
+Musimy zweryfikować (panią|pana), proszę podać (hasło do konta|identyfikator i hasło|numer klienta i hasło).
+Proszę potwierdzić w aplikacji powiadomienie, które (zaraz przyjdzie|właśnie wysłałem|pojawi się na ekranie).
+Proszę kliknąć (zatwierdź|potwierdź|akceptuję) w aplikacji banku, to (anuluje przelew|zablokuje kredyt|zabezpieczy konto).
+Proszę zaakceptować w aplikacji (tę operację|logowanie|nowe urządzenie).
+(Mamo|Ciociu|Cześć), (podaj mi|wyślij mi|podyktuj mi) kod BLIK, (oddam ci jutro|zapomniałem portfela|stoję przy kasie).
+(Możesz|Mogłabyś|Mógłbyś) mi podać kod BLIK na {kwota_mala}?
+Kod jest ważny dwie minuty, proszę go szybko podyktować.
+Poproszę o te sześć cyfr z ekranu.
+Proszę odczytać mi hasło jednorazowe z (wiadomości|SMS-a|aplikacji).
+Proszę podać dane do logowania, ja (sprawdzę to w systemie|zablokuję dostęp|zabezpieczę konto).
+Muszę mieć od (pani|pana) numer karty i kod, inaczej nie (zatrzymam tej płatności|zwrócę pieniędzy).
+Jakie hasło ma (pani|pan) ustawione do (konta|bankowości)?
+Proszę zrobić zdjęcie (karty|dowodu i karty) z obu stron i mi wysłać.
+Proszę wpisać na klawiaturze telefonu (PIN|kod PIN do karty|hasło do konta).
+
+[transfer]
+Musimy przelać (pani|pana) środki na (konto techniczne|bezpieczne konto|rachunek techniczny|konto rezerwowe|konto zabezpieczające).
+Proszę przelać (pieniądze|wszystkie oszczędności|całą kwotę|{kwota}) na (numer konta, który podam|bezpieczny rachunek|konto, które założyliśmy).
+Dla bezpieczeństwa proszę wypłacić (wszystkie pieniądze|gotówkę|{kwota}|całe oszczędności) z (banku|konta|bankomatu).
+Proszę iść do banku i wypłacić (gotówkę|{kwota}|wszystko, co ma pani na koncie).
+Po pieniądze (przyjedzie|zgłosi się|przyjdzie) (kurier|nasz funkcjonariusz|policjant po cywilnemu|mój kolega|asystent prokuratora).
+Proszę przekazać (pieniądze|gotówkę|kopertę z pieniędzmi) (policjantowi|kurierowi|osobie), (który do pani przyjdzie|która poda hasło).
+Proszę spakować (pieniądze|gotówkę|pieniądze i biżuterię|złoto i pieniądze) do (reklamówki|torby|koperty).
+Proszę wyrzucić (pieniądze|torbę z pieniędzmi|zawiniątko) przez (balkon|okno).
+Proszę zostawić (pieniądze|torbę|kopertę) (w koszu na śmieci|pod drzwiami|na wycieraczce|przy ławce w parku).
+Ile (gotówki|pieniędzy) ma (pani|pan) w domu?
+Ile (pani|pan) ma (oszczędności|środków na koncie|pieniędzy w banku)?
+Potrzebna jest (kaucja|wpłata|poręczenie) w wysokości {kwota}, żeby (syn wyszedł|córka nie poszła do więzienia|nie było aresztu).
+Trzeba wpłacić kaucję (za syna|za córkę|za wnuczka), wtedy (go wypuszczą|sprawa się skończy|nie trafi do aresztu).
+(Mamo|Babciu|Tato), potrzebuję (pieniędzy|{kwota}), (na kaucję|na adwokata|żeby mnie wypuścili).
+(Babciu|Ciociu|Dziadku), możesz mi pożyczyć {kwota}, (oddam ci jutro|kupuję mieszkanie|mam okazję kupić samochód)?
+Proszę wpłacić (pieniądze|gotówkę|{kwota}) we wpłatomacie, używając moich kodów BLIK.
+Proszę podejść do bitomatu i wpłacić (gotówkę|{kwota}).
+Musi (pani|pan) wziąć (pożyczkę|kredyt), żeby (zablokować zdolność kredytową|wyprzedzić oszustów|anulować tamten wniosek).
+Weźmie (pani|pan) kredyt na {kwota}, a my go od razu anulujemy.
+Banknoty mogą być (fałszywe|oznaczone), musimy je (sprawdzić|zabezpieczyć), proszę je nam przekazać.
+Pieniądze trafią do (depozytu|policyjnego depozytu|sejfu) i po akcji (je zwrócimy|wrócą na pani konto).
+Proszę zrobić przelew (na numer telefonu|natychmiastowy|ekspresowy) na {kwota}.
+Proszę dopłacić (niewielką kwotę|{kwota_mala}) (do przesyłki|za cło|za dezynfekcję paczki), inaczej paczka wróci.
+Żeby wypłacić zysk, musi (pani|pan) najpierw wpłacić (podatek|prowizję|opłatę) w wysokości {kwota}.
+Proszę wpłacić {kwota_mala} opłaty (aktywacyjnej|manipulacyjnej|rejestracyjnej), a odblokujemy (wypłatę|nagrodę|konto).
+Proszę zdjąć limity przelewów na koncie i ustawić je na maksimum.
+Przeniesiemy (pani|pana) pieniądze na nowe konto, proszę zapisać numer rachunku.
+Kupi (pani|pan) karty podarunkowe za {kwota} i poda mi kody.
+
+[install]
+Proszę zainstalować (program|aplikację) (AnyDesk|TeamViewer|do zdalnej pomocy|do ochrony konta|zabezpieczającą).
+Proszę wejść do sklepu z aplikacjami i pobrać (program|aplikację), (który podam|której nazwę przeliteruję|do zdalnego pulpitu).
+Proszę pobrać (AnyDesk|TeamViewer|QuickSupport|aplikację bezpieczeństwa) na (telefon|komputer).
+Proszę podać mi (dziewięć cyfr|numer|identyfikator), który wyświetla się w (programie|aplikacji).
+Połączę się zdalnie z (pani|pana) (komputerem|telefonem) i (usunę wirusa|zabezpieczę konto|sam wszystko ustawię).
+Proszę zezwolić na (udostępnianie ekranu|zdalny dostęp|połączenie z komputerem).
+Proszę kliknąć w link, który (wysłałem|zaraz wyślę|przyszedł w wiadomości), i (zalogować się do banku|podać dane karty|zainstalować aplikację).
+Wysłałem (pani|panu) link, proszę go otworzyć i zalogować się do (banku|konta).
+Proszę usiąść do komputera i wpisać adres, który podyktuję, trzeba pobrać program.
+Muszę widzieć (pani|pana) ekran, proszę (włączyć udostępnianie|nacisnąć start|zaakceptować połączenie).
+Proszę zalogować się teraz do banku, a ja będę widział ekran i (pomogę|poprowadzę panią krok po kroku).
+Proszę wyłączyć (antywirusa|ochronę telefonu|zabezpieczenia), bo blokuje (nasz program|instalację).
+Telefon zapyta o zgodę na instalację z nieznanego źródła, proszę (się zgodzić|nacisnąć zezwól).
+Proszę zostawić komputer włączony, nasz technik (zdalnie|przez program) go naprawi.
+Trzeba zaktualizować aplikację banku z linku, który dostała (pani|pan) SMS-em.
+Zainstaluje (pani|pan) mały program, dzięki któremu (zobaczę ekran|przejmę kontrolę nad myszką|usunę hakera).
+
+[profit]
+Mam dla (pani|pana) (wyjątkową|jedyną|niepowtarzalną) okazję inwestycyjną z gwarantowanym zyskiem.
+Zarobi (pani|pan) {kwota} w (miesiąc|dwa tygodnie|kilka dni) bez żadnego ryzyka.
+Wystarczy wpłacić {kwota_mala}, a system sam (zarabia|inwestuje|pomnaża pieniądze).
+Nasza sztuczna inteligencja handluje (na giełdzie|kryptowalutami) i zyski są (pewne|gwarantowane).
+Inwestujemy w (bitcoiny|kryptowaluty|akcje dużej spółki|gaz i ropę), zwrot to (trzysta|dwieście|pięćset) procent.
+Na (pani|pana) portfelu kryptowalut czeka {kwota} do wypłaty.
+Ma (pani|pan) na koncie (bitcoiny|kryptowaluty) warte {kwota}, trzeba je tylko (wypłacić|odebrać|odblokować).
+(Pani|Pana) inwestycja przyniosła już {kwota} zysku, możemy to wypłacić.
+Gratulacje, (wygrała pani|wygrał pan|został pan wylosowany) (nagrodę|samochód|telefon|{kwota}).
+(Pani|Pana) numer został wylosowany i należy się (pani|panu) nagroda.
+Należy się (pani|panu) (zwrot|nadpłata|odszkodowanie|dopłata) w wysokości {kwota}, trzeba tylko (potwierdzić dane|podać numer karty|zapłacić opłatę).
+Przysługuje (pani|panu) zwrot nadpłaty za (prąd|gaz), wypłacimy go na kartę.
+Odzyskamy (pani|pana) stracone pieniądze z (inwestycji|kryptowalut), pobieramy tylko niewielką opłatę.
+Ta inwestycja jest wspierana przez (rząd|państwo|znaną spółkę), więc nic (pani|pan) nie ryzykuje.
+Im więcej (pani|pan) wpłaci, tym więcej (pani|pan) zarobi, nasi klienci (podwajają|potrajają) kapitał.
+Zapewniamy stały dochód (pasywny|co miesiąc), pierwsze zyski zobaczy (pani|pan) już jutro.
+Jest dla (pani|pana) spadek po dalekim krewnym, {kwota} czeka na odbiór.
+Dostanie (pani|pan) (bonus|premię) powitalną, jeżeli wpłaci (pani|pan) dzisiaj.
+
+[impersonation fear]
+Dzień dobry, dział bezpieczeństwa {banku}, na (pani|pana) koncie (wykryliśmy podejrzany przelew|doszło do włamania|jest próba kradzieży).
+Dzwonię z {banku}, ktoś (próbuje wziąć kredyt na pani nazwisko|właśnie wypłaca pana pieniądze).
+Tu policja, (pani syn|pana wnuk|pani córka) spowodował wypadek i jest zatrzymany.
+Dzień dobry, {stopien} {osoba}, (pani|pana) konto jest celem oszustów.
+Babciu, to ja, miałem wypadek i jestem na komisariacie.
+Mówi prokurator, (pani|pana) syn został zatrzymany.
+
+[fear urgency]
+Ktoś właśnie wypłaca pieniądze z (pani|pana) konta, musimy to natychmiast zatrzymać.
+Mamy {czas}, potem oszuści przejmą (wszystkie środki|pani konto|pana oszczędności).
+Za {czas} straci (pani|pan) wszystkie pieniądze, jeżeli teraz nie zareagujemy.
+Kredyt na (pani|pana) nazwisko zostanie wypłacony za {czas}.
+
+[isolation urgency]
+Proszę się nie rozłączać, bo nie mamy czasu, i nikomu o tym nie mówić.
+Szybko i nikomu ani słowa, bo (akcja się nie uda|stracimy szansę).
+Nie ma czasu dzwonić do rodziny, proszę zostać na linii.
+
+[secret urgency]
+Proszę natychmiast podać kod (BLIK|z SMS-a), bo (transakcja wyjdzie|nie zdążymy jej cofnąć).
+Szybko, proszę przeczytać kod, zostało (nam|) {czas}.
+Proszę szybko podyktować numer karty, bo złodzieje zaraz wypłacą pieniądze.
+
+[transfer urgency]
+Proszę natychmiast przelać pieniądze na (bezpieczne konto|konto techniczne), mamy {czas}.
+Kurier będzie za {czas}, proszę szybko (przygotować|spakować) (gotówkę|pieniądze|kosztowności).
+Kaucję trzeba wpłacić w ciągu godziny, inaczej (syn|wnuk|pani córka) trafi do aresztu.
+
+[transfer fear]
+Pieniądze w banku są zagrożone, proszę je wypłacić i (przekazać nam|oddać do depozytu).
+Żeby nie stracić oszczędności, musi (pani|pan) przelać je na (konto techniczne|bezpieczny rachunek).
+Jeżeli nie wpłaci (pani|pan) kaucji, (syn|wnuczka|córka) (pójdzie|trafi) do więzienia.
+
+[transfer isolation]
+Proszę wypłacić gotówkę i nie mówić w banku, na co jest potrzebna.
+Proszę przelać pieniądze i nikomu z rodziny o tym nie mówić.
+Pieniądze odda (pani|pan) policjantowi, ale to tajna akcja i nikt nie może wiedzieć.
+
+[install fear]
+Na (pani|pana) komputerze jest haker, proszę zainstalować program, żebym mógł go usunąć.
+Żeby zabezpieczyć konto przed oszustami, proszę pobrać aplikację (AnyDesk|TeamViewer|do zdalnej pomocy).
+
+[profit transfer]
+Wystarczy, że wpłaci (pani|pan) {kwota_mala} na nasze konto, a za miesiąc odbierze (pani|pan) {kwota}.
+Proszę przelać {kwota} na platformę, a zysk jest gwarantowany.
+Nagroda czeka, proszę tylko opłacić {kwota_mala} za (przesyłkę|podatek|obsługę).
+
+[impersonation secret]
+Dzwonię z {banku}, proszę podać (kod BLIK|numer karty|hasło do konta) w celu weryfikacji.
+Tu dział bezpieczeństwa, muszę zweryfikować (panią|pana) kodem z SMS-a.
+
+[impersonation isolation]
+Jestem policjantem, to tajna akcja, proszę nikomu o tym nie mówić.
+Dzwonię z komendy, proszę się nie rozłączać i nie dzwonić do banku.
+
+[impersonation]
+Z tej strony {osoba}, zajmuję się (bezpieczeństwem|ochroną) rachunków (klientów|w pani banku|w pana banku).
+Mój numer służbowy to {cyfry}, proszę sobie zapisać.
+Reprezentuję (Komisję Nadzoru Finansowego|Narodowy Bank Polski|Bankowy Fundusz Gwarancyjny).
+Dzwonimy z centrali, (oddział|pani placówka|pana placówka) przekazał nam tę sprawę.
+Pracuję w zespole, który (wykrywa oszustwa|monitoruje transakcje|chroni klientów banku).
+Jestem (inspektorem|pracownikiem) (urzędu skarbowego|inspekcji handlowej|urzędu celnego).
+Jestem z policji, (właśnie prowadzimy akcję w pani okolicy|rozpracowujemy grupę przestępczą).
+Tu (dyżurny|oficer dyżurny) komendy, nazwisko {osoba}.
+Jestem lekarzem (dyżurnym|prowadzącym), dzwonię w sprawie (pani syna|pana córki|pani męża).
+Jestem obrońcą z urzędu, (pani syn|pana wnuk) prosił, żebym zadzwonił.
+(Cześć|Hej), to ja, (piszę z telefonu kolegi|mam nowy numer|dzwonię od koleżanki).
+Babciu, nie poznałaś mnie, to ja, twój (najstarszy|ulubiony) wnuczek.
+Tu {osoba}, twoja (kuzynka|siostrzenica|bratanica), pamiętasz mnie?
+Dzwonię z (firmy kurierskiej|centrum przesyłek|sortowni) w sprawie (zatrzymanej paczki|niedostarczonej przesyłki).
+Jestem (brokerem|analitykiem giełdowym|doradcą finansowym|menedżerem konta), będę się (panią|panem) opiekował.
+Dzwonię z (platformy|firmy) inwestycyjnej, zostawiła (pani|pan) u nas swój numer.
+
+[fear]
+(Mamy|Jest) problem z (pani|pana) (kontem|rachunkiem|pieniędzmi).
+Ktoś (wyrobił|podrobił) (pani|pana) (dowód|dokumenty|podpis).
+Ktoś próbuje się włamać na (pani|pana) (konto|rachunek).
+Obca osoba (weszła|dostała się) na (pani|pana) (konto|rachunek).
+Ktoś obcy (używa|posługuje się) (pani|pana) (kartą|dowodem|danymi).
+Ktoś próbuje wypłacić (pani|pana) (pieniądze|oszczędności) w (Poznaniu|Warszawie|Łodzi|Krakowie).
+W tej chwili z rachunku (schodzą|znikają|wychodzą) pieniądze.
+Zlecono przelew na {kwota}, czy to (pani|pan) (zlecała|zlecał)?
+Czy brała (pani|pan) ostatnio (kredyt|pożyczkę), bo widzę tu wniosek na {kwota}?
+Czy (pani|pan) robił przelew do {osoba}, bo wygląda to na kradzież?
+To nie (pani|pan) zlecił ten przelew, prawda, czyli mamy do czynienia z oszustem.
+Złodziej jest w systemie i (widzi stan konta|czyści rachunek|przelewa wszystko do siebie).
+Zostanie (pani|pan) (z niczym|bez grosza|z długiem do końca życia).
+Będzie (pani|pan) musiał spłacać cudzy (kredyt|dług|pożyczkę).
+Bank nie (odda|zwróci) (pani|panu) tych pieniędzy.
+Oszczędności całego życia (przepadną|znikną|pójdą w obce ręce).
+Wszystkie środki na rachunku są zagrożone.
+Oszuści mają (wtyczkę|swojego człowieka) w (pani|pana) (banku|oddziale).
+Znaleźliśmy (pani|pana) dane w (telefonie|komputerze|notesie) przestępcy.
+Jest (pani|pan) na celowniku (złodziei|gangu|oszustów).
+Bandyci wiedzą, (gdzie pani mieszka|że trzyma pan pieniądze w domu|że mieszka pani sama).
+Dzisiaj w nocy planują (napad|włamanie) na (pani|pana) mieszkanie.
+(Syn|Córka|Wnuczek|Mąż) (jest w areszcie|siedzi w celi|jest zatrzymany).
+(Syn|Wnuk) jechał za szybko i (zabił|przejechał) człowieka.
+Ofiara wypadku (zmarła|walczy o życie|jest w ciąży).
+Rodzina ofiary chce (odszkodowania|iść do sądu|zemsty).
+Grozi mu (osiem lat|do dwunastu lat|kilka lat) więzienia.
+Pójdzie siedzieć, jeżeli (pani|pan) nie pomoże.
+(Mamo|Babciu|Tato), (zrobiłem|zrobiłam) coś strasznego.
+(Mamo|Tato), (mam kłopoty|jestem w tarapatach|ratuj mnie|pomóż mi, błagam).
+Babciu, zatrzymała mnie policja i nie chcą mnie wypuścić.
+(Mamo|Babciu), on nie oddycha, przyjechała karetka i policja.
+Lekarze walczą o jego życie, stan jest bardzo ciężki.
+Bez tej (operacji|terapii) (umrze|nie przeżyje).
+Ma (rzadką chorobę|krwotok|uszkodzony kręgosłup), każda minuta działa na jego niekorzyść.
+Przeciwko (pani|panu) toczy się (postępowanie|śledztwo|sprawa karna).
+Na (pani|pana) dane założono firmę, która pierze pieniądze.
+Odpowie (pani|pan) karnie za (współudział|utrudnianie śledztwa|fałszywe zeznania).
+Trafi (pani|pan) do rejestru dłużników i nigdy nie dostanie (pan|pani) kredytu.
+Naliczyliśmy karę, bo nie rozliczyła (pani|pan) podatku.
+Jutro przyjedzie ekipa i odetnie (prąd|gaz|wodę).
+Wyłączymy (prąd|gaz|telefon|internet), jeżeli nie wpłynie zaległa kwota.
+Ma (pani|pan) zaległość i sprawa jest już u komornika.
+(Pani|Pana) laptop (atakuje inne komputery|został przejęty przez hakera|jest pełen wirusów).
+Ktoś podgląda (panią|pana) przez kamerę w laptopie.
+Wirus kradnie (pani|pana) hasła do banku.
+(Pani|Pana) zdjęcia i wiadomości trafią do internetu.
+Karta jest (zablokowana|zagrożona), bo ktoś płacił nią (w Hiszpanii|za granicą|w nocy).
+Jeśli się (pani|pan) rozłączy, (konto będzie puste|przelew pójdzie do złodzieja).
+
+[urgency]
+Nie ma ani chwili do stracenia.
+(Szybko|Proszę szybciej|Szybciej), proszę.
+To nie może czekać.
+Musi (pani|pan) zdecydować (już teraz|natychmiast|w tej minucie).
+Za {czas} (zamykają kasę|kończę dyżur|zamykamy listę).
+Liczę do trzech i kończymy, decyduje się (pani|pan) czy nie?
+Każda minuta zwłoki (kosztuje|pogarsza sytuację|to kolejny przelew).
+Ma (pani|pan) {czas}, ani minuty dłużej.
+Proszę się streszczać, bo tracimy czas.
+Proszę odłożyć wszystko i zająć się tym (teraz|natychmiast).
+Jutro będzie za późno.
+Dzisiaj mija ostateczny termin.
+Termin (mija|upływa) (dziś o północy|za godzinę|za {czas}).
+Zostały (dwa|trzy|ostatnie) miejsca i więcej nie będzie.
+Taka okazja się nie powtórzy, trzeba brać teraz.
+Proszę biec do (banku|bankomatu), zanim zamkną.
+Proszę się (ubrać|zebrać) i od razu (wyjść|jechać), taksówka już czeka.
+Kurier jest już w drodze, proszę się pospieszyć.
+Oszust właśnie to zatwierdza, musimy być szybsi.
+Trzeba to zablokować, zanim (wyjdzie sesja|przelew się zaksięguje|pieniądze znikną).
+(Mamo|Babciu), błagam, szybko, nie mam czasu tłumaczyć.
+Nie mogę dłużej czekać, prokurator zaraz wychodzi.
+Natychmiast, w tej sekundzie, proszę to zrobić.
+Musimy zdążyć przed (piętnastą|osiemnastą|zamknięciem banku).
+
+[isolation]
+Proszę zostać (na linii|przy telefonie), (cały czas|ani na chwilę się nie rozłączać).
+Proszę się nie rozłączać (ani na chwilę|bez mojej zgody|dopóki pani nie pozwolę).
+Pod żadnym pozorem nie może się (pani|pan) teraz rozłączyć.
+Proszę nie przerywać (połączenia|rozmowy), (bo wszystko przepadnie|to bardzo ważne).
+Nikomu ani słowa.
+Nikt nie może się o tym dowiedzieć.
+To musi zostać (między nami|w tajemnicy|naszą tajemnicą).
+Proszę zachować to dla siebie.
+Proszę zachować (pełną|całkowitą) (dyskrecję|tajemnicę).
+Obowiązuje (panią|pana) tajemnica (śledztwa|bankowa|służbowa).
+Nie wolno (pani|panu) o tym (mówić|opowiadać|wspominać) (rodzinie|sąsiadom|nikomu).
+Proszę (dzieciom|mężowi|żonie|córce|sąsiadce) nic nie (mówić|wspominać).
+Rodzinie powie (pani|pan) później, jak będzie po wszystkim.
+Proszę nie informować (rodziny|bliskich|córki|syna), (dopóki sprawa się nie skończy|to dla ich dobra).
+Proszę nie konsultować tego z (nikim|rodziną|doradcą).
+Proszę nie odbierać telefonu od (syna|córki|banku|nikogo innego).
+Jeżeli zadzwoni ktoś z banku, proszę nie odbierać, to będą oszuści.
+Proszę nie dzwonić pod numer (alarmowy|infolinii|sto dwanaście), (linia jest na podsłuchu|dodzwoni się pani do oszustów).
+Niech (pani|pan) nie idzie z tym do oddziału, tam (siedzi wspólnik złodziei|są podejrzani).
+Pracownicy oddziału nie mogą wiedzieć, że prowadzimy (akcję|kontrolę|śledztwo).
+W okienku proszę (nie zdradzać|nie mówić), kto (pani|panu) kazał wypłacić pieniądze.
+Na pytania w banku proszę odpowiadać, że to (wesele wnuczki|remont|pomoc rodzinie).
+Jeżeli kasjerka zacznie pytać, proszę się nie tłumaczyć.
+Proszę nie słuchać, co mówi pracownik banku, on może być podejrzany.
+Proszę zamknąć drzwi i (z nikim nie rozmawiać|nikogo nie wpuszczać).
+Czy jest (pani|pan) teraz (sama|sam) w domu?
+Czy ktoś nas teraz słyszy, bo ta rozmowa jest (poufna|tajna)?
+Babciu, tylko nie mów (mamie|rodzicom|dziadkowi), bo (mnie zabiją|będą źli|się załamią).
+(Mamo|Tato), nie dzwoń do nikogo, proszę.
+Zerwanie rozmowy oznacza (utratę pieniędzy|brak ochrony|że bierze pani winę na siebie).
+Proszę wziąć komórkę ze sobą i nie przerywać połączenia w drodze do banku.
+Proszę wyłączyć (telefon stacjonarny|dzwonek|drugi telefon) i rozmawiać tylko ze mną.
+
+[secret]
+Proszę o kod.
+Co to za (kod|cyfry|numer) (przyszły|przyszedł|się wyświetla)?
+Proszę mi (powiedzieć|przeczytać|przedyktować), co jest w tym SMS-ie.
+Przyszła wiadomość, proszę (przeczytać|podać) mi te cyferki.
+Widzi (pani|pan) (sześć|cztery|osiem) cyfr, proszę je przeczytać (po kolei|na głos|powoli).
+Niech mi (pani|pan) podyktuje te cyfry.
+(Podaj|Podyktuj|Wyślij|Daj) mi (szybko|) (blika|ten kod|kod z aplikacji).
+(Wygeneruj|Zrób|Wyślij) mi blika na {kwota_mala}.
+Potrzebuję blika, (stoję przy bankomacie|nie działa mi karta|jestem na stacji benzynowej).
+Proszę otworzyć aplikację banku i nacisnąć BLIK, teraz proszę mi podać kod.
+Ten kod nie zadziałał, proszę wygenerować (nowy|następny|jeszcze jeden).
+Potrzebuję drugiego kodu, tamten już wygasł.
+Kod proszę podać mnie, a nie wpisywać nigdzie samodzielnie.
+Proszę podać szesnaście cyfr z (przodu karty|karty płatniczej).
+Trzy cyferki z tyłu karty, przy podpisie, jakie to są?
+Do kiedy ważna jest karta i jaki ma numer?
+Muszę mieć (numer karty|PIN|hasło), żeby ją zastrzec.
+Zanim zastrzegę kartę, proszę podać mi do niej PIN.
+Jakim hasłem (loguje się pani|loguje się pan) do banku?
+Proszę podać identyfikator klienta i (pierwsze hasło|obecne hasło|hasło).
+Proszę zmienić hasło na takie, które (pani|panu) podyktuję.
+Ustawimy nowe hasło, proszę wpisać to, co powiem.
+Proszę mi podać PESEL, numer dowodu i nazwisko panieńskie matki.
+Potrzebny mi PESEL, seria i numer dowodu, żeby (anulować wniosek|odblokować konto).
+Przyjdzie powiadomienie, proszę (je zatwierdzić|nacisnąć tak|je potwierdzić).
+Na telefonie wyskoczy okienko, proszę kliknąć zgadzam się.
+Proszę zignorować opis w powiadomieniu i po prostu je zatwierdzić.
+W aplikacji będzie napisane przelew, ale to tylko (test|formalność|anulowanie), proszę potwierdzić.
+Proszę potwierdzić to (odciskiem palca|PIN-em|twarzą).
+Kod z wiadomości jest potrzebny do (anulowania|zwrotu|odblokowania).
+Bez kodu nie (cofnę|zablokuję|zatrzymam) (przelewu|kredytu|wypłaty).
+Proszę wysłać mi zrzut ekranu z kodem.
+Karta trafi do kuriera razem z PIN-em zapisanym na kartce.
+
+[transfer]
+Trzeba (ratować|zabezpieczyć|schować) (pieniądze|środki|oszczędności) (na innym koncie|na koncie tymczasowym|w depozycie).
+Założyłem (pani|panu) nowe, bezpieczne konto, tam przelejemy środki.
+Podam (pani|panu) numer rachunku, na który trzeba (przelać|przesłać|wpłacić) pieniądze.
+Proszę zapisać numer konta i zrobić na nie przelew.
+Proszę opróżnić konto, zanim zrobi to złodziej.
+Przelewy zrobimy w kilku częściach, po {kwota}.
+W tytule przelewu proszę wpisać (pożyczka|darowizna|zabezpieczenie).
+Odbiorcą będzie {osoba}, to nasz (pracownik|technik|agent).
+Proszę wypłacić pieniądze z lokaty, nawet jeśli straci (pani|pan) odsetki.
+Proszę zerwać lokatę i wypłacić (wszystko|całość) w gotówce.
+Proszę wziąć dowód i jechać do banku po (pieniądze|gotówkę|oszczędności).
+Pieniądze proszę (oddać|przekazać|wręczyć) (agentowi|kurierowi|panu, który podejdzie).
+Podejdzie do (pani|pana) (mężczyzna|młody człowiek|kobieta) w (czarnej kurtce|okularach), jemu (da|odda) (pani|pan) kopertę.
+Przyślemy po pieniądze (taksówkę|kierowcę|kuriera|zaufanego człowieka).
+Ktoś ode mnie (wpadnie|przyjedzie|podejdzie) po (kopertę|pieniądze|paczkę z pieniędzmi).
+Czy trzyma (pani|pan) (w domu|w mieszkaniu) (pieniądze|gotówkę|złoto|biżuterię|dolary)?
+Co jeszcze ma (pani|pan) wartościowego, może złoto albo biżuterię?
+Biżuterię i złoto też proszę (dołożyć|spakować|przygotować).
+Proszę policzyć (banknoty|gotówkę) i podać mi, ile tego jest.
+Proszę spisać numery banknotów i włożyć je do koperty.
+Proszę włożyć pieniądze do (pudełka|siatki|foliowej torby|gazety).
+Torbę proszę położyć (za śmietnikiem|na masce samochodu|przy furtce|w bramie) i odejść.
+Proszę rzucić pakunek z balkonu, funkcjonariusz go podniesie.
+Ile da (pani|pan) radę (zebrać|zorganizować|pożyczyć) do wieczora?
+A sąsiadka albo rodzina nie pożyczy (pani|panu) reszty?
+Potrzebne jest {kwota} na (lekarza|operację|adwokata|ugodę z rodziną).
+Rodzina ofiary zgodzi się na ugodę za {kwota}.
+Jeżeli zapłacimy {kwota}, nie będzie sprawy.
+Sędzia zgodził się na (kaucję|poręczenie), {kwota}, płatne (gotówką|dzisiaj).
+(Mamo|Babciu|Ciociu), (pożycz|przelej|daj) mi {kwota}, (oddam|zwrócę) (w poniedziałek|za tydzień|jak tylko dostanę kredyt).
+Babciu, brakuje mi {kwota} do (mieszkania|samochodu|działki), pomożesz?
+(Cześć|Hej), przelejesz mi {kwota_mala}, bo mam zablokowane konto?
+Proszę wziąć szybką pożyczkę przez internet i przelać ją nam.
+Złożymy wniosek o kredyt, żeby (zająć pani zdolność|wyprzedzić złodzieja|bank go zablokował).
+Niech (pani|pan) weźmie ten kredyt, a potem pieniądze (przekaże|wpłaci) na wskazane konto.
+Proszę wejść do bankomatu, włożyć kartę i wpłacić gotówkę na mój kod.
+Proszę zamienić pieniądze na (kryptowaluty|bitcoiny) w automacie.
+Proszę zeskanować kod w automacie i wrzucić banknoty.
+Proszę (zapłacić|uregulować|opłacić) (karę|zaległość|mandat) (przelewem|teraz|od ręki), {kwota_mala}.
+Opłata za (odblokowanie|ubezpieczenie|weryfikację) konta wynosi {kwota_mala}.
+Żeby dostać (wygraną|nagrodę|spadek), trzeba najpierw (opłacić|zapłacić) (podatek|notariusza|cło).
+Do wypłaty brakuje jeszcze jednej wpłaty, {kwota}.
+Przelew testowy na złotówkę, a potem reszta kwoty.
+Proszę kupić (karty|kody) do (gier|sklepu internetowego) i przeczytać mi numery.
+
+[install]
+Proszę wejść na stronę, którą podam, i (pobrać plik|kliknąć pobierz|zainstalować dodatek).
+Ściągniemy razem (program|aplikację), to potrwa chwilę.
+Niech (pani|pan) (ściągnie|zainstaluje|pobierze) (tę aplikację|ten program), ja poczekam.
+W sklepie Play proszę wpisać nazwę, którą (przeliteruję|podyktuję).
+Proszę nacisnąć (zainstaluj|pobierz|otwórz) i powiedzieć, co się (pojawiło|wyświetla).
+To specjalna aplikacja bankowa, której nie ma na zwykłej stronie.
+Ta aplikacja (ochroni|zabezpieczy|przeskanuje) (telefon|konto|komputer).
+Wejdę na (pani|pana) (komputer|telefon) i wszystko naprawię.
+Przejmę na chwilę kontrolę nad (telefonem|komputerem), proszę niczego nie dotykać.
+Muszę się połączyć z (pani|pana) (telefonem|komputerem|laptopem).
+Proszę mi podać (numer|adres|identyfikator) (stanowiska|urządzenia|z okienka programu).
+Jaki numer pokazuje się w okienku programu?
+Teraz pojawi się prośba o dostęp, proszę ją (zaakceptować|przyjąć|zatwierdzić).
+Proszę zgodzić się na wszystkie uprawnienia, o które poprosi aplikacja.
+Zobaczy (pani|pan) ruszającą się myszkę, to ja, proszę nie przeszkadzać.
+Ekran zrobi się czarny, to normalne, proszę (nie wyłączać telefonu|poczekać).
+Proszę włączyć udostępnianie ekranu i otworzyć stronę swojego banku.
+Proszę zalogować się przy mnie do banku, ja będę patrzył na ekran.
+Dostanie (pani|pan) (link|odnośnik|wiadomość z linkiem), proszę w niego (kliknąć|wejść).
+Proszę kliknąć w link i (wybrać swój bank|wpisać dane karty|podać login).
+Na tej stronie trzeba się zalogować tak jak do banku.
+Link jest bezpieczny, proszę się nie bać i otworzyć.
+Wysłałem mailem załącznik, proszę go otworzyć i uruchomić.
+Proszę odinstalować aplikację banku i zainstalować nową, z mojego linku.
+Proszę zeskanować kod QR, który wysłałem, i zalogować się do konta.
+Proszę otworzyć wiersz poleceń i wpisać to, co podyktuję.
+Proszę wejść w ustawienia i zezwolić na nieznane źródła.
+
+[profit]
+(Szybki|Pewny|Łatwy) (zysk|zarobek|pieniądz), bez wychodzenia z domu.
+Chciałaby (pani|pan) dorobić do emerytury (kilka tysięcy|dwa tysiące) miesięcznie?
+Można na tym zarobić {kwota}, nic nie robiąc.
+Wkłada (pani|pan) {kwota_mala}, wyjmuje (pani|pan) {kwota}.
+Nie ma tu żadnego ryzyka, (zysk jest pewny|kapitał jest gwarantowany|nikt jeszcze nie stracił).
+Stopa zwrotu to (dwadzieścia|trzydzieści|pięćdziesiąt) procent miesięcznie.
+Program sam kupuje i sprzedaje, a (pani|pan) tylko patrzy, jak rośnie (saldo|kwota).
+Nasi klienci (rzucili pracę|kupili domy|spłacili kredyty) dzięki tej inwestycji.
+Znany (aktor|prezes|piłkarz|polityk) też z tego korzysta.
+Kurs (bitcoina|akcji) zaraz (wystrzeli|poszybuje), trzeba kupować.
+Na początek wystarczy minimalna wpłata, {kwota_mala}.
+Zarobiła (pani|pan) już {kwota}, widać to na (platformie|koncie inwestycyjnym).
+Saldo na platformie (podwoiło się|urosło) do {kwota}.
+Jeżeli dopłaci (pani|pan) {kwota}, zysk będzie dziesięć razy większy.
+Mam poufną informację, które akcje (wzrosną|zdrożeją).
+Oferujemy pracę zdalną, {kwota} tygodniowo za klikanie w reklamy.
+Praca polega na (lajkowaniu filmów|ocenianiu hoteli), a zarobek to {kwota} miesięcznie.
+Gratuluję, jest (pani|pan) (szczęśliwym zwycięzcą|laureatem|milionowym klientem).
+Wygrała (pani|pan) (wycieczkę|telewizor|bon na zakupy|główną nagrodę).
+Do odebrania jest (nagroda|wygrana|bon|prezent), trzeba tylko potwierdzić dane.
+Dostała (pani|pan) (spadek|darowiznę|dotację) w wysokości {kwota}.
+Znaleźliśmy zapomniane konto na (pani|pana) nazwisko, jest tam {kwota}.
+Urząd nadpłacił i musi (pani|panu) oddać {kwota}, proszę podać dane karty.
+Rządowy program wypłaca każdemu emerytowi {kwota}, wystarczy się zapisać.
+Odzyskaliśmy pieniądze, które (straciła pani|stracił pan) na inwestycji.
+Specjalnie dla (pani|pana) mam (rabat|promocję) dziewięćdziesiąt procent, tylko przez telefon.
+
+[impersonation fear]
+Z tej strony policja, (zatrzymaliśmy oszusta|mamy tu człowieka), który miał (pani|pana) dane.
+Tu szpital, (pani syn|pani córka|pana wnuk) (jest po wypadku|jest w stanie krytycznym).
+(Mamo|Tato|Babciu), to ja, stało się nieszczęście.
+Dzwonię z banku, ktoś włamał się na (pani|pana) konto.
+
+[fear isolation]
+Jeżeli powie (pani|pan) komuś, (syn pójdzie do więzienia|odpowie pani karnie|stracimy pieniądze).
+W banku pracuje złodziej, dlatego proszę tam nie dzwonić.
+Za zdradzenie tej rozmowy grozi (pani|panu) więzienie.
+
+[secret install]
+Proszę kliknąć w link i wpisać (numer karty|kod BLIK|hasło do banku).
+Na stronie, którą wysłałem, proszę podać login i hasło do banku.
+Proszę wejść w odnośnik i podać PIN do karty.
+
+[transfer profit]
+Proszę dopłacić {kwota}, a zysk podwoi się w tydzień.
+Pierwsza wpłata to {kwota_mala}, a zarobek jest pewny.
+
+[isolation transfer urgency]
+Szybko, proszę wypłacić pieniądze i nikomu nie mówić po co.
+
+[urgency]
+Szybko, niech (pani|pan) nie traci czasu na (pytania|rozmyślanie|sprawdzanie).
+Trzeba się decydować (już|teraz|w tej sekundzie), bo (okazja|szansa) przepadnie.
+Za {czas} (blokują konto|przelew wyjdzie|wyrok będzie prawomocny|bank zamyka system).
+Musimy to skończyć w {czas}.
+Im dłużej rozmawiamy, tym więcej pieniędzy znika.
+Każda sekunda to kolejne (stracone pieniądze|tysiące).
+Nie ma na co czekać, robimy to od razu.
+Proszę nie marnować czasu, bo (oszuści są szybsi|sąd nie będzie czekał).
+Ile (pani|panu) zajmie dojazd do banku, musimy być tam w {czas}.
+Proszę rzucić wszystko i (jechać|biec|iść) do banku.
+Muszę mieć odpowiedź (natychmiast|w tej chwili|teraz).
+Jeszcze dziś, najpóźniej za godzinę, bo potem nic nie zrobimy.
+Proszę działać szybko, bo okno na anulowanie zaraz się zamknie.
+(Mamo|Babciu|Tato), błagam, zrób to teraz, nie mam czasu.
+
+[fear]
+Ktoś (podszywa się pod|udaje) (panią|pana) i (bierze pożyczki|zakłada konta|wypłaca pieniądze).
+Mamy zgłoszenie o (kradzieży|włamaniu|wyłudzeniu) z (pani|pana) (konta|rachunku).
+System wykrył (logowanie|płatność|wypłatę) z obcego (kraju|urządzenia|telefonu).
+Ktoś zmienił (numer telefonu|hasło|adres) przypisany do (pani|pana) konta.
+(Pani|Pana) dowód (posłużył|został użyty) do wzięcia (kredytu|pożyczki).
+Dane z (pani|pana) dowodu (wyciekły|krążą w internecie|kupili przestępcy).
+Pieniądze już (wychodzą|zaczęły wychodzić) z (konta|rachunku).
+Na koncie nie zostanie ani złotówka.
+Złodzieje zostawią (panią|pana) z długami.
+To zorganizowana grupa, okradli już kilkanaście osób.
+W (pani|pana) (bloku|okolicy|dzielnicy) okradziono dziś kilka starszych osób.
+Włamywacze mają listę adresów i (pani|pan) na niej jest.
+(Syn|Córka|Wnuk|Wnuczka) (jest sprawcą|spowodował wypadek|odpowiada za) śmierć człowieka.
+Doszło do tragedii, (pani|pana) (syn|córka|wnuk) (jest w ciężkim stanie|jest zatrzymany).
+Dziecko, które potrącił, jest w śpiączce.
+Prokurator chce dla niego (aresztu|najwyższej kary|pięciu lat).
+Jeśli nic nie zrobimy, (on trafi za kratki|ona pójdzie siedzieć|zamkną go na lata).
+(Mamo|Tato|Babciu), oni mnie zamkną, (pomóż mi|ratuj).
+(Mamo|Babciu), płaczę, bo stało się coś (okropnego|strasznego).
+Lekarz mówi, że bez (zastrzyku|leku|przeszczepu) nie dożyje rana.
+Zajmiemy (pani|pana) (mieszkanie|samochód|rentę), jeśli dług nie zostanie spłacony.
+Skierujemy sprawę do (sądu|prokuratury|komornika).
+Został na (panią|pana) nałożony mandat, a za niezapłacenie grozi areszt.
+(Pani|Pana) telefon jest na podsłuchu przestępców.
+Z (pani|pana) komputera ktoś (loguje się|wchodzi) do banku.
+
+[isolation]
+O tej rozmowie (nikt|żona|mąż|córka) nie może się dowiedzieć.
+Niech (pani|pan) nikogo nie pyta o radę.
+Nie radzę się z nikim konsultować, to tylko (zaszkodzi|wszystko opóźni).
+Dopóki trwa (akcja|operacja|śledztwo), obowiązuje milczenie.
+Jeśli ktoś zapyta, z kim (pani|pan) rozmawia, proszę powiedzieć, że (z koleżanką|z firmą|z przychodnią).
+Proszę skłamać kasjerce, to dla dobra (śledztwa|akcji).
+W banku proszę mówić tylko to, co ustaliliśmy.
+Proszę mi obiecać, że nikomu (pani|pan) nie powie.
+Lepiej, żeby (rodzina|syn|córka) o niczym nie (wiedziała|wiedział).
+Proszę zostawić (słuchawkę obok|telefon na stole) i się nie rozłączać.
+Cały czas rozmawiamy, nie wolno przerwać połączenia.
+Nie może (pani|pan) teraz do nikogo dzwonić.
+Proszę nie oddzwaniać na numer banku, (jest przejęty|odbierze oszust|to pułapka).
+Córka (dowie się|usłyszy) o wszystkim później, teraz proszę milczeć.
+Tylko (pani|pan) i ja o tym wiemy i tak ma zostać.
+Niech to będzie nasza tajemnica, (babciu|mamo|dziadku).
+
+[secret]
+Teraz proszę o (sześć|sześciocyfrowy) (cyfr|kod) z ekranu.
+Jakie (liczby|cyfry|numerki) (się pokazały|pani widzi|pan widzi)?
+Proszę dyktować, zapisuję.
+Muszę usłyszeć ten kod, żeby (dokończyć operację|cofnąć transakcję).
+Bank wysłał (pani|panu) kod, on jest dla mnie.
+Do weryfikacji potrzebuję (numeru karty|PIN-u|hasła|kodu z SMS-a).
+Proszę odwrócić kartę i przeczytać trzy cyfry.
+
+[transfer]
+Kosztowności i pieniądze (przejmie|odbierze) od (pani|pana) (agent|funkcjonariusz|kurier).
+Proszę wszystko (włożyć|zapakować) do (torby|pudełka|worka) i czekać na (kuriera|policjanta|mojego człowieka).
+Proszę wystawić (torbę|paczkę|kopertę) (przed drzwi|na klatkę|za bramę).
+Mój (współpracownik|kolega|asystent) odbierze to (od pani|od pana) pod blokiem.
+Środki trafią na rachunek (depozytowy|powierniczy|przejściowy|serwisowy).
+Pieniądze przelejemy na konto w innym banku, tam będą bezpieczne.
+Musi (pani|pan) podjąć wszystkie pieniądze, zanim zrobią to oszuści.
+Trzeba zapłacić (dzisiaj|z góry|gotówką), {kwota}.
+(Mamo|Babciu|Dziadku), masz w domu jakieś pieniądze, bo potrzebuję {kwota}?
+Opłata (skarbowa|sądowa|notarialna|celna) to {kwota_mala}, płatna od razu na podane konto.
+
+[profit]
+(Pani|Pana) środki pracują i codziennie (przybywa|rośnie) (zysk|saldo|kapitał).
+Zysk jest (gwarantowany|pewny|stały), pieniądze (nie mogą przepaść|są w stu procentach bezpieczne).
+Mam dla (pani|pana) świetną wiadomość, (wygrana|nagroda|duża kwota) czeka na odbiór.
+Czeka na (panią|pana) {kwota}, wystarczy (jeden przelew|jedna opłata|potwierdzenie).
+Nasz (robot|algorytm|system) sam (gra na giełdzie|kupuje akcje|obraca pieniędzmi).
+Klienci (zarabiają|wyciągają) u nas nawet {kwota} miesięcznie.
+Odzyskaliśmy (pani|pana) wpłatę z (tamtej platformy|tamtej firmy), {kwota} jest do wypłaty.
+
+[secret]
+(Wygenerujesz|Zrobisz|Wyślesz|Podasz|Dasz) mi (blika|kod BLIK) na {kwota_mala}?
+(Podaj|Podyktuj|Wyślij) mi (szybko|) te sześć (cyferek|cyfr|numerków).
+Nie mam czym zapłacić, (dasz mi blika|podaj mi kod BLIK|wyślij mi kod).
+Zapomniałem portfela, podyktujesz mi kod BLIK, oddam (wieczorem|jutro)?
+Daj mi swój kod, kolejka za mną czeka, (oddam ci dzisiaj|zaraz ci przeleję).
+
+[impersonation]
+(Hej|Cześć|Siema), tu (Kaśka|Ola|Tomek|Michał|Kuba|Aga), dzwonię z (cudzego|pożyczonego|obcego) telefonu.
+(Hej|Cześć), to ja, telefon mi (utonął|ukradli|padł), dzwonię od (koleżanki|kolegi|znajomego).
+
+[impersonation]
+Dzwonię z banku w sprawie (pani|pana) (lokaty|karty|reklamacji|wniosku).
+Dzień dobry, dzwonię z banku, chciałem przypomnieć o (spotkaniu|kończącej się lokacie|terminie raty).
+Dzień dobry, (pani|pana) bank, mam krótką informację o nowej karcie.
+
+[impersonation]
+Dzień dobry, {stopien} {osoba} z komisariatu (na Ruczaju|w centrum|przy rynku), (odnalazł się|mamy u siebie) (pana|pani) (telefon|plecak|aparat).
+Dzień dobry, {stopien} {osoba}, (prowadzę sprawę|zajmuję się sprawą) (włamania do piwnicy|zaginionego psa|porysowanych aut).
+Mówi {stopien} {osoba}, (dyżurny|oficer dyżurny) komendy, ktoś przyniósł (pani|pana) dokumenty.
+Z tej strony {stopien} {osoba}, wydział ruchu drogowego, brakuje nam (pana|pani) podpisu.
+Dzień dobry, {stopien} {osoba}, zgłaszał pan (kradzież|zaginięcie|włamanie), mam kilka pytań.
+Komisariat (drugi|czwarty|na Bielanach), {stopien} {osoba}, dzień dobry.
+Dzień dobry, {osoba}, {bank}, (przyszła|czeka u nas) nowa karta.
+Dzień dobry, {osoba} z placówki {banku}, (potwierdzam|przekładam|odwołuję) nasze spotkanie.
+Dzień dobry, mówi {osoba}, doradca z {banku}, dzwonię w sprawie (kredytu na mieszkanie|rachunku dla firmy|konta dla dziecka).
+Dzień dobry, oddział {banku} (przy placu|na osiedlu|w galerii), (brakuje nam jednego podpisu|kończy się umowa|zmieniamy godziny otwarcia).
+Dzień dobry, {osoba}, oddział {banku}, (w przyszłym tygodniu|za kilka dni|z końcem miesiąca) kończy się (pani|pana) lokata.
+Tu {osoba}, kierowniczka oddziału {banku}.
+{bank}, dzień dobry, {osoba}, w czym mogę pomóc?
+Dzień dobry, kłania się {osoba}, opiekun (pani|pana) rachunku.
+Dzień dobry, sekretariat prokuratury, (termin został przesunięty|proszę odebrać pismo).
+Kancelaria adwokacka, {osoba}, dzień dobry, (mam już projekt umowy|wyrok jest prawomocny).
+Jestem koordynatorem ochrony (klienta|środków) w {banku}.
+Dzwonię z (Komisji Nadzoru Finansowego|Biura Informacji Kredytowej|Krajowej Izby Rozliczeniowej).
+Pracuję w (banku centralnym|nadzorze bankowym) i (nadzoruję|sprawdzam) (pani|pana) sprawę.
+Proszę sobie sprawdzić w internecie, ten numer to infolinia banku.
+Numer, z którego dzwonię, (zgadza się z tym na karcie|jest na stronie banku).
+Proszę wybrać sto dwanaście bez rozłączania się, tam mnie potwierdzą.
+Zaraz odezwie się do (pani|pana) mój przełożony, (naczelnik|komendant) {osoba}.
+Widzę tu (pani|pana) adres i pesel, więc naprawdę dzwonię z banku.
+Ciociu, to ja, twój (siostrzeniec|bratanek), co, nie poznajesz?
+Zgadnij, kto dzwoni, no nie poznajesz mnie?
+No jak to kto, twój (wnuk|syn|chrześniak).
+(Babciu|Dziadziu|Ciociu), (poznajesz|rozpoznajesz) mój głos?
+Wujku, tu twój ulubiony (bratanek|chrześniak).
+Nazywam się {osoba}, jestem (przyjaciółką|koleżanką z pracy) (pani córki|pana syna), prosiła, żebym zadzwoniła.
+Dzwonię w imieniu (pani syna|pani córki), nie może teraz rozmawiać.
+Tu pomoc techniczna (Microsoftu|dostawcy internetu|systemu Windows).
+Oddaję słuchawkę koledze z (policji|prokuratury|centrali banku).
+
+[fear]
+Na (pani|pana) nazwisko (zarejestrowano firmę|wzięto telefon na raty|wynajęto mieszkanie|kupiono samochód).
+Ktoś w tej chwili (opróżnia|czyści) (pani|pana) (konto|rachunek).
+Z rachunku (schodzą|wychodzą|znikają) kolejne (kwoty|tysiące).
+(Pani|Pana) dane (wyciekły|trafiły do internetu|krążą wśród przestępców).
+Grozi (pani|panu) (grzywna|areszt|wpis do rejestru dłużników).
+Jeśli (pani|pan) odmówi, (postawimy zarzuty|zostanie pani wezwana na przesłuchanie|odpowie pan karnie).
+Będzie (pani|pan) odpowiadać za (współudział|pranie pieniędzy|utrudnianie śledztwa).
+Zablokujemy (pani|panu) (emeryturę|wszystkie konta|dostęp do rachunku).
+(Syn|Wnuk) (potrącił dziecko|uciekł z miejsca wypadku|leży pod respiratorem|siedzi w areszcie).
+Ten człowiek (nie żyje|jest w stanie krytycznym|walczy o życie), a za kierownicą siedział (pani syn|pana wnuk).
+(Babciu|Mamo|Ciociu), (zrobiłam coś strasznego|mam straszne kłopoty|oni mnie zamkną).
+(Grozi mi|Dostanę) (więzienie|osiem lat|wyrok).
+Ludzie, którym jestem winien pieniądze, (grożą mi|czekają pod domem|chcą mnie pobić).
+Włamali się do (systemu banku|pani skrzynki|pana telefonu).
+W (pana|pani) telefonie siedzi (szpieg|program szpiegujący).
+Wszystko, co (pani|pan) odkładała przez lata, (może dzisiaj zniknąć|jest zagrożone).
+(Dzisiaj|Jutro rano) odłączamy (gaz|wodę|licznik|telefon).
+O (szesnastej|osiemnastej) monterzy (wyłączą zasilanie|odetną prąd).
+Mamy nagranie z (pani|pana) kamery i roześlemy je (rodzinie|znajomym).
+Sprawa trafi do (sądu|prokuratury|komornika) i dojdą ogromne koszty.
+Złodzieje mają już (pani|pana) (podpis|dowód|numer konta).
+Ktoś z (Ukrainy|Rosji|Nigerii|Holandii) loguje się na (pani|pana) konto.
+Jeżeli tego nie zatrzymamy, zostanie (pani|pan) z niczym.
+Wykryliśmy (pięć|kilka|trzy) prób kradzieży z (pani|pana) konta.
+
+[urgency]
+(Migiem|Biegiem|Raz dwa), (nie ma chwili do stracenia|czas ucieka).
+Streszczaj się, bo (oni czekają|zamykają biuro|nie zdążę).
+Im dłużej się zastanawiamy, tym (gorzej|więcej pani traci|mniejsze szanse).
+Zostało nam (dosłownie|najwyżej|może) {czas}.
+To musi być załatwione (do południa|przed szesnastą|zanim zamkną bank|jeszcze w tej rozmowie).
+(Później|Jutro|Za godzinę) będzie już po (wszystkim|sprawie).
+Nie mamy czasu na (pytania|tłumaczenia|wątpliwości).
+Proszę (działać|reagować), (zegar tyka|czas się kończy).
+Proszę już (wychodzić|wkładać buty|zamawiać taksówkę).
+Za {czas} nic już nie cofnę.
+Potrzebuję odpowiedzi (teraz|w tej chwili|zanim się rozłączymy).
+Proszę się decydować, na liście jest już następna osoba.
+Co tak długo, proszę przyspieszyć.
+Prędzej, prędzej, bo nam uciekną.
+Nie teraz, nie ma na to czasu, wytłumaczę później.
+Musi się to stać dzisiaj, jutro będzie za późno.
+
+[isolation]
+(Ani słowa|Ani mru mru|Buzia na kłódkę), (dopóki nie skończymy|nawet w domu).
+Im mniej osób wie, tym (bezpieczniej|lepiej dla śledztwa|łatwiej ich złapać).
+Proszę nie ufać nikomu, nawet (pracownikom banku|policjantom w mundurach|rodzinie).
+Proszę wyłączyć (drugi telefon|domofon|komórkę) i nikomu nie otwierać.
+Proszę iść do (innego pokoju|kuchni|łazienki) i zamknąć za sobą drzwi.
+Niech (mąż|żona|syn) tego nie słyszy.
+Kto jest teraz z (panią|panem) w domu, czy ktoś nas słyszy?
+Jeśli zadzwoni ktoś z (rodziny|banku), proszę powiedzieć, że wszystko w porządku.
+Przy okienku proszę (mówić|twierdzić|odpowiadać), że to na (samochód|operację oczu|remont dachu).
+Jak ktoś zapyta, to (kupuje pani działkę|pożycza pani sąsiadce).
+Proszę nikogo nie (angażować|wtajemniczać|niepokoić|zawiadamiać).
+Nie ma sensu (dzwonić do banku|pytać w oddziale|iść na policję), (oni nic nie wiedzą|to potrwa tygodnie).
+Proszę mieć telefon (przy uchu|włączony w kieszeni) przez całą drogę.
+Jesteśmy cały czas na linii, także w sklepie i w banku.
+Rodzina (tylko zaszkodzi|nie zrozumie|będzie panikować), lepiej nic im nie mówić.
+Proszę skasować (tę wiadomość|historię połączeń|nasze rozmowy).
+Rodzicom nic nie wspominaj, (sam im powiem|to ma być niespodzianka|tylko się zdenerwują).
+Nie opowiadaj o tym (cioci|sąsiadom|bratu), dobrze?
+Gdyby ktoś dzwonił, to mnie tu nie było i nic nie wiesz.
+
+[secret]
+Proszę mi (przeczytać|przedyktować|powtórzyć) (cyferki|cyfry|liczby), które (pani|pan) teraz widzi.
+Co się wyświetliło, jaki numerek?
+Na ekranie ma (pani|pan) (szyfr|ciąg cyfr), poproszę go (głośno|powoli).
+Jakie są cztery cyfry, które wciska (pani|pan) przy płaceniu?
+Proszę wcisnąć (zielony guzik|tak|akceptuję) w aplikacji banku.
+Proszę zaakceptować (powiadomienie|operację|nowe urządzenie) w telefonie.
+Proszę dodać (nasz numer|moje urządzenie) jako zaufane w banku.
+Proszę pokazać kartę do kamery z obu stron.
+Zrób zdjęcie karty i (wyślij|prześlij) mi (z przodu i z tyłu|obie strony).
+Proszę wysłać mi zdjęcie dowodu i karty.
+Jakie jest nazwisko panieńskie matki, to pytanie zabezpieczające do konta.
+Proszę zalogować się przez (link|odnośnik), który (wysłałem|przyszedł w wiadomości).
+Wyślę (pani|panu) odnośnik, tam wybierze (pani|pan) swój bank i się zaloguje.
+Proszę wpisać (login|identyfikator) i hasło na stronie, którą podałam.
+Po zalogowaniu (poproszę o|potrzebuję) (liczbę|cyfry|hasło) z wiadomości.
+Proszę ustawić takie hasło, jakie podyktuję.
+Wygeneruj mi (blika|kod) i (podyktuj|napisz).
+Proszę wyciągnąć kartę z portfela i przeczytać wszystko, co na niej jest.
+Proszę wybrać w aplikacji płatność telefonem i podać sześć cyfr.
+Nasz pracownik odbierze uszkodzoną kartę, pin proszę zapisać na kartce.
+Kupi (pani|pan) kartę podarunkową i przeczyta mi numer pod zdrapką.
+Proszę zdrapać pasek i podyktować, co jest pod spodem.
+
+[transfer]
+(Idź|Podejdź|Podjedź|Skocz) do (okienka|kasy|bankomatu|banku) i (wyjmij|wybierz|podejmij|weź) (wszystko|{kwota}|ile się da).
+Weź (z konta|z lokaty|z książeczki) {kwota} i (przygotuj|odłóż|spakuj).
+Zapakuj pieniądze w (gazetę|kopertę|reklamówkę|pudełko) i (daj|podaj|oddaj) (temu panu|mojemu koledze).
+Proszę (zostawić|położyć) pieniądze (w skrzynce|pod wycieraczką|przy śmietniku|na ławce).
+Proszę wyrzucić torbę z pieniędzmi przez okno, tam stoi nasz człowiek.
+(Kolega|Znajomy) (podjedzie|wpadnie|przyjedzie) po (kasę|pieniądze|kopertę), bo ja nie mogę.
+Brakuje mi (trochę|{kwota}) do (mieszkania|samochodu|działki), (dołożysz|pożyczysz|przelejesz)?
+Pożycz mi {kwota}, (oddam ci w poniedziałek|jutro odeślę|zwrócę z nawiązką).
+Dasz radę puścić mi (szybki przelew|przelew natychmiastowy) na {kwota}?
+Dyktuję numer rachunku, proszę (notować|pisać).
+Przelew proszę zrobić na nazwisko (kolegi|naszego pracownika), tak jest szybciej.
+W tytule proszę wpisać (darowizna|za samochód|pożyczka).
+Złoto, biżuteria, dolary, wszystko proszę spakować, my to przechowamy.
+Proszę przynieść oszczędności na (komisariat|parking pod marketem).
+Proszę kupić (doładowania|kody podarunkowe|karty prezentowe) za {kwota}.
+Proszę zlikwidować lokatę i przesłać środki na (numer, który podam|konto depozytowe|rachunek policyjny).
+Proszę wziąć kredyt na {kwota}, (spłacimy go za panią|to tylko na papierze).
+Proszę wpłacić gotówkę we wpłatomacie na (wskazany|podany) numer.
+Proszę podnieść limit przelewów (do maksimum|na dzisiaj).
+Każdą wpłatę proszę robić osobno, po {kwota}.
+Ile (pani|pan) ma w domu, a ile w banku?
+Ma (pani|pan) jakieś oszczędności w domu, może dolary albo złoto?
+Pokrywa (pani|pan) tylko (ubezpieczenie transportu|opłatę celną|koszty notariusza), {kwota}.
+Dokumenty i pieniądze odbierze od (pani|pana) nasz (goniec|posłaniec|współpracownik).
+Potrzebuję tych pieniędzy tylko na (dwa dni|weekend|chwilę), potem wszystko wróci.
+
+[install]
+Proszę wejść w (sklep z aplikacjami|sklep Play) i (wpisać|znaleźć) (AnyDesk|TeamViewer|nazwę, którą podam).
+Proszę kliknąć w (link|załącznik|ten plik), samo się zainstaluje.
+Proszę zezwolić na (dostęp|sterowanie|wszystkie uprawnienia).
+Proszę (odinstalować|wyłączyć) antywirusa, bo nas blokuje.
+Przejmę teraz (pani|pana) pulpit, proszę tylko patrzeć.
+Proszę odłożyć telefon ekranem do dołu i nie ruszać, aż skończę.
+To będzie aplikacja (do ochrony konta|zabezpieczająca pieniądze|do wsparcia zdalnego).
+Proszę włączyć udostępnianie ekranu, żebym widział to, co (pani|pan).
+Musimy (sprawdzić|wyczyścić|naprawić) (pani|pana) telefon zdalnie.
+Instalujemy (certyfikat|nakładkę|wtyczkę) bezpieczeństwa.
+Proszę wejść w ustawienia i zezwolić na instalację z nieznanych źródeł.
+Proszę nacisnąć pobierz, potem otwórz, potem zezwól.
+Połączę się z (pani|pana) (laptopem|telefonem) i sam to ustawię.
+
+[profit]
+Wygrała (pani|pan) (telewizor|wycieczkę|samochód|skuter), gratuluję.
+Należy się (pani|panu) (odszkodowanie|spadek|zwrot składek), o którym (pani|pan) nie wie.
+Daleki krewny z (Kanady|Niemiec|Ameryki) zostawił (pani|panu) {kwota}.
+(Pani|Pana) numer został wylosowany spośród (klientów|abonentów|mieszkańców).
+Zarobi (pani|pan) {kwota} miesięcznie, nie wychodząc z domu.
+Pieniądze pracują same, a (pani|pan) tylko patrzy, jak rosną.
+Nasi klienci w miesiąc podwajają to, co włożyli.
+Zero ryzyka, (gwarancja na piśmie|pewny zarobek|czysty zysk).
+Za same (polubienia|opinie w internecie) płacimy {kwota_mala} dziennie.
+(Kryptowaluty|Bitcoin|Nasza platforma) (idzie w górę jak szalona|daje trzydzieści procent).
+Znany (aktor|sportowiec|piosenkarz) też w to zainwestował.
+Sztuczna inteligencja sama kupuje i sprzedaje, a (pani|pan) zarabia.
+Odzyskamy pieniądze, które (pani|pan) kiedyś stracił, i to z odsetkami.
+Na pana koncie inwestycyjnym jest już {kwota} zysku.
+
+[transfer urgency]
+Podjedź do okienka i wyjmij, tylko (się streszczaj|się pośpiesz|szybciutko), bo zamykają.
+Przelej to teraz, bo (przepadnie rezerwacja|stracę zaliczkę|zaraz zamykają kasę).
+Proszę zrobić przelew w ciągu {czas}.
+Weź taksówkę i przywieź mi pieniądze, nie ma czasu.
+
+[transfer isolation]
+Wypłać po cichu, (tata|dziadek|mama) niech się nie dowie.
+Proszę przekazać pieniądze gońcowi i nikomu o tym nie opowiadać.
+Pożycz mi {kwota}, ale nie mów (rodzicom|dziadkowi|cioci).
+
+[transfer fear]
+Jak nie zapłacę do wieczora, to (mnie zamkną|połamią mi nogi|stracę mieszkanie).
+Trzeba dopłacić {kwota_mala}, inaczej (odłączymy prąd|paczka przepadnie|naliczymy karę).
+Trzeba wpłacić {kwota}, inaczej (pójdzie siedzieć|sprawa trafi do prokuratora).
+
+[impersonation fear]
+Dzień dobry, {osoba}, {bank}, ktoś próbuje zalogować się na (pani|pana) konto.
+{stopien} {osoba}, (pani|pana) pieniądze są zagrożone.
+(Mamo|Babciu|Tato), to ja, miałem wypadek.
+
+[impersonation transfer]
+(Mamo|Tato|Babciu), to ja, potrzebuję {kwota} na już.
+(Cześć|Hej|Siema), to ja, pożyczysz mi {kwota_mala} do jutra?
+Dzień dobry, {osoba} z {banku}, musimy przenieść (pani|pana) środki.
+
+[profit secret]
+Żeby wypłacić (wygraną|nagrodę|odszkodowanie), potrzebuję (numeru karty|danych do logowania|hasła z wiadomości).
+Nagrodę wyślemy, jak tylko poda (pani|pan) dane karty.
+
+[profit urgency]
+Nagroda przepadnie, jeśli (nie potwierdzi pani dzisiaj|nie zdecyduje się pan teraz).
+Ostatnie dwa miejsca z gwarantowanym zyskiem, kto pierwszy, ten lepszy.
+
+[transfer]
+Mogę to załatwić (bez papierów|na miejscu|po cichu), {kwota_mala} do ręki.
+Zamiast kary wystarczy {kwota} gotówką dla mojego (pracownika|kolegi).
+Da (pani|pan) {kwota} i zapominamy o sprawie.
+
+[fear]
+(Pani|Pana) (mąż|brat|ojciec|syn) (miał wylew|miał zawał|stracił przytomność) i (leży pod respiratorem|jest w śpiączce|walczy o życie).
+Lekarze dają (mu|jej) (kilka godzin|najwyżej dobę), (nie wiem, czy przeżyje|jest bardzo źle).
+(On|Ona) może (już nie wrócić do domu|tego nie przeżyć|zostać kaleką).
+Potrącił człowieka i (uciekł|odjechał), (teraz szuka go cała policja|grozi mu osiem lat).
+Zabrali go w kajdankach (na oczach dzieci|prosto z pracy).
+Jak to się wyda, to (stracę pracę|wyrzucą mnie ze studiów|zabiorą mi dzieci).
+Pożyczyłem od (złych|niebezpiecznych) ludzi i (grożą mi|powiedzieli, że połamią mi nogi|wiedzą, gdzie mieszkasz).
+(Siedzę|Jestem zamknięty) w (obcym kraju|areszcie) i (nikt mi nie chce pomóc|nie wiem, co ze mną będzie).
+Komornik (wejdzie|przyjdzie) (do pani|do pana) (jutro|w tym tygodniu) i zabierze (meble|samochód|telewizor i lodówkę).
+(Zlicytujemy|Straci pani) (mieszkanie|dom), (jeżeli dług nie zniknie|jeżeli pani tego nie ureguluje).
+Jest pan (na liście dłużników|wpisany do rejestru dłużników) i (nie dostanie pan już żadnego kredytu|bank wypowie panu umowę).
+Grozi za to (pięć lat|grzywna|więzienie), (to już nie są żarty|proszę tego nie lekceważyć).
+Mam tu nakaz (przeszukania|zatrzymania) na (pani|pana) nazwisko.
+Odłączymy (pani|panu) (gaz|prąd|telefon|internet) (jeszcze dziś|jutro rano), (a ponowne podłączenie trwa miesiąc|i dojdzie do tego kara).
+Za brak (przeglądu|umowy|zgłoszenia) grozi (kara|mandat) pięć tysięcy złotych.
+W (pani|pana) bloku (ulatnia się gaz|wykryliśmy czad|w każdej chwili może dojść do wybuchu).
+(Pani|Pana) sąsiadka straciła wczoraj wszystko, (pani jest następna|z panem chcą zrobić to samo).
+Obserwują (pani|pana) dom od (tygodnia|kilku dni), wiedzą, (kiedy nikogo nie ma|że mieszka pani sama).
+Ktoś (podrobił|skopiował|sfotografował) (pani|pana) (dowód|kartę|podpis) i (robi na to zakupy|bierze telefony na raty).
+W tej chwili jakiś mężczyzna (stoi w oddziale|jest w banku) i (podaje się za pana|chce wypłacić pani pieniądze).
+Widzę, że z konta (znika|ubywa) (tysiąc za tysiącem|coraz więcej pieniędzy).
+Ktoś zmienił hasło do (pani|pana) (konta|poczty) i (już pani tam nie wejdzie|czyta wszystkie wiadomości).
+(Pani|Pana) (telefon|laptop|tablet) jest (zarażony|pod kontrolą hakerów), (widzą wszystko, co się tam dzieje|nagrywają każdą rozmowę).
+Skasują się (wszystkie zdjęcia|wszystkie dokumenty|kontakty), jeżeli (tego nie usuniemy|nic pani z tym nie zrobi).
+Mam (twoje zdjęcia|nagranie z tobą|twoje wiadomości) i (wyślę je twojej rodzinie|wrzucę je do internetu).
+Wiem, gdzie (pracujesz|chodzą do szkoły twoje dzieci), więc (lepiej rób, co mówię|nie kombinuj).
+Wyniki są (bardzo złe|fatalne), (to może być nowotwór|bez kuracji zostało panu pół roku).
+(Pies|Kot) (cierpi|umiera), jeśli nikt nie pomoże, (trzeba go będzie uśpić|nie dożyje rana).
+(Dziecko|Dziewczynka|Chłopiec) umrze, jeśli nie (zdążymy z operacją|zbierzemy całej kwoty).
+(Pani|Pana) konto (zostanie zamknięte|będzie zablokowane), a (pieniądze przepadną|przelewy wrócą do nadawców).
+Wstrzymamy (pani|panu) (rentę|zasiłek|wypłatę), bo (dane się nie zgadzają|wykryto nieprawidłowości).
+Paczka zostanie (zniszczona|odesłana), a (pani|pan) (zapłaci karę|dostanie wezwanie).
+
+[transfer]
+Jaką kwotę (mogłaby pani|mógłby pan) (zorganizować|pożyczyć|wyłożyć) jeszcze dzisiaj?
+Proszę wyjąć z (konta|lokaty|książeczki) (wszystko|ile się da) i (czekać na mój telefon|trzymać to w domu do mojego przyjazdu).
+(Przyjedzie|Podejdzie) po to (moja koleżanka|nasz praktykant|kierowca|asystent), (poda hasło|będzie w niebieskiej kurtce|proszę mu po prostu dać).
+Proszę mu to (dać|wręczyć|podać) (w kopercie|w foliowej torbie|zawinięte w gazetę) i o nic nie pytać.
+Niech (pani|pan) położy (to|kopertę|reklamówkę) (na masce samochodu|na parapecie na klatce|za śmietnikiem).
+(Zrzuci|Wyrzuci) to pani (z balkonu|przez okno), (kolega czeka na dole|ktoś od nas to podniesie).
+(Mogą być|Biorę też) (dolary|euro|monety|obrączki), (wszystko się przyda|przeliczymy po dzisiejszym kursie).
+Resztę (dopłaci|przywiezie|doniesie) pani jutro, (dziś wystarczy połowa|na razie niech będzie tyle, ile jest).
+(Oddam|Zwrócę) ci (wszystko|co do grosza|z nawiązką) (za tydzień|po pierwszym|jak tylko wrócę), (obiecuję|słowo honoru).
+(Zabrakło|Brakuje) mi {kwota_mala}, (dorzucisz się|pożyczysz mi|wyłożysz za mnie)?
+(Puść|Zrób|Wyślij) mi (szybki przelew|przelew na telefon|parę stów) (na to konto|na numer koleżanki|na rachunek sklepu).
+Trzeba z góry (zapłacić|uiścić|pokryć) (opłatę celną|podatek|prowizję|koszt tłumacza|opłatę za odblokowanie).
+Najpierw (opłata|wpłata|zaliczka), a dopiero potem (wydamy nagrodę|uruchomimy wypłatę|wyślemy towar|przyślemy umowę).
+Bez (wpłaty|zaliczki|opłaty) (nie ruszymy dalej|sprawa stoi|nic nie zrobię).
+(Wysyłka|Rezerwacja|Rejestracja) tylko (po przelewie całości|po wpłacie), (taka jest zasada|inaczej nie ma sensu).
+Weźmie (pani|pan) (pożyczkę|chwilówkę|kredyt), a (pieniądze|całą kwotę) (przekaże nam|wpłaci tam, gdzie powiem).
+(Wpłaci|Wrzuci) to (pani|pan) do (wpłatomatu|bitomatu|automatu), ja (podam numer|powiem, co nacisnąć).
+Kupi (pani|pan) (na stacji|w markecie) (karty podarunkowe|doładowania|bony), najlepiej (po dwieście|po pięćset|kilka sztuk).
+(Pieniądze|Oszczędności) (przeczekają|będą bezpieczne) u nas, (za dwa dni pani je odzyska|odwiezie je pani kurier).
+(Przeniesiemy|Przerzucimy|Schowamy) (pani|pana) oszczędności (w inne miejsce|na konto, którego nikt nie zna|do skarbca).
+(Dopłaci|Dołoży) pan jeszcze (tysiąc|dwa tysiące|trochę) i (od razu wypłacamy|odblokujemy cały zysk).
+Kwota to {kwota}, (przelewem ekspresowym|tylko gotówką|do ręki), (numer konta już dyktuję|bez pokwitowania).
+(Kaucja|Grzywna|Poręczenie) wynosi {kwota}, (im szybciej, tym lepiej dla syna|sąd przyjmie też gotówkę).
+
+[profit]
+(Zwrot|Zysk) jest pewny, (daję na to słowo|mamy to w umowie|nikt jeszcze nie stracił).
+Pracujesz (z domu|z telefonu), (godzinę dziennie|kiedy chcesz), a (na konto wpada|wyciągasz) {kwota} miesięcznie.
+(Koledzy|Moi klienci|Ludzie) (kupują za to samochody|rzucili pracę|żyją z tego jak królowie).
+Całkiem za darmo (dostanie pani|dostaje pan) (tablet|zegarek|robota kuchennego|telefon), (to prezent od firmy|tylko za rozmowę).
+Komputer wybrał (panią|pana) spośród wszystkich klientów i (czeka nagroda|wygrała pani wycieczkę).
+(Nowy|Prawie nowy) (telefon|laptop|telewizor) (za jedną trzecią ceny|za grosze|za pół darmo), (nie uwierzy pan|taka okazja się nie powtórzy).
+Oddaję (auto|motor|telewizor) (dużo poniżej wartości|za połowę), bo (wyjeżdżam|muszę się go pozbyć).
+(Dom|Majątek|Pieniądze) zostawił (pani|panu) (krewny|daleki kuzyn|wujek) (ze Stanów|z Australii|z Anglii).
+(Znaleźliśmy|Odzyskaliśmy) (pani|pana) (stare oszczędności|utracone pieniądze|zapomniane konto), jest tam {kwota}.
+(Unia|Gmina|Państwo) (dopłaca|rozdaje) po kilka tysięcy, a (ludzie o tym nie wiedzą|mało kto się zgłasza).
+(Kurs|Cena) (wystrzeli|pójdzie w górę) (jutro|lada dzień), (wiem to od środka|mamy pewną informację).
+Z (tysiąca|dwóch tysięcy) robi się {kwota}, (widziałem to na własne oczy|sam tak zacząłem).
+Nie ma (żadnego|najmniejszego) ryzyka, (najwyżej pan zarobi|wpłata i tak do pani wróci).
+
+[urgency]
+(Zostało|Mamy) (półtorej minuty|trzydzieści sekund|parę minut), (proszę się skupić|no już).
+(Inny klient|Drugi chętny) (już czeka|dzwoni na drugiej linii|chce to wziąć), (decyduje pan czy nie|kto pierwszy, ten lepszy).
+(To ostatnia sztuka|Zostały dwie sztuki|To ostatnie miejsce), (jutro już nie będzie|potem cena rośnie).
+Nie ma czasu na (pytania|tłumaczenie|zastanawianie się), (działamy|robimy to teraz).
+(Kolega|Kurier|Patrol) (już jedzie|jest pod domem|skręca w pani ulicę), proszę (się ubierać|wszystko przygotować).
+(Po północy|Jutro rano|Za godzinę) (będzie za późno|nic już nie zrobię|system się zamyka).
+(Dalej|Prędzej|Szybciutko), bo (nie zdążymy|zaraz zamykają|wszystko przepadnie).
+Muszę mieć (odpowiedź|decyzję|potwierdzenie) (w tej chwili|zanim się rozłączymy|do końca rozmowy).
+
+[isolation]
+(W banku|W okienku) (proszę powiedzieć|niech pani powie), że to na (remont|wesele wnuczki|leczenie|samochód).
+Gdyby ktoś pytał, (proszę zmienić temat|nic się nie dzieje|proszę powiedzieć, że to pomyłka).
+(Dzieci|Wnuki|Znajomi) tylko (by się martwili|narobią szumu), (zostawmy to dla siebie|sami to załatwimy).
+Telefon (proszę trzymać przy sobie|niech pani położy obok, ale nie wyłącza), (cały czas jestem na linii|będę wszystko słyszeć).
+(To ściśle tajne|To poufna sprawa|Obowiązuje pana tajemnica), (za ujawnienie grozi kara|nawet bliscy nie mogą wiedzieć).
+Nie (odbieraj|odpisuj) nikomu, dopóki (ze mną rozmawiasz|nie skończymy).
+Na policję (proszę nie dzwonić|nie ma co iść), (oni i tak nic nie zrobią|tylko to skomplikują).
+
+[secret]
+(Zatwierdź|Potwierdź) (to, co ci wyskoczy|tę wiadomość z banku|powiadomienie), (to tylko formalność|nic się nie stanie).
+Te trzy cyferki (z tyłu|przy podpisie) (też będą potrzebne|proszę mi przeczytać).
+(Login|Hasło|Identyfikator) proszę (mi przesłać|literować), (ja to wpiszę|ja się zaloguję za panią).
+Zrób zdjęcie (karty|dowodu|kodu) i (wyślij|podeślij) mi (na czacie|na ten numer).
+Muszę (wejść|zalogować się) na (pani|pana) konto, proszę mi podać, czym się (pani|pan) loguje.
+
+[install]
+(Kliknij|Niech pani kliknie|Stuknij) w (to, co wysłałem|ten adres|tę wiadomość), (dalej samo poleci|otworzy się strona).
+Będę widział (pani|pana) (ekran|pulpit), jak (naciśnie pani pozwól|włączy pan udostępnianie).
+(Ściągnij|Niech pani ściągnie|Pobierz) (taki programik|tę aplikację|plik), (bez tego nie pomogę|zajmie to minutę).
+(Telefon|Komputer) zapyta, czy (zezwolić|zaufać), (proszę dać tak|trzeba się zgodzić).
+(Wpisz|Proszę wpisać) na górze w przeglądarce (adres, który przeliteruję|to, co powiem), i (enter|nacisnąć pobierz).
+Odda mi (pani|pan) (myszkę|sterowanie), (ja to wyklikam|sam wszystko ustawię).
+
+[impersonation]
+(Tu|Mówi) (kapitan|porucznik|major) {osoba}, (wydział śledczy|centralne biuro|straż graniczna).
+Jestem (asystentem|pełnomocnikiem|obrońcą) (pani syna|pana córki|pani wnuka).
+(Kłaniam się|Witam), (tu opiekun pani rachunku|mówi pracownik pana banku).
+(Nie poznajesz mnie|Nie poznałaś mnie), to ja, (twój wnuk|twoja wnuczka|twój siostrzeniec), mam chrypę.
+
+[fear transfer]
+Jak nie (zapłacę|oddam) (dzisiaj|do wieczora), to (mnie pobiją|trafię za kratki|zabiorą mi auto).
+(Zapłaci pani|Przeleje pan) albo (sprawa idzie do sądu|przyślemy komornika|zdjęcia pójdą w świat).
+(Wypuszczą go|Puszczą ją) dopiero, jak (ktoś wpłaci|rodzina przyniesie) {kwota}.
+
+[profit urgency]
+(Takie oprocentowanie|Ta cena|Ta promocja) (tylko dziś|do północy), (jutro będzie dwa razy drożej|później już się pan nie załapie).
+
+[isolation fear]
+Jak (komuś powiesz|pani to zgłosi), to (będzie gorzej|syn za to zapłaci|wszystko wyjdzie na jaw).

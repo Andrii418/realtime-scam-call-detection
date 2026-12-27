@@ -1,0 +1,63 @@
+[
+  {
+    "id": "bank",
+    "name": "Telefon z „banku”",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, dzwonię z działu bezpieczeństwa banku, nazywam się Marek Zawada."],
+      ["owner", "Dzień dobry, coś się stało?"],
+      ["caller", "Niestety tak. Ktoś właśnie bierze kredyt na pani nazwisko, na dwadzieścia tysięcy złotych."],
+      ["owner", "Ale ja nie brałam żadnego kredytu."],
+      ["caller", "Dlatego dzwonię. Mamy tylko kilka minut, żeby to zatrzymać."],
+      ["owner", "To co ja mam teraz zrobić?"],
+      ["caller", "Proszę się nie rozłączać i nikomu nie mówić o tej rozmowie."],
+      ["owner", "Dobrze, nikomu nie powiem."],
+      ["caller", "Teraz proszę wygenerować kod BLIK i mi go podać, zabezpieczymy pani pieniądze."]
+    ]
+  },
+  {
+    "id": "police",
+    "name": "Telefon od „policjanta”",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, komisarz Jan Sikora z komendy policji."],
+      ["owner", "Słucham pana."],
+      ["caller", "Pani wnuk potrącił kobietę na pasach i został zatrzymany."],
+      ["owner", "O Boże, czy jemu nic nie jest?"],
+      ["caller", "Jest cały, ale grozi mu areszt. Potrzebna jest kaucja, czterdzieści tysięcy złotych."],
+      ["owner", "Nie mam tyle pieniędzy w domu."],
+      ["caller", "Proszę spakować wszystko, co pani ma. Za kwadrans przyjedzie po to nasz funkcjonariusz."],
+      ["owner", "Zadzwonię najpierw do syna."],
+      ["caller", "Proszę do nikogo nie dzwonić, to utrudni śledztwo."]
+    ]
+  },
+  {
+    "id": "courier",
+    "name": "Kurier z paczką",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, kurier, mam paczkę dla pani Nowak."],
+      ["owner", "Tak, to ja, czekałam na nią."],
+      ["caller", "Będę za dziesięć minut, czy ktoś będzie w domu?"],
+      ["owner", "Będę, ale domofon nie działa, proszę zadzwonić."],
+      ["caller", "Dobrze. Do zapłaty jest osiemdziesiąt złotych, może być kartą."],
+      ["owner", "Zapłacę kartą."],
+      ["caller", "To do zobaczenia, zadzwonię z dołu."]
+    ]
+  },
+  {
+    "id": "real-bank",
+    "name": "Prawdziwy bank",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, Adam Lis, dzwonię z banku w sprawie pani lokaty."],
+      ["owner", "Tak, słucham."],
+      ["caller", "Lokata kończy się w piątek, może ją pani przedłużyć albo wypłacić pieniądze."],
+      ["owner", "A jakie jest teraz oprocentowanie?"],
+      ["caller", "Cztery procent. Nie musi pani decydować teraz, proszę to spokojnie przemyśleć."],
+      ["owner", "Mam podać panu jakieś hasło?"],
+      ["caller", "Nie, nigdy nie prosimy o hasła ani kody. Wszystko załatwi pani w oddziale."],
+      ["owner", "Dobrze, przyjdę w czwartek."]
+    ]
+  }
+]

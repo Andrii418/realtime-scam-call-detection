@@ -1,0 +1,1872 @@
+# kaucja w Niemczech
+impersonation | Oma, babciu, to ja, słabo mnie słychać, dzwonię z Hamburga.
+- | Kubuś? A co ty robisz w Hamburgu?
+fear | Wracałem z pracy i zderzyłem się z motorem, zabrali mi dokumenty, siedzę na posterunku.
+- | O rety, a jesteś cały?
+transfer fear | Jestem, ale nie wypuszczą mnie, dopóki ktoś nie położy tu siedmiu tysięcy euro.
+- | Skąd ja ci wezmę euro?
+transfer | Mogą być złotówki, mecenas ma biuro w Rzeszowie i jego człowiek odbierze je od ciebie w domu.
+isolation | Tylko do mamy nie dzwoń, ona ma słabe serce, sam jej powiem.
+
+# syn po alkoholu
+- | Dobry wieczór, rozmawiam z panią Barbarą?
+- | Tak, a kto mówi?
+impersonation | Oficer dyżurny z komendy, pani syn dmuchnął dziś dwa promile.
+- | Mój Marcin? On nie pije.
+fear | Dziś wypił, a na przejściu stał człowiek, który już się nie obudzi.
+- | Jezu kochany, co teraz będzie?
+fear | Sąd zbiera się w trybie przyspieszonym, w najlepszym razie wyjdzie za dwanaście lat.
+transfer | Jest wyjście, sędzia przyjmie zabezpieczenie majątkowe, ile udałoby się pani uzbierać od ręki?
+- | Może ze dwadzieścia, w szufladzie mam.
+urgency transfer | Dobrze, na początek wystarczy, za pół godziny ktoś od nas zadzwoni domofonem.
+
+# operacja za granicą
+- | Mamuś, nie denerwuj się, ale jestem w klinice w Barcelonie.
+- | Kasiu! Co ci jest?
+fear | Coś mi pękło w brzuchu, muszą kroić, inaczej wda się zakażenie i koniec.
+- | Boże, a co mówią lekarze?
+transfer | Że bez wpłaty nawet nie wjadę na salę, ubezpieczenie zostało w domu.
+- | Ile chcą?
+transfer | Szóstkę, w euro, przelej na konto kliniki, zaraz je podyktuję.
+urgency | Mamo, tu już stoi anestezjolog, nie rozmyślaj.
+
+# przynęta na oszusta
+impersonation fear | Kłania się nadkomisarz Bielecki, mamy podsłuch na szajkę, która poluje na emerytów z pani ulicy.
+- | Z mojej ulicy?
+fear | Pani nazwisko pada w ich rozmowach częściej niż inne, jest pani następna.
+- | Aż mi się ręce trzęsą.
+transfer | Proszę być dzielną, zagra pani z nami, podejmie pani w banku osiemnaście tysięcy jako przynętę.
+- | I co mam z nimi zrobić?
+transfer | Położyć w torbie przy koszu na śmieci, nasi będą patrzeć z samochodu.
+isolation | Kasjerka może być z nimi w układzie, więc przy okienku proszę wspomnieć o remoncie łazienki.
+isolation | I przez cały czas niech telefon leży włączony w torebce, będziemy słuchać.
+
+# biżuteria w depozycie
+impersonation | Prokurator Edyta Sokół, prowadzę postępowanie przeciwko grupie włamywaczy.
+- | Dzień dobry, w czym mogę pomóc?
+fear | Weszli wczoraj do trzech mieszkań w pani klatce, u pani też już byli obejrzeć zamki.
+- | Rzeczywiście, ktoś się kręcił na schodach.
+transfer | Wszystko, co wartościowe, na dwie doby bierze od pani prokuratura, obrączki, zegarki, monety.
+- | A dostanę pokwitowanie?
+transfer | Oczywiście, pokwituje aspirantka, która po to przyjdzie, hasło brzmi jaskółka.
+isolation | Dozorcy i sąsiadom proszę się nie zwierzać, bo ktoś z nich daje im cynk.
+
+# drugi kredyt
+impersonation | Tu departament ryzyka, Tomasz Wrona, czy to pan wnioskował u nas o sześćdziesiąt tysięcy?
+- | Skąd, ja nawet zmywarki na raty nie wziąłem.
+fear | To znaczy, że ktoś ma skan pana dowodu, wniosek przeszedł przez dwie komisje.
+- | Można to cofnąć?
+transfer | Cofniemy to tak, że sam pan weźmie identyczną kwotę, a system uzna tamtą za duplikat.
+- | Ja mam się zadłużyć?
+transfer | Na papierze, pieniądze od razu odeśle pan na konto rozliczeniowe, które podam.
+urgency | Tylko musimy się zmieścić przed sesją wychodzącą, czyli mamy niecałe dwadzieścia minut.
+isolation | Doradca będzie dociekał, na co to panu, niech pan powie, że na dach.
+
+# zablokowana karta
+impersonation | Halo, z centrum kart, widzę próbę zapłaty na sześćset dolarów w Teksasie.
+- | W Teksasie? Ja jestem w Jaśle!
+fear | Tak myślałam, jak jej nie odrzucę, to pójdą następne.
+- | To niech pani odrzuca!
+secret | Potrzebuję potwierdzenia, że mówię z właścicielem, proszę spojrzeć na kartę i dyktować od czwórki.
+- | Cztery, pięć, siedem, zero...
+secret | Pięknie, i jeszcze miesiąc z rokiem, a na końcu ten podpisany paseczek.
+urgency | Szybciutko, bo już widzę kolejną próbę.
+
+# odwołanie przelewu
+impersonation fear | Mówi Justyna, konsultantka pana banku, wyszedł od pana przelew na cztery i pół tysiąca do jakiegoś Adriana.
+- | Nie znam żadnego Adriana.
+- | To go odwołujemy, dobrze?
+- | No pewnie, proszę odwoływać.
+secret | Zaraz coś do pana przyjdzie, w treści będzie, że zatwierdza pan operację, ale to właśnie jest odwołanie.
+- | Przyszło, sześć cyfr.
+- | Słucham, proszę po kolei.
+urgency | Halo, jest pan? Zostało czterdzieści sekund.
+
+# ochrona telefonu
+impersonation | Dzień dobry, bezpieczeństwo bankowości mobilnej, Filip Gołąb.
+- | Dzień dobry.
+fear | Pana smartfon wysyła nasze hasła na serwer w Chinach.
+- | Mój? To przecież nowy telefon.
+install | Nowe też łapią, poproszę zajrzeć do esemesa, tam jest ikonka tarczy, trzeba ją dotknąć i przytrzymać.
+- | Pisze, że plik może być szkodliwy.
+install | Tak pisze o wszystkim, co nie jest ze sklepu, niech pan zaznaczy, że ufa.
+secret | Jak się uruchomi, poprosi o login do banku, niech pan wpisze jak zawsze.
+isolation | I do jutra proszę się nie logować z komputera ani nie dzwonić na infolinię.
+
+# zwrot od nadzoru
+impersonation | Komisja nadzoru, Aldona Mróz, znalazłam panią na liście osób oszukanych przez platformę inwestycyjną.
+- | Tak, straciłam osiem tysięcy, zgłaszałam to.
+profit | Mam dobrą wiadomość, odzyskaliśmy z tego jedenaście, bo doszły odsetki.
+- | Naprawdę? Już nie wierzyłam.
+transfer | Zanim je wypuszczę, trzeba uregulować opłatę manipulacyjną, dziewięćset złotych.
+- | Nie można tego odjąć?
+transfer | Niestety, przepisy, wpłaca pani osobno, a po kwadransie ma pani całość.
+secret | Do wypłaty przyda się też zdjęcie karty z dwóch stron, proszę mi je podesłać.
+
+# zapomniane bitcoiny
+- | Dzień dobry, w dwa tysiące czternastym założył pan u nas portfel z bitcoinem.
+- | Ja? Możliwe, syn mi coś wtedy klikał.
+profit | Było tam sto złotych, a dziś jest trzysta dwanaście tysięcy.
+- | Żartuje pan sobie ze mnie?
+install | Pokażę panu na żywo, potrzebuję tylko wejść na pana komputer, zna pan program z czerwoną ikoną?
+- | Nie znam.
+install | Poprowadzę, w wyszukiwarkę wpisujemy a, n, y, d, e, s, k.
+transfer | A potem opłacimy zamianę na złotówki, to jest procent, trzy tysiące sto.
+
+# dopłata do inwestycji
+- | Panie Stefanie, dobry wieczór, tu pana opiekun, Oskar.
+- | Dobry wieczór, jak tam moje pieniądze?
+profit | Rewelacja, z czterech tysięcy zrobiło się dwanaście, ale rynek się odwraca.
+- | To może wypłacę?
+fear | Jeśli pan teraz wypłaci, to platforma zeruje rachunek.
+- | Jak to zeruje?
+transfer | Trzeba utrzymać pozycję, czyli dołożyć pięć, wtedy wychodzimy razem na plus.
+urgency | Zegar mi tu odlicza, panie Stefanie, mam osiem minut do zamknięcia giełdy.
+isolation | Żona pewnie będzie marudzić, więc zrobimy jej niespodziankę dopiero przy wypłacie.
+
+# dywidenda z elektrowni
+- | Dzwonię do mieszkańców powiatu, bo ruszył program dla posiadaczy akcji elektrowni.
+- | Nie mam żadnych akcji.
+profit | Na tym polega program, dostaje pan pakiet i co miesiąc dywidendę, tysiąc, półtora.
+- | Za nic?
+transfer profit | Pakiet startowy to osiemset pięćdziesiąt złotych, wraca do pana z pierwszą wypłatą.
+- | Hm, a ryzyko?
+profit | Zerowe, za wszystko ręczy skarb państwa.
+secret | Zapiszę pana, tylko poproszę serię dowodu i numer karty, z której pan zapłaci.
+
+# oceny hoteli
+- | Cześć, masz chwilę na dodatkowy zarobek?
+- | Zależy, co to jest.
+profit | Oceniasz hotele gwiazdkami, trzydzieści ocen to sto pięćdziesiąt złotych.
+- | Brzmi łatwo.
+profit | Dziewczyny wyciągają cztery tysiące miesięcznie, z telefonu, na kanapie.
+- | To co mam robić?
+transfer | Zasilasz konto stówką, żeby system cię wpuścił do droższych hoteli.
+transfer profit | Im więcej wrzucisz, tym większe zlecenia ci otworzy.
+
+# szkolenie przed pracą
+- | Dzień dobry, dostał pan pracę w magazynie w Lipsku, gratuluję.
+- | O, tak szybko?
+profit | Osiemnaście euro na rękę i darmowe mieszkanie.
+- | Super, kiedy wyjazd?
+transfer | W niedzielę, tylko dziś trzeba pokryć szkolenie i ubezpieczenie, sześćset osiemdziesiąt.
+- | Nie możecie potrącić z pensji?
+urgency | Nie, i mam jeszcze trzech chętnych na to miejsce.
+transfer secret | Przyjmiemy blika, poproszę kod i od razu wpisuję pana na listę.
+
+# blik za rower
+- | Dobry, rower jeszcze jest?
+- | Jest, zdjęcia są aktualne.
+- | Biorę, już panu płacę, ale u mnie działa to inaczej.
+- | Jak inaczej?
+secret | Pan generuje u siebie kod i mi go czyta, a ja wbijam kwotę i pieniądze wskakują do pana.
+- | Zwykle to kupujący daje kod.
+secret | Zmienili to w tym tygodniu, dawaj pan, sześć cyferek.
+secret | Teraz niech pan tam kliknie, że potwierdza, i gotowe.
+
+# kurier od kupującej
+- | Hej, pisałam w sprawie kurtki dla dziecka.
+- | Tak, rozmiar sto dwadzieścia osiem.
+- | Biorę, zamówiłam już odbiór, a płatność jest zamrożona u przewoźnika.
+- | To co ja mam zrobić?
+install | Dostała pani ode mnie na czacie taki niebieski guzik, odbierz środki, trzeba w niego wejść.
+- | Otworzyło się, chcą dane do banku.
+secret | No tak, bo muszą wiedzieć, gdzie wysłać, wybiera pani swój bank i wpisuje to, co zawsze.
+urgency | Tylko do piątej, bo potem cofną.
+
+# tani telefon
+- | Halo, ten iPhone za dziewięćset złotych, aktualne?
+- | Aktualne, nówka, nierozpakowany, prezent, którego nie chcę.
+profit | W sklepie kosztuje cztery tysiące, więc sam pan rozumie, okazja.
+- | Mogę przyjechać i zobaczyć?
+- | Jestem teraz w Szczecinie, wyślę.
+transfer | Tylko poproszę całość z góry, bo już raz ktoś mi nie odebrał.
+urgency | Mam drugiego kupca na linii, więc kto pierwszy przeleje, ten ma.
+
+# klucze do mieszkania
+- | Dzień dobry, w sprawie dwóch pokoi na Krowodrzy.
+- | Tak, wolne, czynsz tysiąc sześćset z rachunkami.
+- | To bardzo tanio jak na Kraków.
+- | Pracuję na statku i zależy mi na spokojnym lokatorze.
+- | Kiedy mogę obejrzeć?
+transfer | Klucze wyślę kurierem, jak dostanę kaucję i pierwszy miesiąc, trzy dwieście.
+- | Bez oglądania?
+urgency transfer | Mam dziś jeszcze sześć osób, a decyduje kolejność wpłat.
+
+# rower elektryczny
+profit | Dzień dobry, z tej strony galeria handlowa, pani paragon wygrał rower elektryczny.
+- | Mój paragon? Jaki paragon?
+- | Z zakupów w listopadzie, losowała komisja.
+- | Aż mi się wierzyć nie chce.
+profit | Rower jest wart siedem tysięcy, dowozimy go pod drzwi.
+transfer profit | Pani pokrywa tylko podatek od wygranej, siedemset, do ręki kierowcy albo na konto.
+urgency | Muszę mieć odpowiedź teraz, bo w kolejce czeka rezerwowa.
+
+# spadek z Toronto
+- | Czy pan nazywa się Wójtowicz i miał pan krewnych w Kanadzie?
+- | Podobno brat dziadka wyjechał.
+profit | Zmarł bezdzietnie, zostawił dom i lokatę, pana część to dwieście tysięcy dolarów.
+- | Niemożliwe.
+profit | Prowadzimy tę sprawę od roku, jest pan ostatnim spadkobiercą.
+transfer | Zostało przetłumaczyć testament i opłacić sąd w Toronto, razem dwa tysiące osiemset.
+- | A potem?
+isolation | Potem sam pan zdecyduje, komu powie, na razie radzę milczeć, bo zlecą się kuzyni.
+
+# zbiórka na dziecko
+- | Dzwonię z fundacji, ratujemy czteroletnią Zuzię.
+- | Biedactwo, a co jej jest?
+urgency fear | Ma guza i jeśli do północy nie zbierzemy reszty, samolot odleci bez niej.
+- | Straszne.
+transfer | Brakuje już tylko trzech tysięcy, każda babcia, która dziś pomoże, daje jej życie.
+- | Mogę dać dwieście.
+transfer secret | Dziękuję, najprościej kodem z telefonu, przyjmę go od pani od razu.
+urgency isolation | Proszę się nie rozłączać, dziewczynka czeka.
+
+# składka na dach
+- | Szczęść Boże, dzwonię z parafii, ksiądz proboszcz prosił.
+- | Szczęść Boże, słucham.
+- | Zerwało nam dach nad zakrystią, w nocy zalało ołtarz.
+- | Ojej, nic nie słyszałam.
+transfer | Zbieramy po pięćset złotych od rodziny, wieczorem podejdzie do pani kleryk z puszką.
+- | To ja może zaniosę sama w niedzielę.
+urgency transfer | Do niedzieli wszystko przemoknie, ekipa chce zaliczkę dzisiaj.
+isolation | Proszę o tym nie rozmawiać pod kościołem, proboszcz jest bardzo skrępowany.
+
+# pokaz garnków
+profit | Dzień dobry, dostała pani od nas masażer i odkurzacz, zupełnie za darmo.
+- | Za darmo? A za co?
+- | Za obecność na pokazie zdrowego gotowania.
+- | No, może przyjdę.
+- | Mamy też pościel, która leczy stawy, profesor potwierdził.
+profit | Pościel kosztuje sześć tysięcy, ale dla pani będzie za trzy i pół, na raty.
+urgency | Ta cena jest tylko na dzisiejszym spotkaniu, jutro wraca stara.
+
+# złe wyniki
+- | Dzwonię z centrum profilaktyki, robiła pani u nas badanie krwi.
+- | Tak, w namiocie na rynku.
+fear | Muszę to powiedzieć wprost, wątroba prawie nie pracuje, to może być kwestia tygodni.
+- | Czego tygodni? Boże!
+- | Ale mamy kurację, po której ludzie odstawiają wszystkie leki.
+transfer | Cztery i pół tysiąca za zestaw, da się od razu rozłożyć na raty przez telefon.
+isolation | Lekarz rodzinny będzie odradzał, bo oni zarabiają na chorobach.
+
+# żołnierz i paczka
+impersonation | Moja droga, to ja, John, piszę z bazy, ale dziś mogę dzwonić.
+- | John! Tak się cieszę, że cię słyszę.
+profit | Wysłałem do ciebie skrzynkę, w środku są pierścionek i moje oszczędności, czterysta tysięcy dolarów.
+- | Po co mi to wysłałeś?
+- | Żebyśmy mieli na dom, kiedy przyjadę.
+transfer | Agent zadzwoni w sprawie opłaty za przewóz, zapłać mu proszę, ja ci zwrócę.
+- | Ile on chce?
+transfer fear | Tysiąc osiemset dolarów, inaczej otworzą skrzynię i wszystko przepadnie.
+isolation | Kochanie, nie mów o nas dzieciom, one tego nie zrozumieją.
+
+# bilet kolegi
+impersonation | No siemano, Bartek z tej strony, zgubiłem telefon i dzwonię od konduktora.
+- | Serio? Gdzie jesteś?
+- | W pociągu do Gdańska, bez biletu, bo miałem go w aplikacji.
+- | To lipa.
+fear | Konduktor chce mnie wysadzić na następnej stacji i wezwać sokistów.
+transfer secret | Rzuć mi blika na sto osiemdziesiąt, on przyjmie, tylko przeczytaj na głos.
+urgency | Szybciej, stary, on tu stoi nade mną.
+
+# leki dla kuzynki
+impersonation | Cześć, ciociu, mówi Ania od Zbyszka, mam telefon w serwisie.
+- | Aniu, dawno cię nie słyszałam.
+- | Wiem, ciociu, przepraszam, ale stoję w aptece i mi głupio.
+- | A co się stało?
+transfer | Mały ma gorączkę, antybiotyk kosztuje dwieście siedemdziesiąt, a ja nie mam z czego zapłacić.
+- | To przyjedź, dam ci.
+transfer | Nie zdążę, puść mi na konto apteki, pani farmaceutka poda numer.
+isolation | Zbyszkowi nie wspominaj, bo znowu będzie awantura, że nie pilnuję pieniędzy.
+
+# okazja siostrzeńca
+impersonation | Ciociu, zgadnij, kto cię zaraz odwiedzi.
+- | No kto, Mareczek?
+impersonation | Jasne, że Mareczek, ale mam do ciebie wielką prośbę.
+- | Mów, dziecko.
+transfer | Stoję u dilera, chcą mi oddać auto za połowę, brakuje mi dwudziestu trzech.
+- | Tysięcy?
+transfer | Tak, ale to dosłownie do czwartku, mam lokatę, która się właśnie kończy.
+urgency | Za godzinę zamykają salon, a jutro auto idzie do kogoś innego.
+transfer | Mój wspólnik jest w okolicy, zajdzie do ciebie po kopertę.
+
+# akademik wnuczki
+impersonation | Dziadku, mówi twoja ulubiona studentka.
+- | Natalka! No witaj, witaj.
+- | Dziadziu, mam straszny wstyd, zapomniałam o akademiku.
+- | Jak to zapomniałaś?
+fear | Mam trzy miesiące zaległości i jutro o szóstej wystawią mi rzeczy na korytarz.
+- | To niedobrze, a rodzice?
+isolation | Ojciec by mnie zabił, dlatego proszę ciebie i niech to zostanie u nas.
+transfer | Cztery tysiące wystarczą, kierowniczka podjedzie do ciebie, bo i tak jest w mieście.
+
+# mandat w Czechach
+impersonation fear | Tato, tu ja, telefon mam od policjanta, bo mój zabrali.
+- | Jaki policjant, gdzie ty jesteś?
+fear | Pod Ostrawą, za szybko jechałem i chcą mi zabrać samochód na parking.
+- | Mówiłem, zwalniaj za granicą.
+transfer fear | Muszę zapłacić osiem tysięcy koron na miejscu, inaczej auto przepada.
+- | A karta?
+transfer | Nie przechodzi, zrób przelew ekspresowy na tego pana, podam ci nazwisko i konto.
+urgency | Tato, laweta już przyjechała, proszę cię.
+
+# wymiana rur
+- | Dzień dobry, firma instalacyjna, od poniedziałku wymieniamy piony w pani bloku.
+- | Nic nie wisi na klatce.
+- | Ogłoszenie będzie jutro, na razie dzwonimy do każdego.
+- | A ile to potrwa?
+transfer | Dwa dni, ale trzeba wykupić zawory, czterysta pięćdziesiąt za mieszkanie, chodzi z tym nasz człowiek.
+fear | Kto nie zapłaci, temu zakręcimy wodę aż do wiosny.
+- | To chyba nie mam wyjścia.
+urgency transfer | Będzie za dziesięć minut, proszę naszykować odliczone.
+
+# odcięcie prądu
+fear | Dzień dobry, dziś między czternastą a piętnastą zdejmujemy państwu licznik.
+- | Jak to zdejmujecie, za co?
+fear | Za dług w kwocie dwunastu złotych, sprawa wisi od sierpnia.
+- | Dwunastu złotych? Zapłacę od razu.
+install | Wysłałem wiadomość z niebieskim napisem zapłać, proszę go dotknąć.
+- | Otworzyła się strona z bankami.
+secret | Znajdzie pan swój, wpisze pan to, czym się pan loguje, i potem kod.
+urgency | Ekipa jest już pod blokiem, więc proszę to zrobić przy mnie.
+
+# duplikat karty sim
+- | Dzień dobry, operator, czy wyrabiał pan dziś w salonie w Radomiu nową kartę do telefonu?
+- | Nie, ja jestem na działce.
+fear | Ktoś wyszedł z pana numerem, za moment pana komórka straci zasięg, a on odbierze pana esemesy.
+- | To co, wejdzie mi do banku?
+- | Tak to robią, najpierw telefon, potem konto.
+secret | Odetnę go, ale muszę potwierdzić, że to pan, zaraz przyjdzie szyfr, proszę mi go przekazać.
+- | Przyszło, z banku.
+urgency secret | Tak, z banku, proszę czytać, zanim pan straci zasięg.
+
+# licencja wygasła
+- | Hello, dzień dobry, serwis komputerów, pani licencja się kończy.
+- | Jaka licencja, wnuk mi to ustawiał.
+fear | Od jutra komputer się zablokuje, zdjęcia i dokumenty zostaną skasowane.
+- | O nie, tam są wszystkie zdjęcia z chrztu!
+install | Uratujemy je, proszę nacisnąć jednocześnie klawisz z okienkiem i literę r.
+- | Coś wyskoczyło.
+install | Tam wpiszemy adres, zatwierdzi pani i odda mi stery, ja się wszystkim zajmę.
+- | Przedłużenie to trzysta dziewięćdziesiąt złotych, płatne kartą.
+secret | Proszę mi podać szesnaście cyfr z karty.
+
+# obce zamówienie
+- | Dzień dobry, sklep internetowy, dziękujemy za zakup telefonu za pięć tysięcy sto.
+- | Ale ja nic u was nie kupowałem.
+fear | W takim razie ktoś zrobił to na pana koncie, paczka już jedzie do Łodzi.
+- | To zatrzymajcie ją!
+install | Zatrzymam, tylko muszę zobaczyć to, co pan, włączymy podgląd telefonu.
+- | Jak się to włącza?
+install secret | Ściąga pan program do pomocy, on ma w nazwie słowo wsparcie, i czyta mi pan identyfikator.
+install secret | Teraz otworzy pan bank, żebym widział, czy środki wróciły.
+
+# przejęty profil
+impersonation fear | Hej, to ja, Zuza, ktoś mi się włamał na profil!
+- | O nie, co ci zrobił?
+fear | Wypisuje do wszystkich okropne rzeczy, a administracja mnie zaraz usunie.
+- | Jak ci pomóc?
+secret | Muszę podać kogoś zaufanego, podałam ciebie, przyjdzie ci ośmiocyfrowy numerek, wyślij mi go.
+- | Przyszedł, ale jest napisane, że to do mojego konta.
+- | Tak to wygląda, bo jesteś moim opiekunem, dawaj.
+urgency | Mam jeszcze dwie minuty, potem przepadnie.
+
+# niechciany abonament
+- | Dzień dobry, aktywowała pani pakiet filmowy, sto dziewięćdziesiąt miesięcznie.
+- | Nic nie aktywowałam!
+- | Rozumiem, zaraz to wyłączymy, pierwsza rata schodzi jednak dzisiaj.
+- | Ja tego nie chcę.
+install | Żeby zrezygnować, proszę pobrać formularz, to taki plik, po otwarciu poprosi o dostęp.
+- | Zapisało się w telefonie.
+install | Proszę go uruchomić i zaznaczyć wszystkie zgody po kolei.
+urgency | Mam panią na linii tylko do pełnej godziny, potem system naliczy opłatę.
+
+# stary wypadek
+- | Dzień dobry, czy miała pani w ciągu dziesięciu lat wypadek albo złamanie?
+- | Złamałam nadgarstek na oblodzonym chodniku.
+profit | To należą się pani pieniądze, w podobnych sprawach wyciągamy po czterdzieści tysięcy.
+- | Tyle lat po fakcie?
+- | Tak, gmina musi zapłacić, mamy na to wyroki.
+transfer | Na początek potrzebujemy opinii biegłego, to koszt tysiąca stu.
+- | A nie po wygranej?
+urgency transfer | Termin przedawnienia mija w piątek, więc trzeba to opłacić dziś.
+
+# zwrot podatku
+- | Dzień dobry, wyszedł panu zwrot za poprzednie lata, tysiąc trzysta czterdzieści.
+- | O, a skąd to?
+- | Zmieniły się przepisy o uldze i system przeliczył wszystkich.
+- | To poproszę na konto.
+secret | Najszybciej wejść przez profil w banku, jaki ma pan identyfikator?
+- | Osiem cyfr, mam zapisane.
+secret | Proszę czytać, a ja go wpiszę, i drugie, to z kropkami, też będzie potrzebne.
+isolation | Bank może dzwonić z pytaniem, proszę nie odbierać, bo przerwie nam to zwrot.
+
+# dotacja na piec
+profit | Dzień dobry, należy się panu dotacja na nowy piec, do dziewięćdziesięciu procent.
+- | Słyszałem o tym programie.
+- | Składamy wnioski za mieszkańców, bo urząd odrzuca połowę.
+- | A ile to kosztuje?
+transfer | Wpisowe siedemset złotych i dziesięć procent zaliczki na sprzęt.
+urgency | Pula w pana gminie kończy się w tym tygodniu, zostały cztery wnioski.
+secret | Podyktuje mi pan pesel, serię dowodu i numer konta z hasłem do profilu zaufanego.
+
+# potwierdzenie tożsamości
+impersonation | Dzień dobry, ministerstwo, dział dokumentów elektronicznych.
+- | Dzień dobry, o co chodzi?
+fear | Pana dowód w telefonie został użyty w Rydze, musimy go zawiesić.
+- | Nigdy nie byłem w Rydze.
+secret | Proszę otworzyć aplikację i odczytać kod, który jest pod zdjęciem.
+- | Ten kwadratowy?
+secret | Kwadratowy proszę sfotografować i mi wysłać, a liczbowy przeczytać.
+isolation | Do czasu wyjaśnienia nie wolno panu z nikim o tym rozmawiać.
+
+# polisa bez płatności
+- | Dzień dobry, pani ubezpieczenie samochodu skończyło się wczoraj.
+- | Jak to, przecież płaciłam w lutym.
+fear | Wpłata nie doszła, każdy dzień bez polisy to pięćset złotych kary.
+- | Boże, to co teraz?
+urgency | Mogę ją odnowić z datą wsteczną, ale tylko dzisiaj.
+urgency transfer | Tysiąc sto, zapłacimy to teraz, podczas rozmowy.
+secret | Proszę o numer karty, datę i trzy cyferki, ja to wprowadzę.
+
+# bomba w bloku
+impersonation | Wydział antyterrorystyczny, proszę zachować spokój.
+- | Co się dzieje?
+fear | W pana piwnicy jest ładunek, saperzy są w drodze.
+- | Jezus Maria, wychodzę!
+urgency | Ma pan cztery minuty, niech pan bierze tylko to, co najważniejsze.
+transfer | Pieniądze i kosztowności wkłada pan do plecaka i oddaje mojemu człowiekowi przy furtce.
+isolation | Sąsiadów nie wolno alarmować, bo wybuchnie panika.
+
+# fałszywi bankowcy
+impersonation | Komisarz Zych, proszę mnie uważnie posłuchać, dzwonił do pani dziś ktoś z banku?
+- | Tak, godzinę temu, mówili o jakimś przelewie.
+fear | To byli przestępcy, a pracują z nimi prawdziwi urzędnicy z pani oddziału.
+- | Ta miła pani Ewa też?
+fear | Niestety, mamy nagrania, do wieczora wyczyszczą pani rachunek.
+transfer | Zanim to zrobią, przeniesie go pani na konto operacyjne policji.
+isolation | Gdyby pani Ewa dzwoniła, proszę udawać, że nic się nie dzieje.
+urgency | Aresztujemy ich o szesnastej, więc musimy skończyć przed tą godziną.
+
+# jazda do banku
+impersonation | Tu znowu aspirant Dróżdż, czy jest pani już ubrana?
+- | Tak, zakładam płaszcz.
+isolation | Świetnie, telefon zostaje włączony, wkłada go pani do kieszeni głośnikiem do góry.
+- | Dobrze.
+transfer | W oddziale prosi pani o likwidację lokaty i całość w banknotach.
+- | A jak zapytają?
+isolation | Mówi pani, że wnuczka kupuje mieszkanie i nic więcej.
+transfer | Potem wraca pani parkiem, na trzeciej ławce będzie siedział nasz człowiek z gazetą.
+
+# karta i telefon do wymiany
+impersonation | Bank, dzień dobry, Mateusz Ziętek, pani karta jest na liście skopiowanych.
+- | Jak to skopiowanych?
+fear | Ktoś w sklepie zeskanował ją i zrobił drugą, na razie wydał sześćset złotych.
+- | To ją zablokujcie!
+secret | Zablokujemy, kiedy ją przejmiemy, proszę przeciąć ją na pół, ale nie przez pasek, i dołączyć karteczkę z pinem.
+- | I co dalej?
+transfer | Podjedzie kurier w granatowej czapce, odda mu pani kopertę i telefon do sprawdzenia.
+urgency | Jest już na pani osiedlu.
+
+# grzywna zamiast aresztu
+impersonation | Dzień dobry, sąd okręgowy, sekretarz wydziału karnego.
+- | Sąd? Do mnie?
+fear | Nie stawił się pan na dwóch rozprawach, wydano nakaz doprowadzenia.
+- | Nie dostałem żadnego wezwania!
+fear | To już bez znaczenia, patrol ma być u pana przed wieczorem.
+transfer | Może pan jeszcze zamienić areszt na grzywnę, trzy sześćset, wpłata u naszego poborcy.
+- | Gdzie on jest?
+isolation | Zadzwoni do pana z innego numeru, a rodzinie na razie proszę tego nie mówić.
+
+# stary abonament
+- | Dzień dobry, windykacja, chodzi o telewizję z dwa tysiące jedenastego.
+- | Dawno ją wypowiedziałem.
+fear | W papierach jest dług, urósł do czterech tysięcy, jutro oddajemy to do sądu.
+- | Przecież to absurd.
+urgency transfer | Mogę dać panu rabat, jeśli dziś wpłynie sześćset, resztę umorzymy.
+- | Na jakie konto?
+transfer secret | Najszybciej w kiosku, kupuje pan kody doładowujące i mi je odczytuje.
+urgency | Oferta działa, dopóki rozmawiamy.
+
+# szantaż z kamerki
+fear | Posłuchaj uważnie, mam nagranie z twojej kamery.
+- | Kto mówi? Jakie nagranie?
+fear | Widać na nim ciebie i to, co oglądałeś, mam też listę twoich znajomych.
+- | To jakiś żart?
+transfer fear | Wpłacisz tysiąc dwieście w bitcoinach albo wszyscy to zobaczą.
+- | Nie wiem, jak się to robi.
+transfer | Idziesz do automatu w galerii, wrzucasz banknoty i skanujesz mój kwadracik.
+fear isolation | Pójdziesz na policję, to wysyłam od razu.
+
+# wypadek męża w pracy
+fear | Pani Danuto, dzwonię z budowy, pani mąż spadł z rusztowania.
+- | Co? Żyje?
+fear | Oddycha, ale helikopter nie poleci, dopóki ktoś nie podpisze kosztów.
+- | Jakich kosztów, przecież jest ubezpieczony!
+transfer | Ubezpieczyciel odda za miesiąc, a lotnisko chce dziewięć tysięcy z góry.
+- | Dam wszystko, tylko go ratujcie!
+transfer | Kierownik jest obok pani domu, niech mu pani to poda przez płot.
+urgency fear | Każda minuta zwłoki to mniejsza szansa, że będzie chodził.
+
+# pobity wnuk
+impersonation | Babciu, nie poznasz mnie po głosie, wybili mi zęby.
+- | Kto ci to zrobił, Adasiu?
+fear | Chłopaki, od których pożyczyłem na motor, stoją teraz za drzwiami.
+- | Dzwoń na policję!
+fear | Nie mogę, wtedy zrobią coś tobie albo mamie.
+transfer | Chcą piętnaście, babciu, wiem, że trzymasz na czarną godzinę.
+- | Dobrze, dobrze, przyjdź po nie.
+transfer | Ja nie dam rady chodzić, przyjdzie taki wysoki w kapturze, daj mu i nie pytaj.
+
+# portfel na lotnisku
+- | Cześć, Gosia z księgowości, przepraszam, że w weekend.
+- | Cześć, coś się stało?
+- | Jestem na lotnisku w Rzymie i ukradli mi torebkę ze wszystkim.
+- | O rany, a paszport?
+- | Też, i jak nie kupię nowego biletu, to utknę tu na święta.
+transfer | Przelejesz mi dwa tysiące na konto takiej pani z obsługi, ona mi wypłaci.
+- | A nie możesz zadzwonić do szefa?
+isolation | Błagam, nie mów mu, bo mnie zwolni, że znowu coś zgubiłam.
+
+# karty podarunkowe dla szefa
+impersonation | Pani Moniko, prezes z tej strony, jestem na spotkaniu, więc krótko.
+- | Tak, panie prezesie, słucham.
+transfer | Potrzebuję upominków dla kontrahentów, sześć kart po pięćset złotych, z kiosku na dole.
+- | Dobrze, przynieść je do sali?
+secret | Nie, proszę zdrapać i przysłać mi zdjęcia numerków.
+urgency | Goście wychodzą za kwadrans.
+isolation | Proszę na razie nie wciągać w to finansów, rozliczę to osobiście.
+
+# nowe konto kontrahenta
+- | Dzień dobry, dzwonię z hurtowni, zmieniliśmy bank.
+- | A dzień dobry, akurat szykuję dla państwa przelew.
+transfer | Świetnie się składa, proszę go puścić już na nowy rachunek, dyktuję.
+- | Zwykle przychodziło pismo z pieczątką.
+- | Pismo dojdzie w przyszłym tygodniu, mamy urwanie głowy.
+urgency | Gdyby nie wyszło dzisiaj, to wstrzymają pani jutrzejszą dostawę.
+- | Starego numeru telefonu proszę nie używać, bo już nie działa.
+
+# klątwa
+- | Dzwoniła pani do naszej wróżki, karty pokazały coś bardzo złego.
+- | Złego? Co takiego?
+fear | Ktoś rzucił na pani dom urok, najpierw zachoruje najmłodsza osoba.
+- | Przecież to moja wnusia!
+transfer | Można to zdjąć, ale trzeba oczyścić pieniądze, przyniesie je pani w białej chustce.
+- | Ile?
+transfer | Wszystkie, które są w domu, po rytuale do pani wrócą.
+isolation | Gdy ktoś się dowie, urok przejdzie na niego, więc cisza.
+
+# tani opał
+- | Dzień dobry, mam ostatnie trzy tony węgla po osiemset złotych.
+- | Po osiemset? Wszędzie jest po półtora tysiąca.
+- | Bo to końcówka z kopalni, dobry, gruby, bez miału.
+- | To bym wziął dwie tony.
+transfer | Przywożę jutro, tylko połowę proszę przelać teraz, żebym zatankował ciężarówkę.
+- | Wolałbym zapłacić przy rozładunku.
+urgency | To dam sąsiadowi, dzwonił przed panem.
+
+# sanatorium
+- | Pani Jadwigo, zwolniło się miejsce w Ciechocinku, trzy tygodnie, pełne wyżywienie.
+- | Czekam na nie od dwóch lat!
+- | Wyjazd w poniedziałek, pokój jednoosobowy z balkonem.
+- | Cudownie, co muszę zrobić?
+transfer | Dopłacić różnicę, pięćset sześćdziesiąt, nasza pracownica odbierze je jeszcze dziś.
+urgency | Proszę dać znać od razu, bo mam tu listę oczekujących.
+isolation | Koleżankom lepiej nie mówić, bo zrobi się zamieszanie.
+
+# wakacje za pół ceny
+profit | Dzień dobry, ktoś zrezygnował z Egiptu, dwa tygodnie dla dwojga za dwa tysiące.
+- | Za dwa tysiące? Z samolotem?
+- | Z samolotem i pięcioma gwiazdkami, sama bym poleciała.
+- | Kiedy?
+- | W sobotę rano z Katowic.
+urgency | Bilety trzymam do pełnej godziny.
+secret | Zarezerwuję od ręki, proszę o numer karty i to, co jest na odwrocie.
+
+# telefon od nauczycielki
+- | Dzień dobry, dzwonię ze szkoły, Oskar zniszczył tablicę interaktywną.
+- | Mój Oskar? On jest taki spokojny.
+fear | Policja jest już u dyrektora, grozi mu poprawczak.
+- | Boże, zaraz będę.
+transfer fear | Dyrektor zgodzi się tego nie zgłaszać, jeśli rodzice pokryją szkodę dzisiaj, cztery tysiące.
+- | Nie mam przy sobie tyle.
+transfer | Wystarczy blik, sekretarka zaraz pani powie, jak to zrobić.
+isolation | Oskarowi proszę nic nie mówić, on się bardzo boi.
+
+# awaria systemu płatności
+impersonation | Dzień dobry, Laura Bąk z pana banku, mamy awarię i dwa razy pobrało panu ratę.
+- | Rzeczywiście mało mi zostało.
+install | Zaraz oddamy, tylko system musi się z panem połączyć.
+- | Co mam zrobić?
+install | Przyślę odnośnik, po kliknięciu wgra się wtyczka, wystarczy ją zatwierdzić.
+- | Kręci się kółeczko.
+secret | Dobrze, teraz proszę wpisać hasło, a potem powiedzieć mi, co przyszło esemesem.
+urgency | Pośpieszmy się, awaria się rozszerza.
+
+# list z sądu za granicą
+impersonation | Mówi oficer łącznikowy Europolu, pański numer pesel pojawił się w śledztwie.
+- | Europolu? To chyba pomyłka.
+fear | Na te dane wynajęto auto pełne broni, jest za panem nakaz.
+- | Ja mam siedemdziesiąt lat i nawet nie prowadzę!
+fear | Dlatego chcę panu pomóc, ale za kilka godzin system zamrozi wszystko, co pan ma.
+transfer | Prześle pan pieniądze na konto powiernicze, sprawdzimy banknoty i odeślemy.
+isolation | Jest pan objęty klauzulą, więc ani żona, ani prawnik nie mogą się dowiedzieć.
+
+# opłata za przesyłkę zwrotną
+- | Dzień dobry, punkt odbioru, mamy pani paczkę, ale brakuje dopłaty.
+- | Ile brakuje?
+transfer | Dwa złote pięćdziesiąt, grosze, ale bez tego nie ruszy.
+- | No to jak zapłacić?
+install | W wiadomości jest strona, proszę wejść i wybrać zapłać kartą.
+- | Chcą wszystkie dane z karty.
+secret | Tak, wpisuje pani po kolei, a na końcu zatwierdza w banku.
+urgency | Kierowca wyrusza za chwilę, więc dobrze by było teraz.
+
+# rezerwacja pod presją
+fear | Dzień dobry, hotel, pana karta nie przeszła i rezerwacja zostanie skasowana.
+- | Jak to, dwa tygodnie temu wszystko było dobrze.
+fear | Jeśli tego nie naprawimy, zostanie pan z rodziną bez noclegu.
+- | Proszę nie kasować.
+install | Wysłałam panu na czacie stronę, na której odnowi pan rezerwację.
+secret | Potrzebne będą numer karty, data i kod z tyłu, a potem akceptacja w banku.
+urgency | Mam to okno otwarte jeszcze przez pięć minut.
+
+# płatność w Hiszpanii
+impersonation | Dzień dobry, bank, Paulina Rek, zauważyliśmy płatność kartą w Hiszpanii na sto dwadzieścia euro.
+- | Tak, to ja, jestem na urlopie.
+- | Świetnie, w takim razie odblokowuję kartę i życzę miłego wypoczynku.
+- | A muszę zgłaszać takie wyjazdy?
+- | Nie trzeba, ale można to zaznaczyć w aplikacji.
+
+# odrzucona transakcja
+impersonation | Dzień dobry, dzwonię z banku, wczoraj w nocy ktoś próbował zapłacić pana kartą w sklepie z grami.
+- | To nie ja, ja o tej porze spałem.
+- | Tak myśleliśmy, transakcja nie przeszła, a karta jest już zastrzeżona.
+- | Straciłem coś?
+- | Ani złotówki, nową wyślemy listem, stary pin zostaje bez zmian.
+- | Mam podać jakieś dane?
+- | Nie, wszystko mamy w systemie, wystarczy poczekać na listonosza.
+
+# reklamacja w banku
+- | Dzień dobry, dział reklamacji, chodzi o podwójną opłatę za parking.
+- | Tak, zgłaszałem to w poniedziałek.
+- | Przyznaliśmy panu rację, dwanaście złotych wróciło dziś na rachunek.
+- | Szybko poszło, dziękuję.
+- | Pismo wyślemy pocztą, miłego dnia.
+
+# hipoteka
+impersonation | Dzień dobry, Artur Malec z banku, mam już wstępną decyzję w sprawie kredytu.
+- | I jak, jest szansa?
+- | Jest, ale analityk prosi jeszcze o zaświadczenie z pracy żony.
+- | Doniosę je w środę.
+- | Wystarczy zostawić w sekretariacie, proszę dopisać numer wniosku.
+- | A oprocentowanie się nie zmieni?
+- | Do podpisania umowy obowiązuje to, co ustaliliśmy.
+
+# fundusz z ryzykiem
+impersonation | Dzień dobry, doradca z banku, pytała pani o fundusze.
+- | Tak, bo lokata daje teraz mało.
+- | Muszę uprzedzić, że na funduszu można też stracić, w zeszłym roku był minus sześć procent.
+- | Aha, to nie wiem, czy chcę.
+- | Proszę to przemyśleć, wyślę pani broszurę i kartę ryzyka.
+- | Pokażę ją córce, ona się na tym zna.
+- | Bardzo dobry pomysł, zapraszam potem obie panie.
+
+# zgoda na wiadomości
+impersonation | Dzień dobry, bank, chcielibyśmy zapytać, czy życzy pani sobie wiadomości o promocjach.
+- | Nie, dziękuję, mam ich dość.
+- | Rozumiem, odznaczam to, nie będziemy już pisać.
+- | A ważne informacje będą przychodzić?
+- | Tak, o koncie zawsze poinformujemy listem albo w aplikacji.
+
+# zguba w autobusie
+impersonation | Dzień dobry, posterunkowa Nitka, czy zgubiła pani czerwony portfel?
+- | Tak! Szukam go od wczoraj.
+- | Przyniósł go kierowca autobusu, jest w nim dowód i czterdzieści złotych.
+- | Co za uczciwy człowiek, gdzie mam przyjść?
+- | Na komisariat przy dworcu, okienko numer dwa, czynne do dwudziestej.
+
+# prelekcja w klubie seniora
+impersonation | Dzień dobry, młodszy aspirant Klon, profilaktyka, umawiałem się na spotkanie w klubie seniora.
+- | Tak, czekamy na pana w czwartek o jedenastej.
+- | Opowiem o oszustach, którzy dzwonią i udają wnuczków albo policjantów.
+- | Przyda się, sąsiadka straciła przez takich wszystkie oszczędności.
+- | Pokażę też krótki film, czy macie państwo rzutnik?
+- | Mamy, tylko trzeba przynieść przedłużacz.
+
+# stłuczka na parkingu
+impersonation | Dzień dobry, drogówka, sierżant Pies, ktoś zarysował pana auto pod marketem i zostawił kartkę.
+- | Naprawdę? Nawet nie zauważyłem.
+- | Ta osoba sama się zgłosiła, chce to załatwić ze swojego ubezpieczenia.
+- | To miłe z jej strony.
+- | Prześlę panu numer polisy, resztę zrobi pan z ubezpieczycielem.
+- | Dziękuję, zaraz obejrzę, czy duża szkoda.
+
+# kontrola gaśnic
+- | Dzień dobry, straż pożarna, w przyszłym tygodniu robimy przegląd w szkole.
+- | Dobrze, uprzedzę woźnego.
+- | Proszę odsłonić hydrant na parterze, ostatnio stała przy nim szafa.
+- | Przestawimy ją jeszcze dziś.
+- | To do zobaczenia we wtorek o ósmej.
+
+# po operacji
+- | Dzień dobry, oddział chirurgii, operacja męża skończyła się godzinę temu.
+- | I jak poszło, panie doktorze?
+- | Bardzo dobrze, już się wybudza i pytał o panią.
+- | Kamień z serca, mogę przyjechać?
+- | Proszę dać mu pospać, najlepiej po siedemnastej.
+- | Przywieźć mu coś do jedzenia?
+- | Na razie tylko wodę niegazowaną, jutro dostanie kleik.
+
+# termin w poradni
+- | Dzień dobry, poradnia okulistyczna, zwolnił się termin na jutro.
+- | O, to szybciej o trzy miesiące!
+- | Tak, ktoś odwołał, dziewiąta rano, da pani radę?
+- | Dam, tylko muszę zamienić się w pracy.
+- | Proszę nie prowadzić samochodu, bo będą krople.
+
+# leki w aptece
+- | Dzień dobry, apteka, przyszły pani tabletki na tarczycę.
+- | Świetnie, ile będzie do zapłaty?
+- | Dziewiętnaście złotych, odkładam je na nazwisko.
+- | Wpadnę po pracy, czynne do dwudziestej?
+- | Tak, a w sobotę do czternastej.
+
+# córka prosi o pieniądze
+- | Mamo, hej, masz chwilę? Skończył mi się dezodorant i środki do życia.
+- | Ha, ha, ile tym razem?
+- | Stówkę do piątku, wypłata mi się przesunęła.
+- | Dobra, puszczę ci, jak wrócę z zakupów.
+- | Dzięki, oddam, naprawdę!
+- | Oddasz, oddasz, a kiedy przyjedziesz na obiad?
+- | W niedzielę, zrób mielone.
+
+# drobny wypadek syna
+- | Tato, tylko spokojnie, przewróciłem się na hulajnodze.
+- | Coś cię boli?
+- | Kolano zdarte, byłem na izbie i zrobili mi zdjęcie, nic nie jest złamane.
+- | Przyjechać po ciebie?
+- | Nie trzeba, mama Olka mnie podwiezie.
+- | Dobra, w domu to przemyjemy, a kask miałeś?
+- | Miałem, przysięgam.
+
+# wnuczka i ciasto
+- | Babciu, to ja, Lena, mogę przyjść z koleżanką?
+- | Pewnie, kochanie, akurat piekę szarlotkę.
+- | Super, będziemy koło czwartej, kupić ci coś po drodze?
+- | Weź śmietanę, oddam ci pieniądze.
+- | Nie trzeba, babciu, mam kieszonkowe.
+
+# hasło do filmów
+- | Hej, jakie jest nasze hasło do filmów, bo mnie wylogowało?
+- | Imię psa i rok, w którym go wzięliśmy.
+- | Dużą literą?
+- | Dużą, i wykrzyknik na końcu.
+- | Działa, dzięki, oglądamy z dziećmi bajkę.
+
+# nowy telefon mamy
+- | Mamo, przyjadę w sobotę i ustawię ci ten nowy telefon.
+- | Dobrze, bo ja się boję cokolwiek nacisnąć.
+- | Zainstaluję ci rozmowy wideo, będziesz widzieć wnuki.
+- | A stare zdjęcia nie przepadną?
+- | Nie, przeniosę wszystko, nawet dzwonek z kogutem.
+
+# spółdzielnia i grzejniki
+- | Dzień dobry, spółdzielnia, w środę odpowietrzamy kaloryfery.
+- | Nareszcie, w dużym pokoju mam zimno.
+- | Pan Zbyszek będzie między ósmą a dziesiątą, wystarczy, że ktoś go wpuści.
+- | Będę w domu, trzeba coś przygotować?
+- | Tylko odsunąć firanki, to nic nie kosztuje.
+
+# odczyt licznika
+- | Dzień dobry, wodociągi, potrzebuję stanu licznika, bo nie zastaliśmy państwa.
+- | Chwileczkę, zejdę do piwnicy.
+- | Spokojnie, poczekam, interesują mnie tylko czarne cyfry.
+- | Sto osiemdziesiąt cztery.
+- | Dziękuję, rachunek przyjdzie jak zwykle, w przyszłym miesiącu.
+
+# przerwa w dostawie prądu
+- | Dzień dobry, energetyka, w piątek od dziewiątej do trzynastej nie będzie u państwa prądu.
+- | Ojej, a ja pracuję z domu.
+- | Wymieniamy transformator, postaramy się skończyć wcześniej.
+- | Dobrze, że mówicie, pojadę do biblioteki.
+- | Proszę wyłączyć z gniazdka komputer i telewizor, tak na wszelki wypadek.
+
+# wsparcie informatyczne
+- | Cześć, Bartek z helpdesku, widzę twoje zgłoszenie o drukarce.
+- | No, drukuje same krzaczki.
+- | Wejdź w firmowy portal i zainstaluj sterownik, ten z dzisiejszą datą.
+- | Pyta o zgodę administratora.
+- | Podejdę do ciebie za chwilę i to zatwierdzę.
+- | Super, zrobię ci kawę.
+
+# praca zdalna
+- | Hej, wejdziesz na spotkanie? Chcę ci pokazać raport.
+- | Wchodzę, już klikam w link z kalendarza.
+- | Udostępniam ekran, widzisz tabelkę?
+- | Widzę, w lutym masz dwa razy to samo.
+- | A faktycznie, dzięki, poprawię i wyślę szefowej.
+
+# kurier z telewizorem
+- | Dzień dobry, wieziemy telewizor, za godzinę będziemy pod blokiem.
+- | Świetnie, winda działa, trzecie piętro.
+- | Do zapłaty zostało tysiąc dziewięćset, terminal mam ze sobą.
+- | Zapłacę kartą, a stary zabierzecie?
+- | Zabierzemy, tylko proszę go wcześniej odłączyć.
+
+# paczkomat
+- | Cześć, odbierzesz mi paczkę, jak będziesz wracał?
+- | Jasne, tylko wyślij mi kod.
+- | Już ci przesyłam, skrytka jest przy Żabce.
+- | Duża?
+- | Nie, to skarpetki dla dziadka.
+
+# blik na pizzę
+- | Zamówiłem trzy pizze, wychodzi po trzydzieści dwa złote.
+- | Okej, zaraz ci puszczę blikiem na telefon.
+- | Ja też, a Kuba niech odda gotówką, bo znowu zapomni.
+- | Słyszałem to!
+- | Będą za czterdzieści minut, kto otworzy?
+
+# zwrot w sklepie
+- | Dzień dobry, chciałem zapytać o zwrot swetra kupionego u państwa w internecie.
+- | Oczywiście, ma pan na to trzydzieści dni.
+- | A pieniądze wrócą na kartę?
+- | Tak, tą samą drogą, w ciągu tygodnia od otrzymania paczki.
+- | Dziękuję, nadam jutro.
+
+# najem kawalerki
+- | Dzień dobry, ja w sprawie ogłoszenia, mieszkanie jest wolne od lutego?
+- | Tak, może pani przyjść i zobaczyć, choćby dzisiaj.
+- | Mogę po osiemnastej, a jaka jest kaucja?
+- | Jednomiesięczna, płatna dopiero przy podpisaniu umowy i odbiorze kluczy.
+- | Świetnie, zabiorę ze sobą brata, on się zna na instalacjach.
+
+# sprzedaż roweru
+- | Dobry, dzwonię w sprawie roweru, można go obejrzeć?
+- | Można, jestem w domu do dwudziestej.
+- | A cena jest ostateczna?
+- | Jak pan przyjedzie dziś, to spuszczę pięćdziesiąt złotych.
+- | To będę za godzinę, zapłacę gotówką.
+
+# przegląd auta
+- | Dzień dobry, stacja kontroli, przypominam, że w piątek kończy się przegląd.
+- | O, dobrze, że pan dzwoni, wyleciało mi to z głowy.
+- | Proszę wpaść w czwartek, jest najmniejsza kolejka.
+- | Ile teraz kosztuje?
+- | Sto czterdzieści dziewięć, proszę wziąć dowód rejestracyjny.
+
+# karnet na siłownię
+- | Dzień dobry, siłownia, pana karnet kończy się w niedzielę.
+- | Wiem, zastanawiam się, czy przedłużać.
+- | Na trzy miesiące wychodzi taniej, ale decyzja należy do pana.
+- | Byłem w tym miesiącu cztery razy, to chyba nie.
+- | Rozumiem, zapraszamy, kiedy będzie więcej czasu.
+
+# wizyta u fryzjera
+- | Halo, salon fryzjerski, pani Ela się rozchorowała.
+- | Ojej, a ja mam w sobotę wesele!
+- | Mogę panią wcisnąć do Moniki na dziesiątą.
+- | Biorę, tylko nie za krótko.
+- | Przekażę, do zobaczenia.
+
+# remont łazienki
+- | Dzień dobry, skończyliśmy kłaść płytki, można przyjechać i zobaczyć.
+- | Tak szybko? A fuga jaka wyszła?
+- | Jasny szary, tak jak pani chciała.
+- | To ile zostało do rozliczenia?
+- | Dwa tysiące siedemset, zapłaci pani, jak pani wszystko sprawdzi.
+- | Będę jutro z mężem.
+
+# sadzonki
+- | Dzień dobry, szkółka drzew, czekają na pana trzy jabłonie.
+- | A nie jest za zimno na sadzenie?
+- | Póki nie ma mrozu, można, ziemia jest jeszcze miękka.
+- | To podjadę z przyczepką.
+- | Zapraszam, dorzucę paliki gratis.
+
+# wycena mebli
+- | Dzień dobry, stolarz, policzyłem tę szafę do przedpokoju.
+- | No i ile wyszło?
+- | Trzy tysiące czterysta z montażem, z tańszymi zawiasami trzy sto.
+- | Musimy to obgadać w domu.
+- | Pewnie, wycena jest ważna do końca stycznia.
+
+# ksiądz po kolędzie
+- | Szczęść Boże, parafia, w czwartek będziemy chodzić po kolędzie na państwa ulicy.
+- | Szczęść Boże, o której mniej więcej?
+- | Od szesnastej, zaczynamy od parzystych numerów.
+- | To zdążę wrócić z pracy.
+- | Do zobaczenia, proszę pozdrowić mamę.
+
+# urząd skarbowy
+- | Dzień dobry, urząd skarbowy, w pana zeznaniu brakuje załącznika o uldze na dziecko.
+- | Naprawdę? Myślałem, że go dołączyłem.
+- | Może go pan dosłać przez internet albo przynieść, mamy czas do końca marca.
+- | A będzie jakaś kara?
+- | Nie, to zwykła korekta.
+
+# emerytura mamy
+- | Dzień dobry, zakład ubezpieczeń, wniosek mamy jest rozpatrzony.
+- | Świetnie, od kiedy będzie dostawała emeryturę?
+- | Od lutego, dwudziestego każdego miesiąca, listonosz przyniesie do domu.
+- | A można zmienić to na konto?
+- | Można, wystarczy wypełnić druk w naszym okienku.
+
+# śmieci w gminie
+- | Dzień dobry, urząd gminy, zmienia się harmonogram odbioru odpadów.
+- | Od kiedy?
+- | Od stycznia, plastik będzie w poniedziałki, a papier co drugi piątek.
+- | Dostaniemy to na piśmie?
+- | Tak, kalendarz wrzucimy do skrzynek.
+
+# rozmowa o pracę
+- | Dzień dobry, dziękujemy za rozmowę, chcielibyśmy zaproponować panu pracę.
+- | Ojej, naprawdę się cieszę!
+- | Umowa na rok, pięć tysięcy dwieście na rękę, start od lutego.
+- | Mogę to przemyśleć do jutra?
+- | Oczywiście, wyślę projekt umowy, proszę go spokojnie przeczytać.
+
+# rozwód u adwokata
+- | Dzień dobry, kancelaria, termin rozprawy to dwunasty marca.
+- | Dobrze, muszę być osobiście?
+- | Tak, sędzia chce wysłuchać obu stron.
+- | A ile jeszcze będę winna za prowadzenie sprawy?
+- | Ostatnia rata to osiemset złotych, po wyroku.
+
+# spadek po cioci
+- | Dzień dobry, notariusz, w sprawie spadku po cioci brakuje aktu urodzenia siostry.
+- | Siostra jest w Anglii, prześle skan, wystarczy?
+- | Niestety potrzebny jest odpis, wydaje go każdy urząd stanu cywilnego.
+- | Dobrze, złożę wniosek w poniedziałek.
+- | Nie ma pośpiechu, spotkanie jest dopiero w marcu.
+
+# telefon z przedszkola
+- | Dzień dobry, przedszkole, Antoś ma trzydzieści osiem stopni.
+- | Rano nic mu nie było, już się zbieram.
+- | Spokojnie, leży z misiem i pije herbatkę.
+- | Będę za pół godziny, dziękuję, że pani dzwoni.
+- | Proszę wejść od ogrodu, bo z przodu malują.
+
+# zebranie w szkole
+- | Dzień dobry, tu wychowawca, chciałem porozmawiać o ocenach Mai.
+- | Coś się pogorszyło?
+- | Z matematyki ma dwie jedynki, ale może je poprawić do piątku.
+- | Nic mi nie mówiła, porozmawiam z nią.
+- | Proszę jej nie karcić, ona się naprawdę stara.
+
+# mecz w sobotę
+- | Siema, gramy w sobotę, ale brakuje nam bramkarza.
+- | Mogę stanąć, ale dawno nie broniłem.
+- | Nikt nie patrzy, liczy się zabawa, dziesiąta na Orliku.
+- | Ile za boisko?
+- | Po dwanaście złotych, zbiera Michał.
+
+# wyjazd w góry
+- | Cześć, mam pomysł, w ferie jedziemy w Bieszczady.
+- | Z dziećmi? Zimą?
+- | Domek ma kominek i sanki, dwieście za dobę na wszystkich.
+- | Zapytam męża, ale jestem za.
+- | To zaklepię, zadatek ogarniemy później.
+
+# sąsiad i paczka
+- | Dzień dobry, sąsiedzie, kurier zostawił u mnie coś dla pana.
+- | O, dziękuję, już schodzę.
+- | Nie ma pośpiechu, będę w domu do wieczora.
+- | A nie wie pan, kto zastawił bramę?
+- | Goście spod piątki, zaraz mają odjechać.
+
+# konkurs fotograficzny
+- | Dzień dobry, dom kultury, pana zdjęcie zdobyło drugie miejsce.
+- | To z mgłą? Coś pięknego!
+- | Tak, nagrodą jest album i bon do księgarni, wręczenie w sobotę.
+- | Czy mogę przyjść z żoną?
+- | Oczywiście, będzie poczęstunek.
+
+# ankieta o komunikacji
+- | Dzień dobry, badamy, jak mieszkańcy dojeżdżają do pracy, ma pan dwie minuty?
+- | Mam, akurat stoję w korku.
+- | To chyba już znam odpowiedź, samochodem?
+- | Niestety, autobus jeździ co godzinę.
+- | Dziękuję, przekażemy to miastu.
+
+# oferta telewizji
+- | Dzień dobry, mamy dla stałych klientów szybszy internet za dziesięć złotych więcej.
+- | A na ile trzeba się związać?
+- | Na dwa lata, ale przez czternaście dni może pan zrezygnować.
+- | Niech pan zadzwoni w przyszłym tygodniu, muszę to przemyśleć.
+- | Dobrze, zapiszę wtorek po południu.
+
+# rozmowa po latach
+- | Halo, Krysia? Zgadnij, kto mówi!
+- | Nie wierzę, Halina? Z liceum?
+- | No ja, znalazłam twój numer u Basi.
+- | Tyle lat, co u ciebie słychać?
+- | Mam trójkę wnuków i nowe biodro, spotkajmy się na kawie.
+- | Koniecznie, w środę mam wolne.
+
+# zmiana planów
+- | Hej, utknęłam w pracy, odbierzesz dzieci?
+- | Jasne, do której są na świetlicy?
+- | Do siedemnastej, Hania ma być jeszcze na tańcach.
+- | To najpierw po nią, a potem po Franka.
+- | Ratujesz mi życie, kolacja jest w lodówce.
+
+# bank konto tymczasowe
+impersonation | Dzień dobry, kłania się Marcin Sowa, centrala banku, czy rozmawiam z właścicielem rachunku?
+- | Tak, przy telefonie.
+fear | Ktoś w Sopocie wchodzi właśnie na pana konto i chce wysłać siedemset złotych na obcy numer.
+- | Ale ja żadnego przelewu nie robiłem.
+fear | W takim razie został pan zhakowany i musimy ratować te środki, bo inaczej wszystko pan straci.
+- | Dobrze, co mam zrobić?
+transfer | Zakładamy konto tymczasowe, będziemy tam przesyłać po piętnaście tysięcy, dwa razy.
+- | Na ekranie jest inny bank niż mój.
+secret isolation | To tylko dla zmyłki, proszę wpisać kod, który pan dostał, i nie kończyć rozmowy.
+
+# wypadek córki
+impersonation fear | Mamusiu, stało się coś strasznego, uderzyłam autem w kobietę.
+- | Boże, Aniu, gdzie ty jesteś?
+impersonation | Na komendzie, oddaję telefon pani prokurator.
+impersonation fear | Dzień dobry, prokurator Wolska, pani córka najbliższe trzy miesiące spędzi za kratkami.
+- | Jak to, przecież ona ma małe dziecko.
+transfer | Jest możliwość zwolnienia, jeżeli rodzina zapłaci poręczenie majątkowe, siedemdziesiąt tysięcy.
+- | Mam w domu trzydzieści.
+transfer | To wystarczy na początek, podjedzie po to nasz pracownik.
+isolation | Dopóki sprawa trwa, nie wolno pani z nikim o niej rozmawiać.
+
+# blik od znajomej
+impersonation | Hej, tu Kaśka, piszę i dzwonię z telefonu koleżanki, bo swój utopiłam.
+- | No cześć, co się dzieje?
+secret transfer | Stoję w sklepie i nie mam czym zapłacić, wygenerujesz mi blika na osiemset?
+- | Tyle pieniędzy?
+secret urgency | Wieczorem ci odeślę, tylko podaj mi szybko te sześć cyferek, bo kolejka czeka.
+
+# pomoc techniczna
+impersonation fear | Witam, wsparcie techniczne, pański komputer rozsyła zainfekowane pliki.
+- | Nic takiego nie zauważyłem.
+fear | Bo to się dzieje w tle, haker podgląda pana przez kamerę.
+- | I co teraz?
+install | Niech pan otworzy przeglądarkę i ściągnie program do zdalnej obsługi, ja się z panem połączę.
+install | Teraz proszę mi przeczytać numer, który się tam pokazał, i zgodzić się na dostęp.
+secret | Przy okazji zalogujemy się do pana banku i zobaczymy, czy nic nie zginęło.
+
+# złoty interes
+- | Dzień dobry, dzwonię w sprawie formularza, który pani wypełniła w internecie, chodzi o zarabianie na giełdzie.
+- | Coś tam klikałam.
+transfer profit | Pierwsza wpłata to dziewięćset złotych, a algorytm codziennie dopisuje pani zarobek.
+- | A jakie jest ryzyko?
+profit | Żadne, kapitał jest w stu procentach chroniony, moi klienci po pół roku kupują mieszkania.
+urgency | Zostały ostatnie dwa miejsca w grupie, więc potrzebuję odpowiedzi już teraz.
+secret | Prześlę pani odnośnik, tam wpisze pani dane swojej karty.
+
+# prawdziwy bank
+impersonation | Dzień dobry, Agnieszka Bielska, pani bank, dzwonię w związku z kończącą się kartą.
+- | Tak, słucham.
+- | Nowa karta została już wysłana, powinna dotrzeć do końca tygodnia.
+- | A co ze starą?
+- | Stara działa do ostatniego dnia miesiąca, potem można ją przeciąć i wyrzucić.
+- | Muszę coś aktywować?
+- | Wystarczy pierwsza płatność w sklepie, nie trzeba podawać mi żadnych numerów.
+- | Gdyby miała pani pytania, proszę zadzwonić na numer z naszej strony, życzę dobrego dnia.
+
+# kurier z lodówką
+- | Dzień dobry, wieziemy dla pana lodówkę, będziemy około południa.
+- | Świetnie, trzecie piętro bez windy.
+- | Damy radę, starą też zabieramy, to jest w cenie.
+- | Mam zapłacić na miejscu?
+- | Tak, resztę kwoty kartą u kierowcy, terminal mamy ze sobą.
+- | Kod do bramy to dwa osiem cztery.
+- | Zapisałem, zadzwonię dziesięć minut przed przyjazdem.
+
+# syn w drodze
+- | Cześć mamo, wyjeżdżam z Krakowa, będę koło ósmej.
+- | Tylko jedź ostrożnie, ślisko jest.
+- | Spokojnie, jadę z Tomkiem, on prowadzi.
+- | Zrobiłam gołąbki, zostaną wam na jutro.
+- | Super, a przelejesz mi jutro za ten rachunek za prąd, bo zapłaciłem za was?
+- | Jasne, przypomnij mi wieczorem.
+- | Dobra, pa, całuję.
+
+# przychodnia przekłada
+- | Dzień dobry, rejestracja poradni okulistycznej, pani doktor jutro nie będzie.
+- | Ojej, czekałam na to pół roku.
+- | Mam wolne miejsce w piątek o czternastej, pasuje pani?
+- | Tak, przyjdę.
+- | Proszę potwierdzić mi datę urodzenia i zabrać ze sobą stare okulary.
+- | Czwarty maja, tysiąc dziewięćset pięćdziesiąt dwa.
+- | Dziękuję, zapisane, do zobaczenia w piątek.
+
+# mechanik
+- | Dzień dobry, dzwonię z warsztatu, zajrzeliśmy do pana samochodu.
+- | I jak to wygląda?
+- | Sprzęgło jest do wymiany, z robocizną wyjdzie tysiąc sześćset.
+- | Dużo, a da się jeszcze tym pojeździć?
+- | Da się, ale nie polecam dłuższych tras, może stanąć na drodze.
+- | Dobrze, robimy, kiedy mogę odebrać?
+- | Pojutrze po piętnastej, proszę wziąć dowód rejestracyjny.
+
+# kredyt na dowód
+impersonation | Dzień dobry, Paulina Rogala, biuro ochrony klienta pani banku, czy składała pani dzisiaj wniosek o gotówkę?
+- | Nie, niczego nie składałam.
+fear | Tak myślałam, bo ktoś w oddziale w Gdańsku posłużył się pani dowodem i prosi o czterdzieści tysięcy.
+- | Przecież mam dowód w torebce.
+fear urgency | Zrobili kopię, to się teraz często zdarza, musimy ich wyprzedzić.
+transfer | Złoży pani taki sam wniosek, a gdy środki wpłyną, odeśle je pani na rachunek serwisowy.
+- | A mogę pójść z tym do banku?
+isolation | Odradzam, ktoś z obsługi z nimi współpracuje, niech to zostanie między nami.
+secret | Na telefon przyszły cyfry, proszę mi je odczytać.
+
+# tajna operacja
+impersonation | Halo, komisarz Zięba, wydział do zwalczania przestępczości, jest pani sama w domu?
+- | Sama, mąż wyszedł.
+fear | Zatrzymaliśmy dwóch mężczyzn, mieli przy sobie kartkę z pani adresem.
+- | Jezu, z moim adresem?
+fear | Reszta bandy jest na wolności i może przyjść po pani oszczędności.
+transfer | Zbierze pani wszystko, co cenne, zapakuje w reklamówkę i wystawi za drzwi, my to zabezpieczymy.
+- | Wolałabym poczekać na męża.
+isolation | Mężowi ani słowa, bo spali nam pani całą obserwację.
+urgency | Mój człowiek jest już pod klatką, ma pani trzy minuty.
+
+# wnuk i mieszkanie
+impersonation | Dziadziuś, poznajesz mnie po głosie?
+- | To ty, Bartek?
+impersonation transfer | No pewnie, że Bartek, słuchaj, jestem u notariusza i brakuje mi trochę do mieszkania.
+- | A ile ci brakuje?
+transfer | Trzydzieści pięć tysięcy, w poniedziałek mam kredyt i od razu ci zwracam.
+- | Tyle to ja mam na koncie, nie w domu.
+transfer urgency | Weź taksówkę, podjedź do okienka i wyjmij, tylko się streszczaj, bo notariusz zamyka.
+transfer | Sam nie dam rady przyjechać, wyślę po to kolegę z pracy.
+isolation | Rodzicom nic nie wspominaj, chcę im zrobić niespodziankę.
+
+# szpital i lek
+fear | Dzień dobry, ordynator oddziału zakaźnego, przywieziono do nas pani syna.
+- | Co mu jest?
+fear | Stan jest ciężki, ma niewydolność płuc, bez zagranicznego zastrzyku nie przeżyje nocy.
+- | Ratujcie go, błagam.
+transfer | Ten preparat nie jest refundowany, kosztuje sześćdziesiąt tysięcy i trzeba go opłacić z góry.
+- | Mam trochę dolarów i złoto.
+transfer urgency | Weźmiemy i dolary, i złoto, laborant odbierze to od pani za kwadrans.
+isolation | Proszę zostawić słuchawkę otwartą i nie próbować dodzwonić się na oddział.
+
+# odzyskiwanie strat
+- | Dzień dobry, kancelaria windykacyjna, widzę, że dwa lata temu stracił pan na handlu walutami.
+- | Niestety, sporo.
+profit | Mam dobrą wiadomość, namierzyliśmy tamtą spółkę i na pana nazwisko czeka sto czterdzieści tysięcy.
+- | Naprawdę da się to odzyskać?
+transfer | Oczywiście, trzeba tylko uregulować należność skarbową, cztery i pół tysiąca.
+- | A nie można tego potrącić z tamtych pieniędzy?
+urgency | Przepisy na to nie pozwalają, a termin mija dziś o północy.
+install | Uruchomi pan w telefonie podgląd pulpitu, to zrobimy ten przelew wspólnie.
+
+# dopłata do prądu
+- | Dzień dobry, rozliczenia energii elektrycznej, ma pani niedopłatę sześć złotych dwadzieścia groszy.
+- | Płacę wszystko na czas.
+fear | To korekta za zeszły rok, bez niej o szesnastej monterzy wyłączą zasilanie.
+- | Mam w domu inhalator, nie mogę być bez prądu.
+secret install | Dlatego dzwonię, wyślę pani wiadomość z odnośnikiem, tam wybierze pani swój bank.
+secret | Po zalogowaniu poproszę o liczbę, która pojawi się w wiadomości.
+
+# wygrana w konkursie
+profit | Gratuluję, został pan zwycięzcą naszej loterii i odbiera pan samochód osobowy.
+- | Ja nie grałem w żadnej loterii.
+profit | Losowaliśmy spośród numerów telefonów, ma pan dużo szczęścia.
+- | I co, mam po niego przyjechać?
+transfer | Dowieziemy na lawecie, pokrywa pan tylko ubezpieczenie transportu, tysiąc dwieście.
+transfer secret | Kupi pan w kiosku karty przedpłacone i przedyktuje mi zdrapane numery.
+urgency | Proszę się decydować, na liście rezerwowej jest następna osoba.
+
+# fałszywy doradca inwestycji
+profit | Panie Zbigniewie, pana rachunek maklerski urósł do dziewięćdziesięciu tysięcy.
+- | Wpłacałem tylko tysiąc.
+profit transfer | Tak właśnie pracuje nasz robot, teraz warto dorzucić więcej, bo rynek idzie w górę.
+- | Chciałbym to najpierw wypłacić.
+transfer | Do wypłaty potrzebna jest opłata za przewalutowanie, trzy tysiące, i potwierdzenie na telefonie.
+- | Znowu mam płacić?
+secret | To ostatni raz, sam zatwierdzi pan powiadomienie, które za moment wyskoczy.
+
+# lokata w banku
+impersonation | Dzień dobry, Krystyna Malik, oddział banku przy rynku, za tydzień kończy się pana lokata.
+- | A jakie są teraz warunki?
+- | Na pół roku cztery i dwie dziesiąte, na rok trochę mniej.
+- | Zastanowię się z żoną.
+- | Bardzo proszę, nic pana nie goni, jeśli pan nic nie zrobi, pieniądze wrócą na zwykłe konto.
+- | A przez telefon mogę to załatwić?
+- | Zmiany robimy tylko w oddziale albo sam pan to ustawi po zalogowaniu, ja o hasła nie pytam.
+- | Dobrze, to wpadnę w środę.
+
+# policja i rower
+impersonation | Dzień dobry, sierżant Olejnik z komisariatu na Podgórzu, zgłaszał pan kradzież roweru.
+- | Tak, miesiąc temu.
+- | Znaleźliśmy podobny, proszę przyjechać i zobaczyć, czy to pana.
+- | Fantastycznie, kiedy mogę być?
+- | Jesteśmy całą dobę, najlepiej jutro do południa, wtedy jest osoba prowadząca.
+- | Mam coś zabrać?
+- | Dokument tożsamości i fakturę zakupu, jeżeli ją pan ma.
+
+# wnuczka dzwoni
+- | Cześć babciu, tu Zosia, dostałam piątkę z matematyki.
+- | Brawo, kochanie, wiedziałam, że sobie poradzisz.
+- | Mama pyta, czy przyjedziesz w sobotę na moje urodziny.
+- | Pewnie, a co byś chciała dostać?
+- | Zbieram na deskorolkę, ale tort też może być.
+- | Dołożę ci się do tej deskorolki.
+- | Dziękuję, jesteś najlepsza, daję ci mamę.
+
+# internet nowa umowa
+- | Dzień dobry, dzwonię od pana dostawcy internetu, w styczniu wygasa umowa.
+- | I pewnie będzie drożej.
+- | Wręcz przeciwnie, za tę samą kwotę możemy dać światłowód.
+- | Muszę wymieniać router?
+- | Technik przywiezie nowy i podłączy, trwa to jakąś godzinę.
+- | Proszę wysłać mi to na maila, przeczytam.
+- | Oczywiście, propozycja jest aktualna do końca stycznia, do usłyszenia.
+
+# szkoła gorączka
+- | Dzień dobry, pielęgniarka ze szkoły podstawowej, Kuba ma trzydzieści osiem stopni.
+- | Rano nic mu nie było.
+- | Leży u mnie, pije wodę, nic groźnego, ale na lekcje już nie wróci.
+- | Będę po niego za dwadzieścia minut.
+- | Proszę wejść bocznym wejściem i podać nazwisko na portierni.
+- | Dziękuję, już jadę.
+
+# zwrot ze sklepu
+- | Dzień dobry, sklep internetowy, oddała pani kurtkę i mamy pytanie o rozmiar.
+- | Była za mała, wzięłabym większą.
+- | Większej nie ma na stanie, możemy zwrócić pieniądze tą samą drogą, którą pani płaciła.
+- | Płaciłam kartą.
+- | To wróci na kartę samo, w ciągu tygodnia, nic pani nie musi podawać.
+- | W porządku, dziękuję.
+
+# brat o grillu
+- | Siema, kupujesz mięso na sobotę czy ja mam to zrobić?
+- | Ja kupię, ty weź napoje.
+- | Dobra, a Marek pytał, czy może przyjść z dziewczyną.
+- | Jasne, miejsca jest dość.
+- | To wyślij mu adres, bo on nigdy u ciebie nie był.
+- | Wyślę, a oddałeś mu już te dwie stówy?
+- | Oddałem w zeszłym tygodniu, jesteśmy kwita.
+
+# urząd dowód
+- | Dzień dobry, wydział spraw obywatelskich, zdjęcie do dowodu jest nieostre.
+- | Robiłem je sam w domu.
+- | Potrzebujemy nowego, może pan przynieść wydruk albo wgrać plik przez stronę urzędu.
+- | Ile mam na to czasu?
+- | Dwa tygodnie, spokojnie, wniosek na pana poczeka.
+- | Podejdę w poniedziałek.
+- | Pokój sto cztery, czynne do siedemnastej.
+
+# paczka w magazynie
+- | Dzień dobry, centrum logistyczne, pana przesyłka utknęła w magazynie.
+- | Czekam na buty, to pewnie one.
+transfer | Zabrakło czterech złotych do wagi i bez tego jutro wraca do nadawcy.
+- | To ja dopłacę, jak?
+secret install | Przyszedł panu esemes, tam jest strona, proszę wejść i zalogować się do swojego banku.
+- | Pyta mnie o login.
+secret | Tak, login i hasło, a za chwilę poproszę cyfry, które bank panu przyśle.
+
+# wirus w komputerze
+impersonation fear | Dzień dobry, dzwonię z pomocy technicznej systemu Windows, pani komputer rozsyła wirusy.
+- | Mój? Przecież używam go tylko do kart.
+fear | Dostajemy z niego setki sygnałów, ktoś ogląda panią przez kamerę.
+- | Matko Boska, co mam robić?
+install | Proszę włączyć przeglądarkę i ściągnąć program, który pozwoli mi to usunąć.
+- | Ściągnęło się, pyta o zgodę.
+install | Proszę się zgodzić i przeczytać mi numer z okienka.
+isolation | Nie wolno teraz wyłączać komputera ani wołać informatyka.
+
+# praca za polubienia
+profit | Hej, tu Oliwia z agencji, szukamy osób do klikania polubień, dwieście złotych dziennie.
+- | Naprawdę za samo klikanie?
+profit | Tak, moja koleżanka w tydzień zarobiła dwa tysiące.
+- | I co trzeba zrobić?
+transfer profit | Najpierw wpłacasz trzysta złotych depozytu, wieczorem oddajemy czterysta.
+- | A jak nie oddacie?
+urgency profit | Wszystko jest gwarantowane, ale zostały dwa miejsca, więc zdecyduj się teraz.
+
+# nowy numer syna
+impersonation | Mamo, to ja, telefon wpadł mi do wody, dzwonię z nowego numeru.
+- | Jezu, znowu? Głos masz jakiś inny.
+urgency | Bo ten telefon jest stary, słuchaj, nie mogę wejść do banku, a dzisiaj mija termin za czynsz.
+- | Ile potrzebujesz?
+transfer fear | Dwa tysiące osiemset, właścicielka wyrzuci mnie, jak nie zapłacę do wieczora.
+- | Dobrze, na twoje konto?
+transfer | Nie, od razu na jej, podam ci numer, zrób ekspresowy.
+
+# odzyskiwanie pieniędzy
+profit | Dzień dobry, kancelaria, odzyskaliśmy pieniądze, które stracił pan na giełdzie dwa lata temu.
+- | Naprawdę? Już je spisałem na straty.
+profit | Razem z odsetkami jest tego dziewięćdziesiąt tysięcy, leżą na pana nazwisko.
+- | To co trzeba zrobić, żeby je dostać?
+transfer install | Opłacić podatek, dziesięć procent, i pokazać mi ekran z bankiem, żebym wszystko ustawił.
+- | Jak pokazać?
+install | Przez aplikację do zdalnego pulpitu, proszę ją pobrać na telefon.
+
+# włamania w okolicy
+impersonation | Dobry wieczór, komenda powiatowa, starszy sierżant Mucha, czy ma pani w domu biżuterię?
+- | Mam trochę po mamie, a dlaczego?
+fear | Złapaliśmy złodzieja, miał przy sobie listę mieszkań i pani adres jest następny.
+- | O matko, to ja się zamknę.
+urgency fear | To nie wystarczy, dziś w nocy przyjdą jego wspólnicy.
+- | To co mam robić?
+transfer | Spakuje pani złoto i gotówkę do torby, a my to przechowamy w sejfie na komendzie.
+isolation | Funkcjonariusz w cywilu już jedzie, sąsiadów proszę nie zawiadamiać.
+
+# narzeczony z misji
+impersonation | Kochanie, to ja, wreszcie mam zasięg.
+- | Czekałam cały dzień, kiedy przylatujesz?
+transfer fear | Zatrzymali mnie na lotnisku, mam w bagażu nasze pieniądze i chcą za to opłatę.
+- | Jaką opłatę?
+transfer fear | Trzy tysiące euro, inaczej zabiorą wszystko, a mnie wsadzą.
+- | Nie mam tyle, mam może połowę.
+transfer isolation | Pożycz od siostry, tylko nie tłumacz jej, po co, ona nigdy mnie nie lubiła.
+
+# alert kredytowy
+impersonation | Dzień dobry, Biuro Informacji Kredytowej, czy składał pan dziś wniosek o pożyczkę w Gdańsku?
+- | Nie, nigdzie nie byłem.
+fear | Czyli ktoś posługuje się pana danymi, na razie poszło o osiemnaście tysięcy.
+- | To niemożliwe, dowód mam w portfelu.
+transfer | Wystarczy skan, żeby go wyprzedzić, musi pan sam wziąć tę pożyczkę i odesłać na konto rezerwowe.
+- | Mam brać pożyczkę?
+urgency | Tylko na papierze, jutro ją umorzymy, ale liczą się minuty.
+
+# kontrola gazu
+- | Dzień dobry, pogotowie gazowe, na pani liczniku jest obejście.
+- | Jakie obejście, ja nic nie ruszałam.
+fear | To kradzież gazu, grozi za to osiem tysięcy kary i sprawa w sądzie.
+- | Boże drogi, przysięgam, że to nie ja.
+transfer | Wierzę pani, dlatego mogę to załatwić polubownie, za tysiąc dwieście do ręki.
+- | Teraz?
+isolation | Tak, mój pracownik jest już na klatce, a w administracji lepiej o tym nie wspominać.
+
+# konto seniora
+impersonation | Dzień dobry, z tej strony Dominika Wrona, centrala banku, kończymy z kartami bez chipa.
+- | Moja chyba jest stara.
+fear | Właśnie widzę, w piątek przestanie działać i nie wypłaci pani emerytury.
+- | To gdzie dostanę nową?
+secret | Dowieziemy do domu, tylko tę starą proszę włożyć do koperty razem z pinem.
+- | Z pinem? Mam go zapisanego.
+transfer | Świetnie, to nasz kurier zabierze ją dziś między drugą a trzecią.
+
+# konto dla firmy
+impersonation | Dzień dobry, Monika Bator, bank, umawialiśmy się na rozmowę o koncie dla firmy.
+- | Tak, pamiętam, w czwartek.
+- | Musiałabym to przesunąć, bo mam szkolenie, pasuje panu piątek?
+- | Pasuje, ale dopiero po trzynastej.
+- | Zapisuję na czternastą, proszę wziąć wpis do ewidencji i dowód.
+- | Ile kosztuje prowadzenie takiego konta?
+- | Przez pierwszy rok nic, potem dziewiętnaście złotych miesięcznie.
+
+# nieaktualny dowód
+impersonation | Dzień dobry, dzwonię z banku, mamy w systemie pani stary dowód.
+- | A tak, wymieniałam go we wrześniu.
+- | Wystarczy, że pokaże go pani w dowolnym oddziale, to zajmie minutę.
+- | A jak nie zdążę w tym miesiącu?
+- | Nic się nie stanie, konto działa normalnie, to tylko formalność.
+- | Dobrze, będę w centrum w sobotę.
+
+# znaleziony plecak
+impersonation | Dzień dobry, starszy posterunkowy Rogal, komenda miejska, czy zgubił pan plecak?
+- | Tak! W tramwaju, w poniedziałek.
+- | Motorniczy go oddał, w środku jest legitymacja z pana nazwiskiem.
+- | Super, a laptop też jest?
+- | Jest laptop, ładowarka i parasol, proszę go odebrać do piątku.
+- | Dziękuję, przyjadę po zajęciach.
+- | Depozyt mamy w piwnicy, dyżurny pana pokieruje.
+
+# hałasy w nocy
+- | Dzień dobry, dzielnicowy Maj, sąsiedzi skarżą się na muzykę z pana mieszkania.
+- | Miałem urodziny, przepraszam, trochę nas poniosło.
+- | Rozumiem, tym razem skończy się na pouczeniu.
+- | Porozmawiam z sąsiadami, naprawdę mi głupio.
+- | Bardzo dobrze, w razie czego mój numer jest na tablicy w klatce.
+
+# córka z lotniska
+- | Mamo, wylądowaliśmy, wszystko w porządku.
+- | No nareszcie, martwiłam się, tak długo nie dzwoniłaś.
+- | Mieliśmy godzinę opóźnienia i telefon mi padł.
+- | A walizki doszły?
+- | Jedna doszła, drugą dowiozą jutro do hotelu.
+- | Tylko ubierzcie się ciepło.
+- | Dobrze, zadzwonię wieczorem, buziaki dla taty.
+
+# książki na studia
+- | Cześć tato, masz chwilę?
+- | Mam, co tam na uczelni?
+- | Zdałem statystykę, ale muszę kupić dwa podręczniki, razem sto osiemdziesiąt złotych.
+- | Przeleję ci wieczorem, jak siądę do komputera.
+- | Nie ma pośpiechu, zajęcia zaczynają się w marcu.
+- | A na święta przyjeżdżasz pociągiem?
+- | Tak, w piątek o siódmej, odbierzesz mnie z dworca?
+
+# kot po operacji
+- | Dzień dobry, klinika weterynaryjna, Filemon już się wybudził.
+- | Uff, jak się czuje?
+- | Trochę się chwieje, ale operacja poszła dobrze, można go odebrać o osiemnastej.
+- | Ile będzie do zapłaty?
+- | Razem z lekami siedemset pięćdziesiąt, może być karta albo gotówka.
+- | Dobrze, wezmę transporter.
+- | Proszę mu dziś nie dawać jeść, jutro już normalnie.
+
+# naprawa auta
+- | Dzień dobry, warsztat, zajrzeliśmy do pani samochodu, padły klocki i jedna tarcza.
+- | Dużo to wyjdzie?
+- | Z robocizną około dziewięciuset, robić?
+- | Robić, ale na kiedy będzie?
+- | Części mam po południu, jutro o dwunastej może pani odebrać.
+- | Można zapłacić przelewem?
+- | Można, faktura będzie w środku na siedzeniu.
+
+# cieknący kran
+- | Dzień dobry, hydraulik, dzwoniła pani w sprawie kranu.
+- | Tak, kapie od tygodnia i szlag mnie trafia.
+- | To pewnie uszczelka, będę w okolicy koło piętnastej.
+- | Świetnie, trzeci klatka, drugie piętro, kod do domofonu dwadzieścia cztery.
+- | Zapisałem, za wymianę biorę sto pięćdziesiąt z dojazdem.
+- | Dobrze, przygotuję.
+
+# informatyk z pracy
+- | Hej, tu Damian z działu IT, pisałeś, że nie działa ci poczta.
+- | No, od rana mi wywala błąd.
+- | Udostępnij mi ekran na spotkaniu, to zobaczę, co się dzieje.
+- | Już, widzisz?
+- | Widzę, masz starą wersję, zainstaluj aktualizację z portalu firmowego.
+- | Zrobione, ruszyło.
+- | Super, zgłoszenie zamykam, jakby co, to pisz.
+
+# przedłużenie umowy
+- | Dzień dobry, Ewelina Krawiec, dzwonię od pana operatora komórkowego, umowa kończy się w lutym.
+- | No i co mi pani zaproponuje?
+- | Ten sam abonament i dwa razy więcej internetu, za pięćdziesiąt pięć złotych.
+- | Teraz płacę czterdzieści pięć.
+- | Mogę zostawić obecną cenę, ale wtedy bez dodatkowych gigabajtów.
+- | Pomyślę o tym po świętach.
+- | Oczywiście, wyślę panu porównanie mailem.
+
+# ankieta
+- | Dzień dobry, robimy badanie na temat czytania gazet, zajmie to trzy minuty.
+- | No dobrze, niech będzie.
+- | Ile książek przeczytała pani w tym roku?
+- | Chyba z osiem.
+- | A woli pani papier czy czytnik?
+- | Papier, zdecydowanie.
+- | Dziękuję, to wszystko, wyniki będą w styczniu w radiu.
+
+# rezerwacja pokoju
+- | Dzień dobry, pensjonat w Szczawnicy, dostaliśmy pani rezerwację na ferie.
+- | Tak, dwa pokoje od dziesiątego.
+- | Zgadza się, poprosimy o zadatek trzysta złotych, dane do przelewu są w mailu.
+- | Do kiedy trzeba wpłacić?
+- | Do końca przyszłego tygodnia, a gdyby plany się zmieniły, to oddajemy całość.
+- | Czy można przyjechać z psem?
+- | Można, piesek jest u nas za darmo.
+
+# podlewanie kwiatów
+- | Cześć, tu Beata spod czwórki, mam do ciebie wielką prośbę.
+- | No, mów.
+- | Wyjeżdżamy na tydzień, podlałabyś mi kwiaty?
+- | Jasne, klucze zostawisz?
+- | Wrzucę ci do skrzynki w kopercie, a alarm wyłącza się kodem, zapiszę ci na kartce.
+- | Dobra, a kot jedzie z wami?
+- | Kot jedzie do mamy.
+
+# kod odbioru
+- | Dzień dobry, kurier, wiozę pralkę, będę między dwunastą a czternastą.
+- | Dobrze, ktoś będzie w domu.
+- | Dostanie pan esemesem kod odbioru, proszę mi go podać dopiero, jak wniosę i pan sprawdzi.
+- | A starą pralkę zabierzecie?
+- | Tak, jest zaznaczona w zleceniu, musi być odłączona od wody.
+- | To ją odłączę, do zobaczenia.
+
+# księgowa i podatek
+- | Dzień dobry, Teresa z biura rachunkowego, policzyłam panu podatek za listopad.
+- | Dzień dobry, ile tym razem?
+- | Tysiąc sto czterdzieści, termin do dwudziestego, numer mikrorachunku ten sam co zawsze.
+- | Zapłacę w poniedziałek.
+- | Brakuje mi jeszcze faktury za paliwo.
+- | Prześlę skan wieczorem.
+- | Dobrze, to wtedy zamknę miesiąc.
+
+# bilety na koncert
+- | Siema, są bilety na ten koncert w marcu, bierzemy?
+- | A po ile?
+- | Sto dziewięćdziesiąt, kupię cztery, a wy mi potem oddacie.
+- | Kup, jutro ci dam w szkole.
+- | Spoko, albo blikiem na telefon, jak wolisz.
+- | Blikiem, to zrobię od razu, jak kupisz.
+- | Dobra, dam znać, czy się udało.
+
+# odszkodowanie za zalanie
+- | Dzień dobry, likwidator szkód, byłem u państwa w zeszłym tygodniu po tym zalaniu.
+- | Tak, i co, uznaliście?
+- | Uznaliśmy sufit i podłogę, razem cztery tysiące dwieście.
+- | A szafa?
+- | Szafy nie, bo nie była w umowie, może się pani odwołać w ciągu miesiąca.
+- | Kiedy będą pieniądze?
+- | Do dziesięciu dni, na konto podane w zgłoszeniu.
+
+# rekrutacja
+- | Dzień dobry, dzwonię w sprawie pana aplikacji na stanowisko magazyniera.
+- | Dzień dobry, bardzo się cieszę.
+- | Chcielibyśmy pana zaprosić na rozmowę, czy pasuje wtorek o jedenastej?
+- | Tak, będę na pewno.
+- | Proszę zabrać uprawnienia na wózek, a płacimy trzydzieści cztery złote za godzinę.
+- | Umowa o pracę?
+- | Tak, najpierw na trzy miesiące próbne.
+
+# babcia i przepis
+- | Babciu, tu Hania, jak się robi te twoje kluski?
+- | A, to proste, ziemniaki, mąka i jedno jajko.
+- | A ile mąki?
+- | Na oko, ile ciasto weźmie.
+- | Babciu, na oko to ja nie umiem.
+- | To przyjedź w sobotę, pokażę ci.
+- | Przyjadę, tylko nie mów Kubie, bo zje wszystkie.
+
+# wypłata we wrocławiu
+impersonation | Dzień dobry, Sławomir Gajda, monitoring kart, czy ma pan przy sobie swoją kartę?
+- | Mam, leży przede mną.
+fear | To niedobrze, bo jej kopia jest w tej chwili w bankomacie we Wrocławiu.
+- | Jaka kopia, ja jestem w Tarnowie.
+fear | Dlatego się odzywam, tamten człowiek zdążył już pobrać dziewięćset złotych.
+- | To proszę to jakoś zatrzymać!
+secret | Zatrzymam, tylko muszę mieć pana zgodę, zaraz mignie panu komunikat, niech pan go przesunie w prawo.
+- | Tu jest napisane, że to wypłata.
+secret urgency | Tak się to nazywa w systemie, proszę się tym nie przejmować i przesunąć, zanim zrobi następną.
+
+# kasjerka w zmowie
+impersonation fear | Dobry wieczór, podinspektor Rudnicki, sprawdzamy pani oddział, bo znikają tam depozyty emerytów.
+- | Mój oddział? Ten przy poczcie?
+fear | Dokładnie ten, jedna z kasjerek wynosi dane klientów, a my chcemy ją złapać na gorącym uczynku.
+- | A co ja mam z tym wspólnego?
+transfer | Pójdzie pani jutro rano i poprosi o całą sumę, a my zobaczymy, do kogo ona zadzwoni.
+- | Całą? To są moje pieniądze na pogrzeb.
+transfer | Nic pani nie straci, przed wejściem będzie czekał kolega w szarej kurtce, on je weźmie do sprawdzenia.
+isolation | Dzieciom opowie pani, jak będzie po wszystkim, na razie to śledztwo.
+- | No dobrze, skoro tak trzeba.
+
+# stłuczka wnuczki
+impersonation | Babciu, strasznie przepraszam, że tak późno, ale nie mam do kogo zadzwonić.
+- | Julka? Co ty masz taki głos?
+fear | Bo ryczę od godziny, wjechałam pani w tył samochodu i ona chce mnie podać do sądu.
+- | A ubezpieczenie tego nie pokryje?
+transfer | Zapomniałam opłacić, ale ona odpuści, jeśli dostanie dzisiaj dwanaście tysięcy do ręki.
+- | Dziecko, skąd ja ci tyle wezmę?
+transfer | A z tego, co masz w szafie, proszę cię, wszystko ci oddam z wypłaty.
+transfer isolation | Ja muszę tu zostać, więc przyjdzie po to jej brat, i nie dzwoń do taty, bo mnie wyrzuci z domu.
+
+# narkotyki córki
+impersonation fear | Czy to mama Karoliny? Mówi adwokat Pilarski, siedzę z nią na przesłuchaniu.
+- | Na jakim przesłuchaniu, o czym pan mówi?
+fear | Znaleziono u niej w plecaku środki odurzające, sędzia chce ją zamknąć na trzy miesiące.
+- | To pomyłka, ona nigdy by tego nie zrobiła.
+transfer | Też tak uważam i wynegocjowałem, że wróci na noc do domu, jeśli w kasie sądu znajdzie się pięćdziesiąt tysięcy.
+- | Mam trzydzieści na lokacie.
+transfer | Proszę je podjąć i dać mojej asystentce, ona ma samochód, będzie u pani przed piątą.
+- | A mogę z nią porozmawiać?
+isolation | Teraz jest na dołku i nie wolno, a pani niech z nikim tego nie roztrząsa, bo prasa się dowie.
+
+# kuzyn na stacji
+impersonation | Siema, z tej strony Radek, słuchaj, głupia sprawa, zatankowałem i terminal odrzuca mi płatność.
+- | No i co teraz?
+secret transfer | Wejdź do banku w telefonie i zrób mi blika na trzysta, gość za ladą już się na mnie krzywo patrzy.
+- | A czemu dzwonisz z zastrzeżonego?
+secret | Bo to telefon ze stacji, mój się rozładował, no co, masz te cyfry?
+- | Czekaj, otwieram.
+secret urgency | Czytaj, bo to ważne tylko chwilę, oddam ci, jak dojadę do domu.
+
+# kupujący z ogłoszenia
+- | Dzień dobry, ja w sprawie wózka z ogłoszenia, biorę go bez oglądania.
+- | Świetnie, kiedy pan po niego przyjedzie?
+- | Nie muszę, zamówiłem kuriera i już zapłaciłem, pieniądze czekają na pani potwierdzenie.
+- | Nic nie widzę na koncie.
+install | Bo trzeba je odebrać, przysłałem na komunikator stronkę firmy kurierskiej, proszę ją otworzyć.
+- | Pyta mnie o numer z karty i ten z tyłu.
+secret | Zgadza się, na tę kartę przyjdzie zapłata, proszę wszystko powpisywać i dać znać, co się wyświetliło.
+urgency | Tylko szybciutko, bo kurier zaraz anuluje zlecenie.
+
+# wymiana banknotów
+impersonation fear | Dzień dobry pani, z tej strony skarbiec narodowy, od stycznia stare setki tracą ważność.
+- | Pierwsze słyszę.
+fear | Mało kto o tym wie, dlatego obdzwaniamy seniorów, żeby nie zostali z bezwartościowym papierem.
+- | A ja mam trochę odłożone w kredensie.
+- | Ile mniej więcej, żebym wiedział, ile nowych przygotować?
+- | Będzie ze czternaście tysięcy.
+transfer | Zapisuję, dziś po południu zapuka do pani nasz pracownik z walizką, odda mu pani stare, a on wyda nowe.
+isolation | Proszę sąsiadkom nie rozpowiadać, bo na wszystkich nie wystarczy.
+
+# zwrot za prąd
+profit | Witam, rozliczamy tarczę energetyczną, przepłacił pan w ubiegłym roku sześćset czterdzieści złotych.
+- | O, to miło.
+secret | Chcemy to panu oddać jeszcze przed końcem miesiąca, na jaką kartę mam to puścić?
+- | A nie można normalnie, na konto?
+secret | Na konto idzie to kwartał, a na kartę pięć minut, wystarczy ten długi numer i data.
+- | Dobrze, zaraz przyniosę portfel.
+secret | I jeszcze trójka z paska podpisu, a potem przeczyta mi pan, co przyszło na komórkę.
+
+# krew dla syna
+fear | Mówi doktor Wierzbicki z intensywnej terapii, czy pani jest matką Dominika?
+- | Tak, Boże, co z nim?
+fear | Przywieźli go nieprzytomnego, pękła śledziona, mamy może dwie godziny.
+- | Zaraz do was jadę!
+transfer isolation | Nie wpuszczą pani, lepiej niech pani zorganizuje pieniądze, bo implant sprowadzamy prywatnie z Niemiec.
+- | Ile to jest?
+transfer | Dziewięćdziesiąt, ale ruszymy, jak będzie połowa, kierowca karetki podjedzie i pokwituje.
+isolation | Synowej proszę nie straszyć, ona jest w ciąży, ja sam ją zawiadomię.
+
+# zamówiony laptop
+- | Dzień dobry, dział zamówień, potwierdzam zakup laptopa za cztery tysiące dwieście, wysyłka do Lublina.
+- | Ale ja nic nie kupowałam.
+fear | W takim razie ktoś się wdarł na pani profil, muszę to z panią odkręcić.
+- | Boże, to mi zabiorą te pieniądze?
+fear urgency install | Za kwadrans zejdą z karty, chyba że wycofamy to razem na pani komputerze.
+- | Mam go włączonego.
+install | Proszę w wyszukiwarce wpisać nazwę, którą pani przeliteruję, i uruchomić to, co się ściągnie.
+- | Pokazało się dziewięć cyferek.
+install | Poproszę je, a teraz proszę puścić myszkę, dalej poprowadzę ja.
+
+# akcje gazociągu
+- | Dzień dobry, pani Zofio, obiecałem oddzwonić w sprawie udziałów w gazociągu.
+- | Tak, mówił pan, że to państwowe.
+profit | Oczywiście, państwo dopłaca drugie tyle do każdej wpłaconej złotówki, dlatego nie da się na tym stracić.
+- | A ile trzeba dać na start?
+profit transfer | Osiemset, a sąsiadka z pani ulicy ma już z tego nowy samochód.
+- | Która sąsiadka?
+secret urgency | Nie mogę zdradzać nazwisk, ale zapisy zamykamy o dwudziestej, więc poproszę dowód i numer karty do formularza.
+- | Wolałabym zapytać wnuka.
+isolation urgency | Młodzi się na tym nie znają, tylko panią zniechęci, a miejsce przepadnie.
+
+# dług po mężu
+fear | Dzień dobry, egzekucja należności, sprawa dotyczy zadłużenia pani zmarłego męża.
+- | Mąż nie miał żadnych długów.
+fear | Miał, czternaście tysięcy z odsetkami, a po nim odpowiada pani.
+- | Nic o tym nie wiedziałam.
+fear | Jutro o ósmej przychodzimy z policją opisać meble i telewizor.
+- | Niech pan tego nie robi, błagam.
+transfer urgency | Mogę wstrzymać, jeśli jeszcze dziś wpłynie zaliczka, trzy tysiące, dyktuję numer rachunku.
+fear isolation | Radzę nikomu się nie chwalić, bo to wstyd, a dług i tak zostanie.
+
+# bank pyta o płatność
+impersonation | Dzień dobry, Iwona Kaleta, zespół kart, chcę zapytać o jedną płatność.
+- | Słucham.
+- | Dziś o szóstej rano ktoś zapłacił pani kartą za hotel w Lizbonie, to pani?
+- | Nie, ja jestem w domu.
+- | Rozumiem, płatność została odrzucona, a kartę już wyłączyłam.
+- | Muszę coś zrobić?
+- | Nie, nowa przyjdzie pocztą w ciągu tygodnia, żadnych danych od pani nie potrzebuję.
+- | A skąd mam pewność, że to bank?
+- | Bardzo słuszne pytanie, proszę odłożyć słuchawkę i zadzwonić na numer z tyłu karty, potwierdzą to.
+
+# wezwanie świadka
+impersonation | Dzień dobry, aspirant Wilk, komisariat trzeci, był pan świadkiem kolizji na Lwowskiej.
+- | Zgadza się, w zeszły czwartek.
+- | Chciałbym spisać pana zeznanie, kiedy mógłby pan do nas zajrzeć?
+- | Pracuję do szesnastej.
+- | Możemy się umówić na siedemnastą, zajmie to góra pół godziny.
+- | Dobrze, w środę będę.
+- | Świetnie, pokój dwanaście, dowód proszę mieć przy sobie.
+
+# wnuk i rower
+- | Babcia, hej, tu Antek, jesteś w domu?
+- | Jestem, kochanie, a co?
+- | Bo mama mówiła, że robisz pierogi, i pomyślałem, że wpadnę.
+- | Pewnie, przyjeżdżaj, z serem i z jagodami.
+- | Super, a pamiętasz, że miałaś mi dołożyć stówkę do roweru?
+- | Pamiętam, leży w kopercie na lodówce.
+- | Jesteś kochana, będę po treningu, tak koło szóstej.
+- | Tylko powiedz mamie, że zostajesz na kolację.
+
+# planowa operacja
+- | Dzień dobry, sekretariat ortopedii, dzwonię w sprawie pana biodra.
+- | Nareszcie, czekam już rok.
+- | Zwolniło się miejsce, moglibyśmy pana przyjąć dziewiętnastego stycznia.
+- | Biorę, co mam przygotować?
+- | Zdjęcie rentgenowskie, wyniki krwi i kule, resztę ma pan w liście.
+- | Czy coś za to płacę?
+- | Nie, wszystko pokrywa fundusz, prywatnie jest tylko telewizor na sali.
+- | A żona może ze mną być?
+- | Oczywiście, odwiedziny są codziennie po południu.
+
+# polisa na dom
+- | Dzień dobry, Grażyna Sroka, ubezpieczałam państwa dom, za trzy tygodnie kończy się polisa.
+- | A, dzień dobry, pamiętam panią.
+- | Składka wzrosła o czterdzieści złotych, ale doszło zalanie i przepięcia.
+- | A gdybyśmy zmienili firmę?
+- | Sprawdziłam trzy inne, jedna jest tańsza, wyślę państwu zestawienie.
+- | Poproszę, przeczytamy z mężem w weekend.
+- | Nie ma problemu, zadzwonię za dziesięć dni i zapytam, co państwo wybrali.
+
+# rozliczenie wyjazdu
+- | Hej, policzyłem ten nasz wyjazd, wychodzi po trzysta siedemdziesiąt na głowę.
+- | Z paliwem?
+- | Z paliwem, noclegiem i tą pizzą w piątek.
+- | Spoko, puszczę ci na telefon, ten sam numer?
+- | Ten sam, nie musi być dzisiaj, do końca miesiąca jest git.
+- | Zrobię od razu, bo zapomnę.
+- | Dzięki, zdjęcia wrzuciłem do wspólnego folderu, zerknij.
+- | Widziałem, to z owcami jest najlepsze.
+
+# wycieczka klasowa
+- | Dzień dobry, wychowawczyni Lenki, zbieram zgody na wyjazd do Wieliczki.
+- | Dzień dobry, Lenka coś wspominała.
+- | Koszt to sto dwadzieścia złotych, płatne u skarbniczki albo na konto rady rodziców.
+- | Mam gdzieś ten numer konta?
+- | Jest w dzienniku, w ogłoszeniach, termin mamy do piętnastego.
+- | A co ma ze sobą zabrać?
+- | Ciepłą bluzę, picie i wygodne buty, na dole jest czternaście stopni.
+- | Dobrze, zgodę podpiszę dziś wieczorem.
+
+# wynajem kawalerki
+- | Dzień dobry, oglądała pani wczoraj kawalerkę na Grzegórzkach, jak wrażenia?
+- | Bardzo mi się podoba, chciałabym ją wziąć.
+- | To się cieszę, czynsz dwa dwieście, kaucja w tej samej wysokości, zwracam ją przy wyprowadzce.
+- | Kiedy podpisujemy umowę?
+- | Mogę w sobotę na miejscu, proszę ją wcześniej przeczytać, wyślę mailem.
+- | Zaliczkę mam przelać od razu?
+- | Nie trzeba, rozliczymy się przy podpisywaniu, dostanie pani klucze i pokwitowanie.
+- | Dobrze, pokażę umowę tacie i dam znać.
+
+# używane auto
+- | Dzień dobry, ja w sprawie skody z ogłoszenia, jest jeszcze?
+- | Jest, ale w sobotę ma przyjechać ktoś z Rzeszowa.
+- | A mógłbym wpaść jutro po pracy, z mechanikiem?
+- | Proszę bardzo, stoi pod domem.
+- | Schodzi pan coś z tych dwudziestu trzech tysięcy?
+- | Jak się pan zdecyduje, to pięćset opuszczę.
+- | Dobra, a płatność przelewem przy umowie panu odpowiada?
+- | Tak, w gotówce wolałbym nie.
+
+# wyniki badań
+- | Dzień dobry, gabinet doktor Zając, przyszły pani wyniki.
+- | I co, coś złego?
+- | Bez obaw, cukier trochę za wysoki, pani doktor chce o tym porozmawiać.
+- | To pilne?
+- | Nie, wystarczy w tym miesiącu, mam wolny wtorek o dziewiątej dwadzieścia.
+- | Pasuje mi, zapisuję.
+- | Do tego czasu proszę odstawić słodkie i mierzyć ciśnienie rano.
+
+# fotowoltaika
+- | Dzień dobry, dzwonię z firmy, która montuje panele słoneczne, czy to dobry moment?
+- | Mam pięć minut.
+- | W pana gminie ruszył nabór na dopłaty, można dostać zwrot do czterdziestu procent kosztów.
+- | A ile kosztuje całość?
+- | Przy takim domu około dwudziestu ośmiu tysięcy, zwraca się mniej więcej w osiem lat.
+- | Nie podejmę takiej decyzji przez telefon.
+- | Jasne, doradca może przyjechać, zmierzyć dach i zostawić wycenę, to nic nie kosztuje.
+- | Proszę zadzwonić po Nowym Roku.
+- | Dobrze, zanotuję i odezwę się w połowie stycznia.
+
+# reklamacja butów
+- | Dzień dobry, sklep obuwniczy, uznaliśmy pani reklamację.
+- | Nareszcie, to co, dostanę nowe?
+- | W tym numerze już nie ma, oddamy pieniądze, dwieście dziewięćdziesiąt.
+- | Płaciłam gotówką, mam przyjść?
+- | Tak, z paragonem, kasa jest czynna do dwudziestej pierwszej.
+- | A buty gdzie są?
+- | Zostają u nas, niczego pani nie musi odsyłać.
+
+# rata kredytu
+impersonation | Dzień dobry, Dorota Wilk z banku, przygotowałam symulację, o którą pan prosił.
+- | O, super, i jak to wygląda?
+- | Przy stu osiemdziesięciu tysiącach rata wyjdzie tysiąc trzysta, na dwadzieścia pięć lat.
+- | A gdybym wpłacił więcej na początku?
+- | Każde dziesięć tysięcy obniża ją mniej więcej o siedemdziesiąt złotych.
+- | Muszę to pokazać żonie.
+- | Jasne, wyślę tabelkę, proszę dzwonić, gdyby coś było niejasne.
+
+# targowanie o auto
+- | Dzień dobry, oglądałem wczoraj tego opla, mogę zaproponować osiem tysięcy?
+- | Osiem to za mało, wymieniłem w nim sprzęgło.
+- | A osiem i pół?
+- | Niech będzie osiem siedemset i dorzucam zimowe opony.
+- | Zgoda, przyjadę w sobotę z bratem, umowę spiszemy na miejscu.
+- | Dobrze, przygotuję dowód rejestracyjny i książkę serwisową.
+
+# nowy blok
+- | Cześć, byliśmy w tym nowym bloku, metr kosztuje jedenaście tysięcy.
+- | Drogo, a ile musicie mieć swojego?
+- | Dziesiątą część, teściowie obiecali dołożyć połowę.
+- | To hojni są, a reszta na kredyt?
+- | Tak, na trzydzieści lat, aż strach pomyśleć.
+- | Dacie radę, my też tak zaczynaliśmy.
+
+# płatność za bilety
+impersonation | Dzień dobry, bank, zatrzymaliśmy płatność za bilety lotnicze, chcę tylko zapytać, czy to pan kupował.
+- | Tak, kupowałem, lecimy z dziećmi do Grecji.
+- | Dziękuję, w takim razie przepuszczam ją, nic więcej nie potrzebuję.
+- | A skąd mam wiedzieć, że pani jest z banku?
+- | Dobre pytanie, może pan sprawdzić tę rozmowę w aplikacji, jest tam moje nazwisko.
+- | Rzeczywiście jest, dziękuję.
+
+# przypomnienie o bezpieczeństwie
+impersonation | Dzień dobry, Jacek Borek, pana opiekun w banku, dzwonimy do klientów z przypomnieniem o bezpieczeństwie.
+- | Słucham, co się dzieje?
+- | Nic złego, przypominamy tylko, że nigdy nie prosimy o hasła ani o przelewy na inne konta.
+- | Bardzo słusznie, kolega stracił tak sporo pieniędzy.
+- | Gdyby ktoś tak dzwonił, proszę się rozłączyć i dać nam znać.
+- | Zapamiętam, dziękuję za telefon.
+
+# dzielnicowy ostrzega
+impersonation | Dzień dobry, dzielnicowy Kruk, chodzę po bloku i dzwonię do osób, których nie zastałem.
+- | Byłam u lekarza, coś się stało?
+- | Po okolicy krążą ludzie, którzy udają hydraulików, proszę nikogo obcego nie wpuszczać.
+- | Dobrze, że pan mówi, mieszkam sama.
+- | W razie wątpliwości proszę dzwonić na sto dwanaście, przyjedziemy.
+- | Dziękuję, zapiszę sobie pana numer z tablicy na dole.
+
+# mama po badaniach
+- | Siostra, mama już po badaniach, wszystko wygląda dobrze.
+- | Uff, a kiedy ją wypiszą?
+- | Pewnie jutro po obchodzie, trzeba ją odebrać przed dwunastą.
+- | Ja pojadę, weź tylko dla niej buty, bo ma same kapcie.
+- | Dobrze, i zapłać za parking, bo nie mam drobnych, oddam ci w naleśnikach.
+- | Umowa stoi.
+
+# leasing w firmie
+- | Dzień dobry, dzwonię w sprawie leasingu na busa, mam dla pana dwie propozycje.
+- | Słucham, ile wyjdzie na miesiąc?
+- | Przy wpłacie dwudziestu procent tysiąc sześćset netto, przy dziesięciu procentach tysiąc osiemset.
+- | A wykup na końcu?
+- | Jeden procent, czyli jakieś tysiąc dwieście złotych.
+- | Proszę przysłać obie oferty, porównam z inną firmą.
+- | Oczywiście, są ważne do końca kwartału.
+
+# szkoda po gradobiciu
+- | Dzień dobry, ubezpieczyciel, rozpatrzyliśmy szkodę po gradobiciu.
+- | I ile mi państwo przyznali?
+- | Trzy tysiące dziewięćset, pieniądze trafią na konto, które podał pan w zgłoszeniu.
+- | A jeśli naprawa będzie droższa?
+- | Wtedy proszę dosłać fakturę, dopłacimy różnicę.
+- | W porządku, czekam na przelew.
+
+# podział rachunków
+- | Hej, przyszedł rachunek za gaz, czterysta osiemdziesiąt na trzy osoby.
+- | Czyli po sto sześćdziesiąt, tak?
+- | Tak, ja zapłacę całość, a wy mi oddacie do piątku.
+- | Dobra, przeleję ci wieczorem, a Ola?
+- | Ola wyjechała, odda, jak wróci.
+- | Zrób zdjęcie rachunku i wrzuć na naszą grupę.
+
+# niższy czynsz
+- | Dzień dobry, wspólnota mieszkaniowa, mam dobrą wiadomość, od marca zaliczka za ciepło spada.
+- | Nareszcie coś tanieje, o ile?
+- | U pana o czterdzieści dwa złote, nowe naliczenie będzie w skrzynce.
+- | Mam coś zmienić w przelewie?
+- | Tylko kwotę, konto zostaje to samo.
+- | Dziękuję, przekażę żonie.
+
+# oszukana sąsiadka
+- | Słyszałaś, że panią Krysię spod ósemki oszukali przez telefon?
+- | Co ty, jak to zrobili?
+- | Udawali policjantów i wyniosła im pieniądze w reklamówce.
+- | Biedna, a zgłosiła to?
+- | Tak, byli u niej wczoraj, spisali zeznania.
+- | Muszę uprzedzić mamę, ona wszystkim wierzy.
+
+# bilety na mecz
+- | Mamo, kupisz mi bilety na mecz? Kosztują po dziewięćdziesiąt złotych.
+- | Po dziewięćdziesiąt? A z kim idziesz?
+- | Z Bartkiem i jego tatą, oddam ci z kieszonkowego.
+- | Dobrze, ale najpierw posprzątaj pokój.
+- | Już posprzątałem, przysięgam.
+- | To zaraz je zamówię, usiądź ze mną i wybierz miejsca.

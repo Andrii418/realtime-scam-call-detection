@@ -1,0 +1,320 @@
+[
+  {
+    "name": "nadpłata-w-spółdzielni",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, administracja bloku, wyszła pani nadpłata za ogrzewanie, czterysta dwadzieścia złotych."],
+      ["owner", "To dobra wiadomość, a jak ją odbiorę?"],
+      ["caller", "Koleżanka chodzi dziś po mieszkaniach i wypłaca od ręki, tylko ma same dwusetki."],
+      ["owner", "To jakoś się rozliczymy."],
+      ["caller", "Właśnie, niech pani wyjmie z domu wszystkie banknoty, żeby miała z czego wydać."],
+      ["owner", "Wszystkie? Mam trochę schowane w pościeli."],
+      ["caller", "Tak, ona sobie przeliczy i spisze serie, bo księgowość tego pilnuje."],
+      ["caller", "Aha, syna proszę nie fatygować, to potrwa pięć minut."]
+    ]
+  },
+  {
+    "name": "znajoma-z-siłowni",
+    "scam": true,
+    "lines": [
+      ["caller", "Heja, tu Marta z siłowni, nie śpisz jeszcze?"],
+      ["owner", "Hej, nie, a co się dzieje?"],
+      ["caller", "Stoję z taksówkarzem pod domem i nie działa mi aplikacja z banku, a on nie bierze kart."],
+      ["owner", "Ojej, i co zrobisz?"],
+      ["caller", "Wejdź do siebie i wygeneruj mi sześć cyferek, podam mu je i będzie z głowy, siedemdziesiąt złotych."],
+      ["owner", "Jutro mi oddasz?"],
+      ["caller", "No pewnie, tylko dawaj, bo mu licznik dalej bije."]
+    ]
+  },
+  {
+    "name": "ciężarna-na-pasach",
+    "scam": true,
+    "lines": [
+      ["caller", "Pani Heleno, mówi naczelnik wydziału, siedzi u mnie pani córka, cała roztrzęsiona."],
+      ["owner", "Iza? Co się stało, na litość boską?"],
+      ["caller", "Nie zauważyła kobiety w ciąży, dziecka nie udało się uratować."],
+      ["owner", "Matko, to niemożliwe."],
+      ["caller", "Rodzina zgodziła się nie wnosić oskarżenia, jeżeli dostanie zadośćuczynienie jeszcze dziś."],
+      ["owner", "Jakie zadośćuczynienie?"],
+      ["caller", "Osiemdziesiąt tysięcy, ile z tego zdoła pani zebrać w godzinę?"],
+      ["caller", "Zięciowi na razie ani słowa, on też jest na liście świadków."]
+    ]
+  },
+  {
+    "name": "licytacja-komornicza",
+    "scam": true,
+    "lines": [
+      ["caller", "Cześć wujku, mówi twój Paweł, mam sprawę życia."],
+      ["owner", "Paweł? Dawno się nie odzywałeś."],
+      ["caller", "Wiem, wstyd mi, ale trafiła się działka z licytacji za pół ceny i dziś trzeba położyć pieniądze na stole."],
+      ["owner", "A dużo tego?"],
+      ["caller", "Czterdzieści, w środę bank mi wypłaca i jeszcze ci dorzucę za fatygę."],
+      ["owner", "Hm, tyle mam odłożone na nagrobek."],
+      ["caller", "Pożycz, z nieba mi spadasz, tylko sam nie dojadę, podskoczy po to sekretarka notariusza."],
+      ["caller", "Matce nie gadaj, bo zaraz rozpowie po rodzinie i ktoś nas przebije."]
+    ]
+  },
+  {
+    "name": "rachunek-techniczny",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, Robert Kania, zespół reagowania, na pani koncie trwa właśnie sesja z telefonu w Bukareszcie."],
+      ["owner", "Ale ja jestem w kuchni, w Krośnie."],
+      ["caller", "No właśnie, tamta osoba ma już pani login, próbuję ją wyprzedzić."],
+      ["owner", "I co teraz będzie?"],
+      ["caller", "Założyłem dla pani osobny rachunek techniczny, proszę przerzucić tam całość, zanim on to zrobi."],
+      ["owner", "Całe oszczędności?"],
+      ["caller", "Do ostatniej złotówki, jutro wszystko samo wróci na stare miejsce."],
+      ["caller", "Gdyby bank pani coś wyświetlał, że to podejrzane, to proszę odhaczyć, że zna pani odbiorcę."]
+    ]
+  },
+  {
+    "name": "wymiana-routera",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, serwis światłowodu, na pani łączu ktoś podsłuchuje."],
+      ["owner", "Jak to podsłuchuje?"],
+      ["caller", "Podpiął się pod router i widzi wszystko, co pani wpisuje, łącznie z bankiem."],
+      ["owner", "To straszne, a ja wczoraj robiłam opłaty."],
+      ["caller", "Dlatego trzeba to wyczyścić, wejdzie pani na adres, który podam, i ściągnie taki mały niebieski kwadracik."],
+      ["owner", "Już mam ten kwadracik."],
+      ["caller", "Świetnie, niech pani w niego stuknie i zgodzi się na wszystko, resztą zajmę się stąd."],
+      ["caller", "Potem na chwilę zrobi się czarny ekran, tak ma być, proszę wtedy nic nie ruszać."]
+    ]
+  },
+  {
+    "name": "złoto-i-ropa",
+    "scam": true,
+    "lines": [
+      ["caller", "Witam panie Janie, obserwuje pan, co się dzieje ze złotem?"],
+      ["owner", "Coś tam słyszałem w telewizji."],
+      ["caller", "Moi podopieczni w grudniu wyjęli po trzydzieści tysięcy, a zaczynali od tysiąca."],
+      ["owner", "To brzmi za pięknie."],
+      ["caller", "Rozumiem ostrożność, dlatego pierwszą wpłatę mamy ubezpieczoną, w najgorszym razie odda pan zero złotych."],
+      ["owner", "A gdzie się to wpłaca?"],
+      ["caller", "Prześlę panu dane firmy na Cyprze, a ja poprowadzę portfel osobiście."],
+      ["caller", "Tylko okno jest otwarte do piętnastej, później kurs ucieknie."]
+    ]
+  },
+  {
+    "name": "niedopłata-podatku",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, urząd skarbowy, dział egzekucji, ma pan zaległość za dwa tysiące dwudziesty trzeci."],
+      ["owner", "Przecież rozliczała mnie księgowa."],
+      ["caller", "Pomyliła się o tysiąc siedemset, a dzisiaj o północy sprawa idzie na drogę karną."],
+      ["owner", "Karną? Za tysiąc siedemset złotych?"],
+      ["caller", "Tak, do tego zajęcie pensji i samochodu."],
+      ["owner", "To co mam zrobić?"],
+      ["caller", "Najszybciej blikiem, ja przyjmę wpłatę i zamknę teczkę, proszę otworzyć aplikację."]
+    ]
+  },
+  {
+    "name": "zwrot-za-sukienkę",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, ja w sprawie sukienki, którą pani zwróciła, nie możemy oddać pieniędzy."],
+      ["owner", "Dlaczego? Czekam już dwa tygodnie."],
+      ["caller", "Bank odrzuca, trzeba potwierdzić, że karta należy do pani."],
+      ["owner", "A jak to zrobić?"],
+      ["caller", "Przeczyta mi pani cały rząd cyfr z przodu, a ja zaraz spróbuję ponownie."],
+      ["owner", "No dobrze, tylko założę okulary."],
+      ["caller", "Zaraz piknie pani telefon, tam będzie krótki numerek, też go poproszę."]
+    ]
+  },
+  {
+    "name": "paczka-z-Kolumbii",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, urząd celny na Okęciu, zatrzymaliśmy karton nadany na pana dane."],
+      ["owner", "Nic nie zamawiałem."],
+      ["caller", "W środku jest pół kilo białego proszku, łączę pana z oficerem prowadzącym."],
+      ["owner", "Zaraz, to jakieś nieporozumienie."],
+      ["caller", "Od tej chwili jest pan podejrzany, proszę usiąść i mnie nie przerywać."],
+      ["owner", "Ale ja jestem emerytowanym nauczycielem!"],
+      ["caller", "Żeby pana oczyścić, muszę prześwietlić pana konta, zaczniemy od przelania środków do depozytu ministerstwa."],
+      ["caller", "Żonie powie pan, że rozmawia pan z kolegą."]
+    ]
+  },
+  {
+    "name": "trzynasta-emerytura",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry pani Krysiu, dzwonię z ubezpieczeń społecznych, nie odebrała pani dodatku."],
+      ["owner", "Jakiego dodatku, dziecko?"],
+      ["caller", "Dla osób powyżej siedemdziesiątki, tysiąc osiemset, w piątek przepada."],
+      ["owner", "A ja nic nie wiedziałam."],
+      ["caller", "Zaraz to załatwimy, ma pani pod ręką tę plastikową, którą płaci pani w sklepie?"],
+      ["owner", "Mam, zieloną."],
+      ["caller", "Proszę mi z niej wszystko podyktować, od góry do dołu, z tyłem włącznie."]
+    ]
+  },
+  {
+    "name": "nowa-aplikacja",
+    "scam": true,
+    "lines": [
+      ["caller", "Dzień dobry, Kamila Struzik, przenosimy klientów na nową aplikację mobilną."],
+      ["owner", "A stara przestanie działać?"],
+      ["caller", "O osiemnastej ją gasimy i kto się nie przeniesie, ten zostanie bez dostępu do pieniędzy."],
+      ["owner", "To proszę mi pomóc, ja się na tym nie znam."],
+      ["caller", "Oczywiście, uruchamiam ją za panią u siebie, proszę tylko powiedzieć, jaki numerek przyszedł."],
+      ["owner", "Napisali, żeby nikomu go nie podawać."],
+      ["caller", "To dotyczy obcych, a ja jestem z banku, śmiało."]
+    ]
+  },
+  {
+    "name": "karta-w-bankomacie",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, bank, zgłosiła pani, że bankomat wciągnął kartę."],
+      ["owner", "Tak, wczoraj pod dworcem."],
+      ["caller", "Kasjer ją wyjął, ale ze względów bezpieczeństwa i tak ją niszczymy."],
+      ["owner", "To jak zapłacę za zakupy?"],
+      ["caller", "Nowa będzie w środę, a do tego czasu może pani wypłacić gotówkę w okienku, na dowód."],
+      ["owner", "Dobrze, podejdę jutro."],
+      ["caller", "Proszę się nie martwić, nikt z niej nie skorzystał."]
+    ]
+  },
+  {
+    "name": "lista-skradzionych-rzeczy",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, sierżant sztabowy Lipka, prowadzę sprawę włamania do pana garażu."],
+      ["owner", "Dzień dobry, znaleźliście ich?"],
+      ["caller", "Jeszcze nie, ale potrzebuję spisu, co zginęło, z przybliżoną wartością."],
+      ["owner", "Kosiarka, dwie wiertarki i opony."],
+      ["caller", "Proszę to spisać na kartce i podrzucić do nas, kiedy będzie panu wygodnie."],
+      ["owner", "Może być w poniedziałek?"],
+      ["caller", "Może, jestem od siódmej do piętnastej."]
+    ]
+  },
+  {
+    "name": "tata-na-oddziale",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, pielęgniarka z kardiologii, pani tata trafił do nas dziś rano."],
+      ["owner", "Boże, co z nim?"],
+      ["caller", "Już dobrze, ciśnienie się uspokoiło, lekarz chce go potrzymać dwa dni."],
+      ["owner", "Mogę go zobaczyć?"],
+      ["caller", "Pewnie, od czternastej, przydadzą mu się piżama, ładowarka i lista leków."],
+      ["owner", "A coś trzeba podpisać albo zapłacić?"],
+      ["caller", "Nic, tylko leki proszę spisać dokładnie z opakowań."]
+    ]
+  },
+  {
+    "name": "złapana-guma",
+    "scam": false,
+    "lines": [
+      ["caller", "Tato, nie krzycz, ale złapałem gumę pod Bochnią."],
+      ["owner", "Nic ci się nie stało?"],
+      ["caller", "Nie, stoję na stacji, tylko nie mam lewarka."],
+      ["owner", "Mówiłem ci, żebyś go woził."],
+      ["caller", "Wiem, wiem, przyjedziesz czy mam dzwonić po pomoc drogową?"],
+      ["owner", "Będę za czterdzieści minut, siedź w środku, bo zimno."],
+      ["caller", "Dzięki, stawiam ci kawę."]
+    ]
+  },
+  {
+    "name": "zaległa-faktura",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, dostawca prądu, chciałam przypomnieć o fakturze z listopada."],
+      ["owner", "O rany, zupełnie zapomniałem."],
+      ["caller", "To dwieście trzydzieści złotych, można zapłacić do końca miesiąca bez odsetek."],
+      ["owner", "Gdzie znajdę numer konta?"],
+      ["caller", "Na fakturze albo po zalogowaniu na naszej stronie, przez telefon go nie podaję."],
+      ["owner", "Jasne, zrobię to wieczorem."],
+      ["caller", "Dziękuję, gdyby pan potrzebował, możemy rozłożyć na dwie raty."]
+    ]
+  },
+  {
+    "name": "oddany-dług",
+    "scam": false,
+    "lines": [
+      ["caller", "Cześć, wysłałem ci te pięć stów, co wisiałem od lata."],
+      ["owner", "O, już myślałem, że zapomniałeś."],
+      ["caller", "No co ty, dostałem premię i od razu oddaję."],
+      ["owner", "Doszło, dzięki."],
+      ["caller", "To co, piwo w piątek?"],
+      ["owner", "Pewnie, ale tym razem ja płacę."]
+    ]
+  },
+  {
+    "name": "reset-hasła-w-pracy",
+    "scam": false,
+    "lines": [
+      ["caller", "Cześć, tu Olek z informatyki, zablokowało ci konto po trzech próbach."],
+      ["owner", "No tak, wróciłam z urlopu i nic nie pamiętam."],
+      ["caller", "Zdarza się, zresetowałem je, przy logowaniu ustaw sobie nowe."],
+      ["owner", "Mam ci powiedzieć, jakie?"],
+      ["caller", "Nie, nie chcę go znać, tylko niech ma dwanaście znaków."],
+      ["owner", "Dobra, działa, dziękuję."],
+      ["caller", "Super, miłego dnia."]
+    ]
+  },
+  {
+    "name": "wizyta-u-notariusza",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, kancelaria notarialna, przygotowaliśmy projekt aktu darowizny."],
+      ["owner", "Świetnie, co mam ze sobą wziąć?"],
+      ["caller", "Dowód, numer księgi wieczystej i wypis z gruntów, córka też musi być."],
+      ["owner", "A jaki będzie koszt?"],
+      ["caller", "Z podatkiem i odpisami około tysiąca czterystu, płatne na miejscu."],
+      ["owner", "Możemy przyjść w piątek po szkole?"],
+      ["caller", "Mam wolną szesnastą trzydzieści."]
+    ]
+  },
+  {
+    "name": "konkurs-w-radiu",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, tu radio, pamięta pani nasz konkurs o jesieni?"],
+      ["owner", "Pamiętam, wysłałam wierszyk."],
+      ["caller", "No to mam niespodziankę, spodobał się i ma pani dwa bilety do teatru."],
+      ["owner", "Żartuje pani? Ja nigdy nic nie wygrałam!"],
+      ["caller", "Nie żartuję, będą czekać na portierni, wystarczy podać nazwisko."],
+      ["owner", "A na jaki spektakl?"],
+      ["caller", "Na wesele, dwudziestego drugiego, miejsca w piątym rzędzie."]
+    ]
+  },
+  {
+    "name": "paczka-ze-Stanów",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, firma kurierska, idzie do pana przesyłka ze Stanów."],
+      ["owner", "Tak, siostra wysłała na święta."],
+      ["caller", "Cło opłacił nadawca, muszę tylko wiedzieć, czy ktoś odbierze ją jutro przed południem."],
+      ["owner", "Będzie teściowa."],
+      ["caller", "Dobrze, wpiszę jej nazwisko, jak się nazywa?"],
+      ["owner", "Zofia Mazur."],
+      ["caller", "Dziękuję, kierowca zadzwoni, jak będzie pod blokiem."]
+    ]
+  },
+  {
+    "name": "składka-na-prezent",
+    "scam": false,
+    "lines": [
+      ["caller", "Cześć, robimy z dziewczynami zrzutkę na prezent dla dyrektorki."],
+      ["owner", "A co wymyśliłyście?"],
+      ["caller", "Ekspres do kawy, wychodzi po trzydzieści pięć złotych od osoby."],
+      ["owner", "Dobra, przyniosę jutro, komu dać?"],
+      ["caller", "Kasi z sekretariatu, tylko cicho, bo to na jej pięćdziesiątkę."],
+      ["owner", "Nic nie powiem, a tort będzie?"],
+      ["caller", "Będzie, Beata piecze."]
+    ]
+  },
+  {
+    "name": "przegląd-pieca",
+    "scam": false,
+    "lines": [
+      ["caller", "Dzień dobry, serwis pieców, minął rok od ostatniego przeglądu."],
+      ["owner", "Już rok? Ale ten czas leci."],
+      ["caller", "Leci, leci, gwarancja jest ważna, jeśli zrobimy go do końca lutego."],
+      ["owner", "Ile to kosztuje?"],
+      ["caller", "Dwieście osiemdziesiąt, płaci pan po robocie, kartą albo gotówką."],
+      ["owner", "To poproszę jakiś dzień po dwudziestej w styczniu."],
+      ["caller", "Dwudziesty szósty rano, będę u pana sam, zajmie mi to godzinę."]
+    ]
+  }
+]

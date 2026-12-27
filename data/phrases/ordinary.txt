@@ -1,0 +1,1065 @@
+[bank]
+Pani wniosek o kartę został rozpatrzony, karta przyjdzie (pocztą|listem) w ciągu siedmiu dni.
+Kończy się (pani|panu) lokata, czy chce (pani|pan) ją przedłużyć?
+Oprocentowanie tej lokaty to (cztery|trzy i pół|pięć) procent w skali roku.
+Zapraszam do oddziału, proszę zabrać ze sobą dowód osobisty.
+Umowę może (pani|pan) podpisać w oddziale, kiedy będzie (pani|panu) wygodnie.
+Przypominam, że bank nigdy nie prosi o (kod BLIK|hasło|PIN) przez telefon.
+Proszę nikomu nie podawać (kodu PIN|hasła|kodu z SMS-a|kodu BLIK), nawet pracownikowi banku.
+Nigdy nie prosimy o (numer karty|hasło|instalowanie programów), więc proszę na to uważać.
+Jeśli ma (pani|pan) wątpliwości, proszę się rozłączyć i samemu zadzwonić na infolinię.
+Może się (pani|pan) spokojnie zastanowić i oddzwonić, oferta jest ważna do końca miesiąca.
+Nie musi (pani|pan) podejmować decyzji dzisiaj, proszę to przemyśleć z rodziną.
+Reklamacja została uznana, pieniądze wrócą na konto w ciągu trzech dni.
+Rata kredytu zostanie pobrana (piątego|dziesiątego|piętnastego) dnia miesiąca.
+Limit na karcie może (pani|pan) zmienić samodzielnie w aplikacji.
+Karta została zastrzeżona, nową wyślemy na adres domowy.
+Opłata za prowadzenie konta nie zmieni się w przyszłym roku.
+Czy woli (pani|pan) spotkanie w oddziale {dzien}, czy kontakt mailowy?
+Proszę się nie rozłączać, łączę z (konsultantem|doradcą|działem kredytów).
+Proszę chwilę poczekać na linii, sprawdzę to w systemie.
+Doradca oddzwoni do (pani|pana) {dzien} {godzina}.
+
+[kurier]
+Dzień dobry, kurier, mam dla (pani|pana) paczkę, będę za {czas}.
+Dzień dobry, jestem pod blokiem z przesyłką, proszę otworzyć.
+Czy zastanę kogoś w domu {godzina}?
+Mogę zostawić paczkę u sąsiada albo w paczkomacie?
+Paczka jest za pobraniem, {kwota_mala}, płatność kartą albo gotówką przy odbiorze.
+Kod odbioru do paczkomatu to {cyfry}.
+Kod do furtki proszę mi podać, bo nie mogę wejść.
+Nie mogę znaleźć numeru domu, to jest ten budynek obok szkoły?
+Zostawiłem awizo, przesyłkę można odebrać na poczcie od {dzien}.
+Przywiozę paczkę jutro między dziesiątą a czternastą.
+Proszę podpisać tutaj, dziękuję, miłego dnia.
+Jedzenie będzie za {czas}, proszę zejść na dół.
+Dostawa mebli jest umówiona na {dzien}, zadzwonimy godzinę wcześniej.
+Zamówienie jest gotowe do odbioru, proszę podać numer zamówienia przy kasie.
+
+[lekarz]
+Dzień dobry, przychodnia, dzwonię, żeby potwierdzić wizytę (jutro|{dzien}) {godzina}.
+Dzwonię z przychodni, pan doktor jest chory i musimy przełożyć wizytę.
+Najbliższy wolny termin do kardiologa jest {dzien} {godzina}.
+Proszę podać numer PESEL do rejestracji.
+Proszę przyjść na czczo, badanie krwi robimy od siódmej do dziesiątej.
+Wyniki są dobre, nie ma powodu do niepokoju.
+Recepta jest wystawiona, proszę zapisać czterocyfrowy kod: {cyfry}.
+Kod recepty przyjdzie SMS-em, w aptece wystarczy podać kod i PESEL.
+Proszę wziąć ze sobą poprzednie wyniki i skierowanie.
+Zabieg jest zaplanowany na {dzien}, proszę być pół godziny wcześniej.
+Leki proszę brać dwa razy dziennie po jedzeniu.
+Wizyta jest prywatna i kosztuje {kwota_mala}, płatność w recepcji.
+Szczepienie jest bezpłatne, wystarczy przyjść z dowodem.
+Pani mąż czuje się dobrze, jutro wychodzi ze szpitala.
+Gorączka spadła, ale proszę dalej dużo pić i odpoczywać.
+Stomatolog przyjmie (panią|pana) {dzien}, proszę potwierdzić SMS-em.
+
+[rodzina]
+Cześć mamo, co słychać, jak się czujesz?
+Cześć, to ja, będę trochę później, bo są korki.
+Hej, kupisz po drodze chleb i mleko?
+Zadzwoń do babci, bo dawno z nią nie rozmawiałaś.
+Przyjedziemy do was w niedzielę na obiad.
+Będę za {czas}, możesz już nastawić ziemniaki.
+Pospiesz się, bo spóźnimy się do kina.
+Szybko, autobus odjeżdża za minutę.
+Miałem małą stłuczkę na parkingu, ale nic się nie stało, tylko zderzak jest porysowany.
+Babciu, wszystkiego najlepszego z okazji urodzin.
+Nie mów tacie, bo to niespodzianka na jego urodziny.
+Nie mów nikomu, ale kupiliśmy Kasi rower pod choinkę.
+Przelałam ci pieniądze za zakupy, sprawdź, czy doszły.
+Oddam ci te dwadzieścia złotych, jak się zobaczymy.
+Wysłałem ci link do zdjęć z wakacji, obejrzyj sobie wieczorem.
+Mamo, zainstaluj sobie aplikację do biletów, to łatwiejsze niż automat.
+Jakie jest hasło do wifi, bo goście pytają?
+Hasło do internetu jest na kartce przy routerze.
+Podaj mi kod do domofonu, bo stoję na dole.
+Tato, pomożesz mi w sobotę przy przeprowadzce?
+Dziadek jest już w domu, czuje się dużo lepiej.
+Syn zdał egzamin na prawo jazdy, jesteśmy z niego bardzo dumni.
+Wnuczka idzie w tym roku do pierwszej klasy.
+Pies znowu uciekł sąsiadom, ale już się znalazł.
+Zostawiłam ci obiad w lodówce, tylko podgrzej.
+Kupiłem bilety na pociąg, wyjeżdżamy {dzien} {godzina}.
+Kto odbierze dzieci z przedszkola?
+Weź parasol, bo ma dzisiaj padać.
+Spotkajmy się pod kinem, zadzwonię, jak będę blisko.
+Jak minął ci dzień w pracy?
+Zgubiłam klucze, masz może zapasowe?
+Ciasto wyszło pyszne, zapisz sobie przepis.
+Moja koleżanka miała wczoraj włamanie do piwnicy, ukradli jej rower.
+W telewizji mówili, że oszuści znowu dzwonią do starszych ludzi, uważaj na siebie.
+Pamiętaj, nikomu obcemu nie mów, ile masz pieniędzy.
+
+[praca]
+Dzień dobry, dzwonię w sprawie (ogłoszenia o pracę|pana CV|rozmowy kwalifikacyjnej).
+Zapraszamy na rozmowę {dzien} {godzina} do naszego biura.
+Czy możemy przełożyć spotkanie na {dzien}?
+Wyślij mi raport do końca dnia, proszę.
+Prześlę panu umowę mailem, proszę ją spokojnie przeczytać i podpisać.
+Faktura jest wystawiona, termin płatności to czternaście dni.
+Faktura została opłacona, dziękuję za szybki przelew.
+Zadzwonię później, bo mam teraz zebranie.
+Kto dzisiaj zamyka sklep?
+Klient prosi o wycenę do {dzien}.
+System nie działa od rana, informatycy już nad tym pracują.
+Ustaw sobie nowe hasło do poczty służbowej, stare wygasło.
+Udostępnij ekran na spotkaniu, to pokażesz wykresy.
+Nie zdążymy na dzisiaj, zróbmy to jutro na spokojnie.
+Dostałam premię za ten projekt, bardzo się cieszę.
+Czy może pan rozpocząć pracę od przyszłego miesiąca?
+Proszę przynieść świadectwo pracy i numer konta do wypłaty.
+
+[szkoła]
+Dzień dobry, dzwonię ze szkoły, syn źle się poczuł, czy może pani po niego przyjechać?
+Zebranie z rodzicami jest {dzien} {godzina}.
+Proszę o usprawiedliwienie nieobecności córki.
+Wycieczka kosztuje {kwota_mala}, wpłaty zbiera skarbnik klasy.
+Lekcje jutro zaczynają się o dziewiątej, pierwsza jest odwołana.
+Proszę sprawdzić oceny w dzienniku elektronicznym.
+Dziecko zapomniało stroju na wuef.
+Zajęcia z angielskiego są przełożone na {dzien}.
+
+[urząd]
+Dowód osobisty jest gotowy do odbioru w pokoju numer dwanaście.
+Proszę uzupełnić wniosek, brakuje podpisu na drugiej stronie.
+Urząd jest czynny do piętnastej, w poniedziałki do siedemnastej.
+Zwrot podatku został już wysłany na (pani|pana) konto.
+Decyzję wyślemy listem poleconym, nie trzeba nic robić.
+Wywóz śmieci w tym tygodniu będzie w czwartek zamiast w środę.
+Proszę przyjść z dowodem osobistym, sprawę załatwimy na miejscu.
+Podatek od nieruchomości można zapłacić do piętnastego marca.
+W sprawie zgubionych dokumentów proszę zgłosić się na komisariat {dzien} {godzina}.
+Zgłoszenie zostało przyjęte, dostanie (pani|pan) pismo w ciągu trzydziestu dni.
+
+[usługi]
+Samochód jest gotowy, wymieniliśmy klocki hamulcowe i olej.
+Naprawa będzie kosztować {kwota_mala}, czy mamy ją robić?
+Hydraulik może przyjechać {dzien} {godzina}.
+Jestem umówiona do fryzjera, ale chciałabym przełożyć na {dzien}.
+Chciałbym zarezerwować stolik na cztery osoby na {dzien} wieczorem.
+Czy ten pokój jest jeszcze wolny w przyszły weekend?
+Poproszę dużą pizzę z szynką i pieczarkami na wynos.
+Okulary są gotowe do odbioru, zapraszamy do osiemnastej.
+Kominiarz będzie chodził po mieszkaniach {dzien} od dziewiątej.
+Będzie przerwa w dostawie wody {dzien} od ósmej do dwunastej.
+Technik przyjedzie wymienić licznik, to bezpłatne.
+Pralka jest na gwarancji, serwis zabierze ją bez opłat.
+Zaliczka na remont to {kwota_mala}, resztę zapłaci (pani|pan) po skończeniu prac.
+Zwrot za buty dostanie pani na kartę w ciągu czternastu dni.
+Proszę zapłacić przy odbiorze, przyjmujemy karty i gotówkę.
+Wulkanizacja, dzień dobry, wymiana opon jest możliwa {dzien}.
+
+[oferty]
+Dzień dobry, mam dla (pani|pana) ofertę nowego abonamentu, czy możemy chwilę porozmawiać?
+Kończy się (pani|panu) umowa na internet, możemy zaproponować niższą cenę.
+Dzwonię z propozycją fotowoltaiki, czy mieszka (pani|pan) w domu jednorodzinnym?
+Zapraszamy na bezpłatne badanie wzroku w naszym salonie.
+W tym tygodniu drugi produkt jest za pół ceny.
+Czy zgadza się (pani|pan) na przesłanie oferty mailem?
+Rozumiem, nie będę więcej dzwonić, życzę miłego dnia.
+Umowę może (pani|pan) przeczytać w domu i odesłać kurierem.
+Prowadzimy krótką ankietę o zakupach, zajmie to {czas}.
+Ubezpieczenie samochodu kończy się w przyszłym miesiącu, przygotowałem trzy propozycje.
+
+[pogawędka]
+Ładną mamy dzisiaj pogodę, trzeba iść na spacer.
+Byłam wczoraj w teatrze, bardzo dobra sztuka.
+Oglądałeś wczoraj mecz, co za końcówka?
+Wygraliśmy trzy do jednego, trener był zachwycony.
+W ogrodzie zakwitły już tulipany.
+Ceny w sklepach znowu poszły do góry.
+Czytam teraz świetną książkę, pożyczę ci, jak skończę.
+Byliśmy w górach, widoki były niesamowite.
+Zapisałam się na basen dwa razy w tygodniu.
+Kot całą noc miauczał i nie dał mi spać.
+Robię na święta pierogi z kapustą i grzybami.
+Sąsiadka zaprosiła nas na kawę w sobotę.
+Pociąg miał dwie godziny opóźnienia.
+Muszę kończyć, bo ktoś dzwoni do drzwi.
+Zadzwonię do ciebie wieczorem, wtedy pogadamy dłużej.
+Dobrze, to do zobaczenia, pa.
+Dziękuję za telefon, do usłyszenia.
+Nie słyszę cię dobrze, chyba mam słaby zasięg.
+Przepraszam, pomyliłem numer.
+Zastanawiam się nad kupnem nowego telefonu, ten już ledwo działa.
+Mój brat kupił mieszkanie i wziął kredyt na dwadzieścia lat.
+Kolega gra na giełdzie i ciągle o tym opowiada.
+Kupiliśmy los na loterii, ale jak zwykle nic nie wygraliśmy.
+Wypłaciłam z bankomatu sto złotych na targ.
+Koniecznie obejrzyj ten film, jest świetny.
+
+[technika]
+Kliknij w ustawienia i włącz tryb samolotowy.
+Trzeba uruchomić komputer ponownie i powinno działać.
+Drukarka znowu nie łączy się z siecią.
+Ściągnij sobie mapy na telefon, przydadzą się bez internetu.
+Aplikacja do biletów jest darmowa, znajdziesz ją w sklepie.
+Zaktualizuj telefon, bo stary system wolno działa.
+Podłącz ładowarkę, bo bateria zaraz padnie.
+Wejdź na stronę szkoły i sprawdź plan lekcji.
+Zapomniałem hasła do poczty i musiałem ustawić nowe.
+Ekran jest pęknięty, naprawa potrwa dwa dni.
+Kod pocztowy to {cyfry}.
+Numer rezerwacji to {cyfry}, proszę go pokazać w recepcji.
+Kod rabatowy wpisuje się w koszyku przed zapłatą.
+
+[pieniądze]
+Ile kosztuje bilet miesięczny?
+Zapłaciłem kartą, bo nie miałem gotówki.
+Oddaj Tomkowi pieniądze za prezent.
+Przelej mi za obiad, jak będziesz miał chwilę.
+Robię przelew za czynsz, mam ten sam numer konta?
+Czynsz wzrósł o {kwota_mala}, przyszło pismo ze spółdzielni.
+Rachunek za prąd wyszedł w tym miesiącu niższy.
+Dostałam zwrot podatku, w końcu kupię nową pralkę.
+Emerytura przyszła dziś rano na konto.
+Składamy się na prezent dla szefa, po dwadzieścia złotych.
+Pożyczyłem bratu na remont i oddał co do grosza.
+Bierzemy kredyt na mieszkanie, w banku byliśmy już trzy razy.
+Bank dał nam lepsze oprocentowanie niż obiecywał.
+Mam odłożone na wakacje, ale jeszcze trochę brakuje.
+Czy mogę zapłacić w dwóch ratach?
+Zapłaci (pani|pan) na miejscu, po wykonaniu usługi.
+Faktura przyjdzie mailem, na zapłatę są dwa tygodnie.
+Zaliczki nie bierzemy, rozliczymy się po robocie.
+Pieniądze z polisy wypłacimy w ciągu trzydziestu dni od złożenia dokumentów.
+Nadpłata przejdzie na następny rachunek, nic nie trzeba robić.
+Składka na ubezpieczenie wynosi {kwota_mala} rocznie.
+Wpłaciłam na zbiórkę dla schroniska.
+Kieszonkowe dostaniesz w sobotę, jak posprzątasz pokój.
+Ten telewizor jest teraz przeceniony, warto poczekać do wyprzedaży.
+Zepsuł się bankomat i musiałam iść do drugiego.
+Wzięłam sto złotych z szuflady na zakupy.
+Bilety do kina są po trzydzieści złotych.
+Policzmy, ile wyjdzie nas ta wycieczka.
+Za parking zapłaciłam przez aplikację.
+Mandat za parkowanie muszę zapłacić do końca miesiąca.
+
+[bank]
+Dzień dobry, dzwonię, żeby umówić spotkanie z doradcą w oddziale.
+Pani karta kończy ważność w marcu, nowa przyjdzie pocztą.
+Nową kartę aktywuje (pani|pan) pierwszą płatnością w sklepie.
+Nic nie trzeba teraz robić, wszystko zmieni się automatycznie.
+Czy zadowolona jest (pani|pan) z obsługi w naszym oddziale?
+Raty za ten kredyt będą niższe od przyszłego miesiąca.
+Wyciąg z konta może (pani|pan) odebrać w placówce.
+Proszę przyjść z dowodem, wtedy odblokujemy kartę na miejscu.
+Umowę wyślemy do domu, proszę ją przeczytać i podpisać, jeśli będzie odpowiadać.
+Nie potrzebuję od (pani|pana) żadnych haseł ani kodów.
+Jeżeli ktoś zadzwoni i poprosi o kod, proszę się od razu rozłączyć.
+Oddział jest czynny od dziewiątej do siedemnastej.
+Dziękuję za rozmowę, gdyby były pytania, proszę zadzwonić na infolinię.
+Zmiana numeru telefonu jest możliwa tylko w oddziale.
+Czy ta płatność w sklepie na {kwota_mala} była (pani|pana)?
+Wszystko się zgadza, dziękuję, transakcja jest w porządku.
+
+[policja]
+Dzień dobry, dzielnicowy, chciałbym się umówić na rozmowę w sprawie hałasów.
+Znaleźliśmy (pani|pana) portfel, można go odebrać na komisariacie.
+Zapraszam na komendę {dzien}, trzeba podpisać protokół.
+Proszę przyjść z dowodem osobistym i zapytać o mnie na dyżurce.
+Sprawa kradzieży została umorzona, dostanie (pani|pan) pismo.
+Szukamy świadków kolizji na skrzyżowaniu przy szkole.
+Rower się odnalazł, czeka na komisariacie.
+Policja nigdy nie prosi o pieniądze, proszę o tym pamiętać.
+Sąsiad wezwał policję, bo ktoś głośno grał w nocy.
+Zatrzymali mnie do kontroli, ale wszystko było w porządku.
+
+[zdrowie]
+Babcia jest w szpitalu na badaniach, wraca w piątek.
+Operacja się udała, mama już siedzi i je obiad.
+Tata złamał rękę na nartach, ma gips.
+Można odwiedzać od czternastej do osiemnastej.
+Boli mnie gardło, chyba się przeziębiłam.
+Byłam u dentysty, trochę bolało, ale już jest dobrze.
+Dziecko ma katar, zostaniemy w domu.
+Lekarz kazał mi więcej chodzić i mniej solić.
+Czy ma (pani|pan) uczulenie na jakieś leki?
+Skierowanie jest w systemie, wystarczy podać PESEL w okienku.
+Karetka przyjechała do sąsiada, na szczęście nic poważnego.
+Pani syn skręcił kostkę na wuefie, nic groźnego.
+Wyniki będą za trzy dni w rejestracji.
+Prosimy o przyniesienie książeczki zdrowia dziecka.
+Badanie jest refundowane, nic (pani|pan) nie płaci.
+Rehabilitacja zaczyna się {dzien} {godzina}.
+
+[rodzina]
+Mamo, zdałam, mam prawo jazdy.
+Synku, zadzwoń, jak dojedziesz.
+Kochanie, wyjmij pranie, bo zaraz będzie padać.
+Zostaw klucze u sąsiadki, odbiorę po pracy.
+Tato, jak się włącza to ogrzewanie w garażu?
+Wnuczek zrobił pierwsze kroki, wyślę ci film.
+Dziadku, nauczysz mnie grać w szachy?
+Ciociu, dziękujemy za prezenty, dzieci są zachwycone.
+Nie dzwoń teraz do Kasi, bo śpi po nocnej zmianie.
+Nie mów babci, że stłukłam wazon, sama jej powiem.
+Nie rozłączaj się, dam ci tatę.
+Poczekaj na linii, ktoś puka.
+Będę u was na święta, wezmę sernik.
+Chcemy ochrzcić małą w maju, będziesz chrzestnym?
+Pokłóciłam się z siostrą, ale już się pogodziłyśmy.
+Zepsuł mi się samochód, przyjedziesz po mnie na dworzec?
+Zapomniałam portfela, zapłacisz za mnie, oddam ci w domu.
+Telefon mi pada, zadzwonię z domu.
+Mam nowy numer, zapisz sobie, stary będzie działał do końca miesiąca.
+Jestem chora, mam zachrypnięty głos, nie przyjdę dzisiaj.
+Miałem ciężki dzień, opowiem ci wieczorem.
+Zdążysz na obiad, czy mamy nie czekać?
+Pospiesz się, bo rosół stygnie.
+Zaraz wychodzę, daj mi pięć minut.
+Szybko, włącz telewizor, pokazują naszą ulicę.
+Uważaj na siebie na tych schodach.
+Babcia pyta, kiedy w końcu przyjedziesz.
+Kto wygrał, bo wyłączyli nam prąd?
+Zrobiłam bigos, weźmiecie słoik.
+Hania dostała się na studia.
+
+[technika]
+Nie mogę się dodzwonić na infolinię, ciągle czekam.
+Telefon mi się zawiesza, chyba oddam go do serwisu.
+Podaj mi hasło do wifi, bo skończył mi się internet.
+Internet nie działa, trzeba wyłączyć router z prądu na minutę.
+Technik przyjedzie {dzien} i sprawdzi gniazdko.
+Zainstalowałem sobie aplikację do nauki angielskiego.
+Pobierz sobie formularz ze strony urzędu i wydrukuj.
+Zeskanuj kod w muzeum, to puści ci się przewodnik.
+Kliknij w zaproszenie i dołącz do spotkania.
+Otwórz załącznik, tam jest plan wycieczki.
+Komputer jest gotowy, wyczyściliśmy go i dodaliśmy pamięci.
+Kod do szafki to {cyfry}.
+Wpisz kod z biletu na ekranie przy wejściu.
+Pokaż kod kasjerce i dostaniesz zniżkę.
+Aktualizacja potrwa kilka minut, nie wyłączaj komputera.
+Skaner w telefonie działa lepiej niż ten w biurze.
+
+[usługi]
+Dzień dobry, dzwonię z serwisu, pana telefon jest gotowy.
+Dzień dobry, spółdzielnia, w środę wymieniamy wodomierze.
+Dzień dobry, salon optyczny, przyszły szkła do okularów.
+Dzień dobry, hotel, potwierdzam rezerwację na dwie noce.
+Dzień dobry, biblioteka, książka czeka na odbiór.
+Będziemy malować klatkę, proszę zabrać buty sprzed drzwi.
+Drewno przywieziemy {dzien}, zapłata przy dostawie.
+Węgiel jest dostępny, trzeba tylko złożyć zamówienie.
+Panele zamontujemy w dwa dni, gwarancja jest na dziesięć lat.
+Okna będą gotowe za trzy tygodnie.
+Lodówka przyjedzie {dzien}, starą zabieramy.
+Zapraszam na przegląd kotła, to obowiązkowe raz w roku.
+Zepsuła się winda, naprawią do wieczora.
+Wypożyczalnia jest otwarta w weekend, kaucja za narty to {kwota_mala}, zwracamy ją przy oddaniu.
+Kaucja za butelki wynosi pięćdziesiąt groszy.
+Za mieszkanie płaci się z góry i jeden czynsz kaucji.
+
+[oferty]
+Dzwonię z ofertą na internet światłowodowy, można się zastanowić i oddzwonić.
+Nie, to nie zobowiązuje, proszę spokojnie porównać z innymi.
+Czy mogę zadzwonić w innym terminie, jeśli teraz (pani|panu) nie pasuje?
+Przy dwóch produktach dajemy dziesięć procent zniżki.
+Zapraszam do sklepu, promocja trwa do końca miesiąca.
+Regulamin jest na stronie, warto go przeczytać.
+Fundusz jest ryzykowny, można stracić część pieniędzy, trzeba się dobrze zastanowić.
+Lokata daje niewielki zysk, ale pieniądze są objęte gwarancją.
+W każdej chwili może (pani|pan) zrezygnować.
+
+[praca]
+Szukamy osoby na pół etatu do biura.
+Zarobki to pięć tysięcy na rękę, umowa o pracę.
+Umowę podpiszemy pierwszego dnia, proszę przynieść dowód.
+Szef pytał, czy skończyłeś prezentację.
+Spotkanie zaczyna się o dziesiątej, link jest w kalendarzu.
+Zostań dziś dłużej, jeśli możesz, mamy dostawę.
+To pilne zamówienie, klient czeka od rana.
+Trzeba to skończyć dzisiaj, bo jutro przychodzi kontrola.
+Wezmę urlop w lipcu.
+Zmieniliśmy hasła do systemu, nowe dostaniesz od informatyka.
+Nie mów jeszcze zespołowi, ogłosimy to w piątek.
+To poufne, ale firma otwiera nowy oddział.
+
+[pogawędka]
+W wiadomościach mówili o wypadku na autostradzie.
+Pada od rana i nie chce przestać.
+Znowu podrożało masło.
+Byłam na targu, pomidory są już dobre.
+Sąsiad kupił nowy samochód i ciągle go myje.
+Fajny był ten koncert, ludzi było mnóstwo.
+Gdzie jedziecie na wakacje?
+Schudłem pięć kilo, odkąd jeżdżę rowerem.
+Remont się przeciąga, mieszkamy na kartonach.
+Kwiaty na balkonie pięknie rosną.
+Ten serial jest coraz lepszy.
+Zimno dzisiaj, załóż czapkę.
+Kolejka w sklepie była na pół godziny.
+Tramwaj nie jeździ, jest objazd.
+Śniło mi się dzisiaj, że wygrałam w totka.
+Czytałam o nowych oszustwach na blika, straszne rzeczy.
+Mojej sąsiadce ktoś ukradł kartę, ale zdążyła ją zastrzec.
+U nas na osiedlu włamali się do dwóch samochodów.
+No to trzymaj się, buziaki.
+Dobranoc, śpij dobrze.
+
+[umawianie]
+Zadzwonię pół godziny przed przyjazdem.
+Zadzwonię, jak będę wyjeżdżał.
+Odezwę się wieczorem i ustalimy szczegóły.
+Będę czekał przed wejściem.
+Proszę zadzwonić, jak (pani|pan) będzie na miejscu.
+Proszę zabrać dowód rejestracyjny i kluczyki.
+Proszę zabrać ze sobą umowę i fakturę.
+Proszę zaparkować na dziedzińcu.
+Proszę przyjść kwadrans wcześniej.
+Pasuje (pani|panu) {dzien} {godzina}?
+A może być trochę później, na przykład po szesnastej?
+Dobrze, zapisuję, {dzien} {godzina}.
+Niestety {dzien} nie mamy już miejsc.
+Najwcześniej możemy być {dzien} {godzina}.
+Odbiór jest możliwy od poniedziałku do piątku.
+Wszystko gotowe, można przyjeżdżać.
+To widzimy się {dzien}, do zobaczenia.
+Muszę odwołać spotkanie, coś mi wypadło.
+Przepraszam za spóźnienie, stoję w korku.
+Autobus mi uciekł, będę za {czas}.
+Czekam na ciebie już dziesięć minut, gdzie jesteś?
+Jaki to jest adres?
+Które to piętro?
+Trzeba skręcić w lewo za kościołem.
+Zadzwoń domofonem, numer czternaście.
+Winda nie działa, wejdź schodami.
+Spotkajmy się na przystanku.
+Podjedź po mnie pod pracę.
+O której zaczyna się msza?
+Ile się jedzie do was samochodem?
+
+[dom]
+Trzeba wymienić uszczelkę w kranie.
+Kupiłam nowe zasłony do salonu.
+Zapomniałeś wynieść śmieci.
+Co robimy dzisiaj na kolację?
+Wstawiłam ciasto, będzie na podwieczorek.
+Skończyło się mleko, kup dwa.
+Żarówka w korytarzu znowu się przepaliła.
+Odkurzyłem i umyłem podłogi.
+Kaloryfery są zimne, dzwoniłem do administracji.
+Sąsiedzi z góry nas zalali, ale już się dogadaliśmy.
+Pies był dzisiaj u weterynarza na szczepieniu.
+Kot zrzucił doniczkę z parapetu.
+Zostawiłem ci kartkę na stole.
+Pranie wisi na balkonie.
+Trzeba podlać kwiaty, jak wyjedziemy.
+Kupiliśmy stół i cztery krzesła.
+Pralka hałasuje, chyba trzeba wezwać fachowca.
+W piwnicy jest wilgoć.
+Zamek w drzwiach się zacina.
+Dostawca przywiózł nie tę szafkę.
+
+[jedzenie]
+Poproszę dwie zupy dnia i pierogi ruskie.
+Czy macie coś wegetariańskiego?
+Zamówienie na wynos, odbiór za pół godziny.
+Stolik dla dwóch osób przy oknie.
+Obiad będzie na drugą.
+Dodaj do sosu trochę śmietany.
+Upiekłam chleb według twojego przepisu.
+Truskawki są w tym roku bardzo słodkie.
+Weź na działkę kiełbasę i węgiel.
+Na imieniny robię sałatkę jarzynową.
+Tort odbieram w cukierni o dwunastej.
+Kawa z mlekiem, bez cukru.
+
+[podróże]
+Samolot ląduje o osiemnastej czterdzieści.
+Pociąg odjeżdża z peronu trzeciego.
+Czy mogę zmienić datę powrotu?
+Bagaż podręczny wystarczy na trzy dni.
+Zarezerwowałam pokój z widokiem na morze.
+Pogoda nam się udała, tylko w środę padało.
+Paszport jest ważny jeszcze dwa lata.
+Wyjeżdżamy o świcie, żeby uniknąć korków.
+Zwiedziliśmy zamek i starówkę.
+Dojazd z lotniska zajmuje czterdzieści minut.
+Na granicy była długa kolejka.
+Wycieczka jest odwołana z powodu pogody, zwrócimy całą kwotę.
+
+[sport]
+Trening jest dzisiaj na hali.
+Mecz przełożono na sobotę.
+Przebiegłem dziesięć kilometrów i ledwo żyję.
+Zapisałam syna na piłkę nożną.
+Kto broni w niedzielę?
+Idziemy na basen, weź czepek.
+Rower stoi w garażu, trzeba dopompować koła.
+Karnet na siłownię kosztuje {kwota_mala}.
+Nasi grają o dwudziestej.
+Kupiłem narty na wyprzedaży.
+
+[samochód]
+Zmieniliśmy opony na zimowe.
+Akumulator padł, musiałem pożyczyć kable.
+Przegląd kończy się w maju.
+Trzeba dolać płynu do spryskiwaczy.
+Auto pali siedem litrów na sto.
+Ubezpieczenie kończy się w czerwcu.
+Mechanik mówi, że naprawa się nie opłaca.
+Wycena naprawy to {kwota_mala}, robota zajmie dwa dni.
+Części przyjdą {dzien}, wtedy zadzwonimy.
+Porysowałem zderzak na parkingu.
+Zostawiłem kluczyki na recepcji.
+Samochód zastępczy damy na czas naprawy.
+
+[sprawy]
+Złożyłam wniosek o nowy dowód.
+Zdjęcie do dokumentów musi być aktualne.
+Pismo przyszło wczoraj, trzeba odpowiedzieć w dwa tygodnie.
+Notariusz ma wolny termin {dzien}.
+Akt urodzenia można zamówić przez internet.
+W urzędzie była kolejka na dwie godziny.
+Zapisałam dzieci na półkolonie.
+Głosowanie jest w tej samej szkole co zawsze.
+Spis liczników robimy raz na pół roku.
+Rozliczyłam podatek, dostanę zwrot.
+Zebranie wspólnoty jest {dzien} {godzina}.
+Fundusz remontowy wzrośnie od stycznia.
+Administracja prosi o usunięcie rowerów z klatki.
+Składki trzeba opłacić do dziesiątego.
+
+[rozmowa]
+Dawno się nie widzieliśmy.
+Pozdrów ode mnie rodziców.
+Opowiadaj, co u ciebie.
+Wszystko po staremu, praca i dom.
+Nie uwierzysz, kogo dzisiaj spotkałam.
+Zadzwoniłam tylko zapytać, jak się czujesz.
+Mam dla ciebie dobrą wiadomość, dostałem tę pracę.
+Zaręczyli się w wakacje.
+Urodziła im się córeczka, trzy i pół kilo.
+Szkoda, że nie mogłeś przyjść.
+Muszę ci coś opowiedzieć, ale nie przez telefon, bo to długa historia.
+Przepraszam, że dzwonię tak późno.
+Nie przeszkadzam?
+Oddzwonię za chwilę, bo prowadzę.
+Coś przerywa, powtórz jeszcze raz.
+Wyłącz radio, bo cię nie słyszę.
+Dobrze, że dzwonisz, właśnie o tobie myślałam.
+No i jak poszło na egzaminie?
+Nie martw się, następnym razem się uda.
+Masz rację, tak zrobię.
+Zgadzam się z tobą.
+Zobaczymy, co powie lekarz.
+Najważniejsze, że wszyscy zdrowi.
+Trzymam kciuki.
+Sto lat, dużo zdrowia.
+Wesołych świąt dla całej rodziny.
+Do usłyszenia w przyszłym tygodniu.
+Życzę miłego dnia i do widzenia.
+Dziękuję za cierpliwość, miłego popołudnia.
+Gdyby coś się zmieniło, proszę dać znać.
+Jeśli będą pytania, proszę śmiało dzwonić.
+W razie pytań jestem pod tym numerem do szesnastej.
+
+[obsługa]
+Dziękujemy za kontakt, w czym mogę pomóc?
+Przyjęłam zgłoszenie, technik oddzwoni jutro.
+Numer zgłoszenia to {cyfry}.
+Reklamację rozpatrzymy w czternaście dni.
+Wymienimy towar na nowy bez dopłaty.
+Paczka zaginęła, wyślemy drugą na nasz koszt.
+Zwrot pieniędzy nastąpi tą samą drogą, nic nie trzeba podawać.
+Proszę sprawdzić, czy wtyczka jest dobrze włożona.
+Proszę uruchomić dekoder ponownie i odczekać minutę.
+Awaria w tym rejonie potrwa do wieczora.
+Abonament wynosi {kwota_mala} miesięcznie, bez ukrytych opłat.
+Umowa jest na dwa lata, potem można zrezygnować w każdej chwili.
+Czy chce (pani|pan) otrzymywać rachunki mailem?
+Dane do umowy spiszemy na miejscu z dowodu.
+Rozmowa jest nagrywana w celu poprawy jakości obsługi.
+Aby potwierdzić tożsamość, proszę podać imię, nazwisko i datę urodzenia.
+Zmiana taryfy wejdzie w życie od nowego miesiąca.
+Punkt obsługi jest czynny do dwudziestej.
+
+[pośpiech na co dzień]
+Szybko, chodź zobaczyć tęczę.
+Szybciej, bo zamkną nam piekarnię.
+Zbieraj się, za {czas} wychodzimy.
+Nie zdążymy na pociąg, jeśli zaraz nie wyjdziesz.
+Daj mi {czas} i jestem gotowa.
+Za {czas} zaczyna się film.
+Obiad stygnie, chodźcie do stołu.
+Zadzwoń jak najszybciej do mamy, chce zapytać o ciasto.
+Muszę lecieć, bo mi autobus ucieknie.
+Rzuć okiem na to teraz, zajmie ci to minutę.
+Promocja kończy się jutro, ale nie ma pośpiechu.
+Trzeba kupić bilety dzisiaj, bo zostało mało miejsc.
+Zostały ostatnie bilety na koncert, bierzemy?
+Klient czeka na odpowiedź, odpisz mu dzisiaj.
+Termin oddania pracy mija w piątek.
+Deklarację trzeba złożyć do końca kwietnia.
+Nie śpiesz się, mamy mnóstwo czasu.
+Zadzwonię za {czas}, tylko dokończę obiad.
+Daj znać do wieczora, czy przyjdziecie.
+Natychmiast umyj ręce, zanim siądziesz do stołu.
+
+[to ja]
+Cześć, to ja, jestem już pod blokiem.
+Cześć, to ja, kupić coś w sklepie?
+Hej, z tej strony Magda, masz chwilę?
+Dzień dobry, mówi {osoba}, dzwonię w sprawie mieszkania z ogłoszenia.
+Dzień dobry, mówi mama Kacpra z drugiej klasy.
+Dzień dobry, {osoba}, rozmawialiśmy wczoraj o oknach.
+Dzień dobry, tu {osoba} z trzeciego piętra, chyba mam pana list.
+Dzień dobry, dzwonię z (warsztatu|biblioteki|hotelu|restauracji|przychodni|szkoły|salonu).
+Dzień dobry, dzwonię ze (sklepu|spółdzielni|szkoły|stomatologii).
+Babciu, tu Zosia, idziemy do ciebie z ciastem.
+Dziadku, to ja, Kuba, wygrałem zawody.
+Mamo, dzwonię z pracy, mam przerwę.
+Ciociu, tu Ania, kiedy macie imieniny?
+Jestem hydraulikiem, dostałem pana numer od sąsiada.
+Jestem nową wychowawczynią pani syna, chciałam się przedstawić.
+Tu taksówka, czekam przed klatką.
+
+[nie mów]
+Tylko nie mów mu, co kupiliśmy, bo zepsujesz niespodziankę.
+Nie mów Oli o imprezie, ma być zaskoczona.
+Zostaw to dla siebie do soboty, bo to prezent.
+Proszę się nie rozłączać, przełączam do (rejestracji|serwisu|sekretariatu|działu reklamacji).
+Proszę zostać na linii, konsultant zaraz odbierze.
+Proszę chwilę zaczekać, nie rozłączać się, sprawdzę w grafiku.
+Nie dzwoń do niego teraz, prowadzi samochód.
+Nie dzwoń przed dziewiątą, bo śpimy.
+Porozmawiaj o tym z mężem i daj znać.
+Proszę się naradzić z rodziną i zadzwonić, kiedy będzie wam wygodnie.
+Może pani powiedzieć o tym komu pani chce, to żadna tajemnica.
+Jesteś sama w domu czy dzieci już wróciły?
+
+[pieniądze w rodzinie]
+Zarobki są dobre, pięć tysięcy i premia na święta.
+Pensja przyszła, możemy zapłacić za obóz.
+Dostałem podwyżkę, trzysta złotych.
+Przelałem ci za bilety, zerknij na konto.
+Zwrot z urzędu już jest na koncie.
+Zwrot pieniędzy za bilety przyszedł dzisiaj.
+Bank przelał mi odsetki, całe dwanaście złotych.
+Wypłać mi z bankomatu dwieście złotych, bo targ jest tylko za gotówkę.
+Daj Kubie dziesięć złotych na lody.
+Zapłacę blikiem, bo zapomniałam karty.
+Wysłałem ci na blika za pizzę.
+Ile jestem ci winna za zakupy?
+Mama prosi, żebyś jej kupił leki, odda ci wieczorem.
+Trzeba zapłacić zaliczkę na wesele, sala jest nasza.
+Odłożyliśmy już na wkład własny.
+Pożyczka z pracy jest nisko oprocentowana.
+Sprzedałam stary wózek za dwieście złotych.
+Kto płaci za prąd w tym miesiącu, ty czy ja?
+Torba z ubraniami dla kuzynki stoi pod drzwiami.
+Zostawiłem kopertę z życzeniami na stole.
+Weź reklamówkę i zapakuj dzieciom kanapki.
+
+[komputer w pracy i w domu]
+Udostępnij mi ekran, to pokażę ci, gdzie to jest.
+Widzisz mój ekran, bo nie wiem, czy dobrze udostępniłem?
+Wysłałem ci link do spotkania, dołącz o dziesiątej.
+Podesłałam ci link do przepisu.
+Wyślę ci zdjęcia, tylko ściągnę je z aparatu.
+Kliknij w ten filmik, uśmiejesz się.
+Pobierz bilet na telefon, nie trzeba drukować.
+Zainstalowałam babci komunikator, teraz dzwonimy z kamerką.
+Ściągnij aplikację przychodni, tam są wyniki.
+Aplikacja sklepu daje zniżkę na masło.
+Komputer sam się aktualizuje, poczekaj.
+Informatyk przyjdzie po południu i zobaczy, co z tą drukarką.
+Antywirus się kończy, trzeba przedłużyć licencję.
+Wirus panuje w przedszkolu, połowa dzieci chora.
+Laptop jest wolny, chyba kupię nowy.
+Zaloguj się do dziennika i podpisz zgodę na wycieczkę.
+
+[potwierdzenia]
+Potwierdzam odbiór, dziękuję.
+Proszę potwierdzić obecność na zebraniu.
+Proszę potwierdzić adres dostawy, ulica Lipowa cztery?
+Czy potwierdza pani zamówienie na dwa obiady?
+Wizytę można potwierdzić SMS-em albo telefonicznie.
+Numer pana zlecenia to {cyfry}, proszę zachować.
+Hasło na odbiór dziecka to nazwisko babci.
+Kod do kłódki przy rowerze to {cyfry}.
+Numer telefonu do majstra to {cyfry}.
+Liczniki spisane, prąd {cyfry}.
+
+[wypadki i zdrowie na co dzień]
+Pani mama upadła na schodach, ale nic sobie nie złamała.
+Miałam wczoraj stłuczkę, lampa do wymiany.
+Widziałam wypadek na rondzie, na szczęście wszyscy cali.
+Syn ma ospę, siedzimy w domu.
+Tata miał operację kolana, chodzi już o kulach.
+Ciocia leży w szpitalu, odwiedzimy ją w niedzielę.
+Pies wpadł pod rower, ale nic mu nie jest.
+Policja zamknęła ulicę, bo jest maraton.
+Dzielnicowy będzie w szkole na pogadance.
+Złodzieje ukradli sąsiadom katalizator.
+Uważaj w tramwaju na kieszonkowców.
+
+[przeczenia]
+Nie musi (pani|pan) (decydować|podejmować decyzji|odpowiadać) (teraz|dzisiaj|od razu).
+Nie musi (pani|pan) nic (podpisywać|wpłacać|instalować|potwierdzać|robić).
+Nie trzeba (nic|niczego) (wpłacać|instalować|podawać|potwierdzać|przelewać).
+Nie (prosimy|pytamy) o (hasła|kody|numer karty|PIN|dane karty).
+Nie proszę o (żaden kod|żadne hasło|numer karty|pieniądze).
+Nigdy nie (dzwonimy|pytamy) z prośbą o (kod|hasło|przelew|instalację programu).
+Proszę nikomu nie (podawać|dyktować|wysyłać) (kodu|hasła|PIN-u|numeru karty).
+Proszę nie (klikać|wchodzić) w linki od nieznajomych.
+Proszę niczego nie instalować na prośbę obcej osoby.
+Nie ma (pośpiechu|żadnego pośpiechu|potrzeby się spieszyć).
+To nie jest pilne, (może poczekać|zadzwonię w przyszłym tygodniu).
+Proszę się nie spieszyć, (na spokojnie|mamy czas).
+Nic się nie dzieje, to (rutynowy|zwykły) telefon.
+Nic złego się nie stało, dzwonię tylko z (informacją|przypomnieniem).
+Z kontem wszystko w porządku.
+Pieniądze są bezpieczne, nic nie zginęło.
+To nie jest żadna tajemnica, proszę zapytać rodzinę.
+Może (pani|pan) o tym porozmawiać z (mężem|żoną|synem|córką).
+Nie obiecuję zysku, to zależy od rynku.
+Nie gwarantujemy zysku, wartość może spaść.
+Nie ma żadnych dopłat ani ukrytych kosztów.
+Nikt po nic nie przyjedzie, wszystko załatwi (pani|pan) w oddziale.
+Nie wysyłamy linków w wiadomościach.
+Nie trzeba nigdzie dzwonić ani jechać.
+
+[lokaty i konta]
+Lokata się kończy, może ją (pani|pan) przedłużyć albo wypłacić.
+Pieniądze z lokaty wrócą na (konto|rachunek) same.
+Może (pani|pan) wypłacić pieniądze w każdej chwili, w oddziale albo w bankomacie.
+Oprocentowanie na pół roku jest wyższe niż na rok.
+Wszystko załatwi (pani|pan) w oddziale, z dowodem.
+Nowe warunki wyślemy listem.
+Przelew może (pani|pan) zrobić sama, kiedy będzie wygodnie.
+Konto dla dziecka zakłada się w oddziale, razem z rodzicem.
+Proszę się zastanowić i przyjść, kiedy (pani|pan) będzie w okolicy.
+Karta czeka na odbiór w placówce.
+
+[kwoty na co dzień]
+Remont (kuchni|dachu|łazienki) wyjdzie {kwota}.
+Z robocizną wyjdzie {kwota}, bez niej trochę mniej.
+Naprawa kosztuje {kwota_mala}, części są drogie.
+Samochód kupiliśmy za {kwota}.
+Sprzedali działkę za {kwota}.
+Wesele kosztowało ich {kwota}.
+Zarabia teraz {kwota} miesięcznie, bardzo dobrze sobie radzi.
+Kredyt mamy na {kwota}, rata jest do przeżycia.
+Za panele daliśmy {kwota}, zwrócą się za kilka lat.
+Wkład własny to dwadzieścia procent.
+Rata wyjdzie (tysiąc osiemset|dwa i pół tysiąca|trzy tysiące) miesięcznie.
+Odłożyliśmy {kwota} na mieszkanie.
+Ubezpieczyciel wycenił szkodę na {kwota}.
+Dach będzie kosztował {kwota}, mamy trzy oferty.
+Wyszło nam {kwota}, z materiałem i montażem.
+Kosztorys opiewa na {kwota}, prześlę go mailem.
+Inflacja spadła do trzech procent.
+Na meble dostali od rodziców {kwota}.
+Zapłaciliśmy {kwota_mala} za nocleg.
+W totka można wygrać miliony, ale ja nie gram.
+Loteria szkolna, każdy los wygrywa, po pięć złotych.
+Syn wygrał konkurs recytatorski, dostał książkę.
+Dostałem nagrodę w pracy, dyplom i bon do kina.
+Szef dał nam premię, {kwota_mala} do pensji.
+Dostali dotację z gminy na wymianę pieca.
+Zysk ze sprzedaży ciast idzie na wycieczkę klasową.
+W tym roku firma ma lepszy wynik niż w zeszłym.
+
+[daty i liczby]
+Urodziłam się (czwartego maja|dziesiątego lipca|drugiego marca) tysiąc dziewięćset (pięćdziesiątego|sześćdziesiątego|siedemdziesiątego) roku.
+Data urodzenia to (piąty|trzynasty|dwudziesty) (stycznia|czerwca|września) tysiąc dziewięćset (czterdzieści|pięćdziesiąt|osiemdziesiąt) (dwa|pięć|osiem).
+Budynek jest z tysiąc dziewięćset sześćdziesiątego ósmego roku.
+Rok dwa tysiące dwudziesty szósty był dla nas dobry.
+Mieszkanie ma czterdzieści osiem metrów.
+Na liczniku jest sto dwadzieścia tysięcy kilometrów.
+Stadion mieści czterdzieści tysięcy ludzi.
+Numer mieszkania to sto cztery, trzecie piętro.
+Gorączka ma trzydzieści osiem i dwie kreski.
+Zostało nam dwieście kilometrów do domu.
+Frekwencja wyniosła sześćdziesiąt procent.
+Bateria ma dwadzieścia procent.
+
+[wypłaty i oddział]
+Może (pani|pan) przedłużyć lokatę albo wypłacić pieniądze, jak (pani|pan) woli.
+Lokata kończy się w piątek, można ją odnowić albo wypłacić pieniądze.
+Pieniądze może (pani|pan) wypłacić albo zostawić na kolejne pół roku.
+Większą wypłatę proszę zgłosić w oddziale dzień wcześniej.
+
+
+
+Zapraszam do okienka, z dowodem, wypłacimy od ręki.
+Bankomat jest za rogiem, przy aptece.
+
+[instytucje]
+Dzień dobry, wydział (komunikacji|geodezji|spraw obywatelskich|podatków i opłat), (tablice są gotowe|brakuje jednego załącznika|decyzja jest do odbioru).
+Dzień dobry, urząd (gminy|miasta|skarbowy|pracy|stanu cywilnego), dzwonię w sprawie (wniosku|meldunku|odpisu aktu|deklaracji).
+Dzień dobry, (biblioteka|dom kultury|basen|muzeum), (czeka zamówiona książka|zajęcia są odwołane|są jeszcze wolne miejsca).
+Dzień dobry, zakład ubezpieczeń społecznych, zaświadczenie jest gotowe.
+Dzień dobry, sąd rejonowy, wydział ksiąg wieczystych, wpis został zrobiony.
+Dzień dobry, (przychodnia|poradnia|laboratorium), (przesuwamy wizytę|lekarz zachorował|recepta jest wystawiona).
+Dzień dobry, (serwis rowerowy|zakład krawiecki|salon optyczny|introligator), (można odbierać|wszystko gotowe).
+Dzień dobry, (administracja osiedla|zarządca budynku|spółdzielnia), w czwartek (będzie przegląd kominów|wymieniamy liczniki|malujemy klatkę).
+Dzień dobry, (poczta|punkt odbioru), awizo jest ważne jeszcze tydzień.
+Zdjęcie do (dowodu|paszportu|legitymacji) jest (za ciemne|za małe|nieaktualne), proszę zrobić nowe.
+Potrzebujemy nowego (zdjęcia|podpisu|zaświadczenia), może (pani|pan) przynieść albo wysłać.
+Formularz można (przynieść osobiście|wysłać pocztą|wgrać przez stronę urzędu).
+Wniosek poczeka, ma (pani|pan) na to (dwa tygodnie|miesiąc|czas do końca roku).
+Pokój (dwieście pięć|trzynaście|sto siedem), pierwsze piętro, (po lewej|obok windy).
+Czynne do siedemnastej, w piątki krócej.
+Numerek pobiera się przy wejściu.
+Opłata skarbowa to siedemnaście złotych, płatne w kasie na dole.
+Paszport będzie za cztery tygodnie, wyślemy powiadomienie.
+Komisja przyjdzie zmierzyć działkę we wtorek.
+Prawo jazdy trzeba wymienić, bo zmienił się adres.
+Pismo zostało wysłane na stary adres, wyślemy je jeszcze raz.
+
+[policja i straż]
+Znaleźliśmy podobny (telefon|zegarek|skuter), proszę przyjechać i (zobaczyć|rozpoznać), czy to (pana|pani).
+Proszę zabrać (dokument tożsamości|fakturę zakupu|gwarancję), jeżeli (pan ją ma|się zachowała).
+Jesteśmy całą dobę, najlepiej (rano|do południa|w dni robocze).
+Osoba prowadząca jest jutro od ósmej.
+Sprawcy nie wykryto, przyślemy pismo.
+Chciałbym tylko dopytać, (o której to było|jakiego był koloru|czy ktoś jeszcze to zauważył).
+Zgłoszenie przyjęte, numer sprawy wyślemy listem.
+Proszę zamykać piwnicę, bo ostatnio giną rowery.
+Po okolicy chodzą oszuści, proszę nikomu nie oddawać pieniędzy.
+Prawdziwy policjant nigdy nie weźmie od (pani|pana) gotówki.
+Policjant był w szkole i opowiadał dzieciom o rowerach.
+Straż miejska założyła blokadę, trzeba będzie zapłacić mandat.
+Straż pożarna zdjęła kota z drzewa.
+Mandat można zapłacić na poczcie w ciągu tygodnia.
+Dowód odnaleziono w autobusie, czeka w biurze rzeczy znalezionych.
+Ukradli nam (doniczkę|rowerek|wycieraczkę) z klatki, zgłosiliśmy to.
+
+[bank spokojnie]
+Nic (pani|pana) nie goni, proszę się spokojnie (zastanowić|namyślić).
+Jeśli (pani|pan) nic nie zrobi, pieniądze (wrócą|zostaną) na zwykłym koncie.
+Zmiany robimy tylko w oddziale, przez telefon nic nie ustawiamy.
+Sam pan to zmieni po zalogowaniu, ja o hasła nie pytam.
+O (hasła|kody|piny) nikt z banku nie pyta.
+Na pół roku mamy (cztery|trzy i pół) procent, na rok trochę mniej.
+Wyciąg (wyślemy pocztą|można wydrukować w placówce|jest już w aplikacji).
+Ratę pobierzemy piętnastego, jak zwykle.
+Karta jest ważna do marca, następną wyślemy na adres domowy.
+Opłata za kartę wynosi {kwota_mala}, chyba że co miesiąc wpływa pensja.
+Umowę o kredyt podpiszemy w oddziale, proszę zabrać zaświadczenie o zarobkach.
+Decyzja kredytowa będzie za tydzień, oddzwonię.
+Wniosek o kredyt jest niekompletny, brakuje wyciągu za październik.
+W sobotę oddział jest zamknięty, bankomat działa.
+Zmieniamy regulamin, proszę go przeczytać, nic nie trzeba podpisywać.
+
+[kod i hasło na co dzień]
+Kod do (domofonu|furtki|garażu|szatni) to (cztery siedem dwa|dwanaście trzydzieści).
+Kod rabatowy wpisuje się przy kasie.
+Hasło do wifi jest (na lodówce|na routerze|pod telewizorem).
+Zmieniłem kod do alarmu, powiem ci w domu.
+Kod pocztowy to trzydzieści pięć zero jeden zero.
+Zapomniałem hasła do gry, muszę założyć nowe konto.
+Paczka jest w automacie, kod przyszedł mi rano, zaraz pójdę odebrać.
+Numer zamówienia kończy się na siedem osiem.
+Proszę podać numer rejestracyjny, sprawdzę, czy auto jest gotowe.
+Jaki masz numer buta?
+Hasło krzyżówki brzmi pomarańcza.
+Zaloguj się do dziennika i zobacz oceny.
+
+[weź i podaj]
+Weź (kopertę|reklamówkę|pudełko) z szafki i daj (sąsiadce|babci|pani w sekretariacie).
+Koperta dla młodej pary leży na komodzie, tylko ją podpisz.
+Wyjmij (mięso z zamrażarki|pranie z pralki|listy ze skrzynki).
+Podjedź po (mnie|dzieci|tort) (o piątej|po pracy).
+Weź taksówkę, (bo pada|bo masz walizki|jest już późno).
+Streszczaj się, (film się zaczyna|zupa stygnie|czekamy w aucie).
+Skocz do (sklepu|apteki|piekarni), zanim zamkną.
+Zostaw klucze (w skrzynce|pod wycieraczką|u sąsiadki).
+Wynieś butelki, stoją przy drzwiach.
+Kolega wpadnie po (wiertarkę|narty|fotelik).
+Kurier zostawił paczkę (u sąsiada|w automacie|przed drzwiami).
+Zapakuj kanapki w papier i włóż do plecaka.
+Przynieś mi okulary, leżą na parapecie.
+Oddaj (książkę|garnek|parasol) cioci, jak będziesz szedł.
+Zawieź dokumenty do księgowej, jest do trzeciej.
+
+[pieniądze na co dzień]
+Dołożysz się do (prezentu|składki|pizzy)?
+Oddam ci za (kawę|bilet|obiad) jutro w pracy.
+Emerytura przyszła dzień wcześniej.
+Czynsz idzie w górę o {kwota_mala}.
+Rachunek za gaz jest niższy niż rok temu.
+Zapłać za (prąd|wodę|telefon), rachunek leży na stole.
+Faktura jest na {kwota}, termin czternaście dni.
+Zaliczkę wpłaciliśmy w zeszłym tygodniu, reszta po odbiorze.
+Kuchnia kosztuje {kwota}, zapłacimy po montażu.
+Zbieramy po dwadzieścia złotych na kwiaty dla pani.
+Ile dałeś za te buty?
+Mam odłożone na wakacje, w tym roku jedziemy nad morze.
+Wzięliśmy kredyt na dom, rata jest do przeżycia.
+Dostałam (premię|podwyżkę|zwrot za bilety).
+Kieszonkowe dostajesz w piątek, tak jak ustaliliśmy.
+Podatek rozliczę w lutym, jak przyjdą dokumenty z pracy.
+Wymieniłem euro w kantorze, kurs był dobry.
+Sprzedałem stary telewizor za {kwota_mala}.
+Zrób mi listę zakupów, wezmę kartę taty.
+
+[zdrowie i zdarzenia na co dzień]
+Wypadek na (autostradzie|moście), stoimy w korku.
+W szpitalu byłem tylko (na kontroli|na prześwietleniu|odwiedzić ciocię).
+Operacja się udała, tata wraca w piątek.
+Syn złamał palec na treningu, ale już się śmieje.
+Zgubiłem portfel, ale leżał pod fotelem.
+Dostałem mandat za parkowanie, trudno.
+Boję się (burzy|dentysty|latać samolotem).
+Umieram z głodu, kiedy obiad?
+Mama mnie zabije, jak zobaczy tę plamę.
+Ale się przestraszyłam, myślałam, że to pożar, a to tylko grill.
+Kot nam uciekł, ale wrócił po godzinie.
+Karetka przyjechała do sąsiada, już wszystko dobrze.
+Bateria mi padła, dlatego nie odbierałem.
+Komputer się zepsuł, oddałem go do naprawy.
+Prądu nie było przez godzinę, bo była burza.
+Jutro od ósmej do dwunastej nie będzie prądu, wymieniają słup.
+Wyłączą wodę na dwie godziny, nalej do garnków.
+
+[programy i linki na co dzień]
+Zainstaluj sobie (tę grę|aplikację do nauki słówek|mapy), fajna jest.
+Program do zdjęć się zawiesza, trzeba go zaktualizować.
+Zaktualizuj telefon, mnie pomogło.
+Udostępnij mi (ten folder|kalendarz|listę zakupów).
+Zobacz mój ekran, tu brakuje jednej kolumny.
+Wyślij mi link do (przepisu|filmu|spotkania).
+Kliknij w link, tam są zdjęcia z wesela.
+Pobierz prezentację, wysłałam ją na pocztę.
+Nie otwieraj tego maila, to jakiś spam.
+Drukarka nie działa, spróbuj ją włączyć jeszcze raz.
+Aplikacja przychodni przypomina mi o lekach.
+
+[szczęście na co dzień]
+Wygraliśmy (mecz|w karty|konkurs ciast).
+Na loterii w szkole Ola wygrała (misia|kubek).
+Promocja na (opony|pralki|kurtki), trzydzieści procent taniej.
+Druga para gratis, ale nie potrzebujemy.
+Dziadek całe życie grał w totka i trafił dwa razy trójkę.
+Na działce wszystko rośnie jak szalone.
+Zarobiłem na nadgodzinach, kupimy nowy odkurzacz.
+
+[tajemnice na co dzień]
+Nie mów nikomu, że zmieniam pracę, jeszcze nie podpisałem umowy.
+Sekret tego ciasta to szczypta soli.
+Nie wspominaj mamie o prezencie.
+Porozmawiajmy na balkonie, dzieci już śpią.
+Wyłącz telefon, zaraz zaczyna się przedstawienie.
+Nie otwieraj drzwi, bo pies ucieknie.
+Zapytaj żonę, czy sobota jej pasuje.
+Naradźcie się w domu i dajcie nam znać.
+
+[firmy i oferty spokojnie]
+Dzień dobry, {osoba}, dzwonię z firmy (sprzątającej|remontowej|przeprowadzkowej), mam wycenę.
+Wycena jest darmowa i do niczego nie zobowiązuje.
+Proszę się nie spieszyć, cena się nie zmieni do końca miesiąca.
+Umowę wyślę mailem, proszę ją sobie na spokojnie przeczytać.
+Gwarancja jest na dwa lata, paragon proszę zachować.
+Montaż zajmie jeden dzień, płatność po robocie.
+Jeśli się (pani|pan) nie zdecyduje, to żaden problem.
+Zaliczki nie biorę, rozliczymy się po wszystkim.
+Mogę podjechać i zobaczyć ten przeciek w środę.
+Części przyjdą w przyszłym tygodniu, wtedy umówimy naprawę.
+Odnowienie abonamentu jest dobrowolne, proszę dać znać.
+Dziękuję za rozmowę, nie będę już zajmować czasu.
+
+[wejścia i nazwiska]
+Proszę wejść (od podwórza|tylnymi drzwiami|głównym wejściem) i podać nazwisko (ochronie|w recepcji|w szatni).
+Proszę wejść na (drugie|trzecie) piętro i zapukać.
+Proszę podać (nazwisko|imię|datę urodzenia|numer telefonu), sprawdzę w grafiku.
+Wchodzi się od strony parkingu, tam jest dzwonek.
+Proszę powiedzieć na recepcji, że (pani|pan) do mnie.
+
+[wyślij i napisz]
+Proszę mi to wysłać (na maila|pocztą|na adres domowy), (przejrzę to|zajrzę do tego) wieczorem.
+Wyślij mi (adres|zdjęcia|przepis|plan lekcji), jak będziesz miała chwilę.
+Napisz mi (na kartce|w wiadomości), co mam kupić.
+Oferta przyjdzie mailem, proszę ją spokojnie porównać.
+
+[kredyt i procenty]
+Wkład własny to (dziesięć|piętnaście) procent, czyli około {kwota}.
+Przy kredycie na (dom|mieszkanie) rata wyjdzie około dwóch tysięcy.
+Prowizja wynosi dwa procent, jest już wliczona w ratę.
+Resztę (dołożą teściowie|mamy odłożone|weźmiemy na raty).
+Podwyżka to pięć procent od stycznia.
+Bateria naładuje się do stu procent w godzinę.
+
+[blik i kody uczciwie]
+Mogę ci oddać blikiem, jak już kupisz.
+Zapłaciłam blikiem w sklepie, bo zapomniałam portfela.
+Kierowca zapyta o kod dopiero po rozładunku.
+Kod do paczkomatu przyjdzie, jak paczka będzie na miejscu.
+Rozliczymy się później, blikiem albo gotówką.
+
+[za chwilę]
+(Kurier|Taksówka|Autobus|Technik|Doktor|Pizza) będzie za {czas}.
+(Jestem|Będę|Będziemy) u (pani|pana|was|ciebie) za {czas}.
+Za {czas} (zaczynamy|kończymy|mam przerwę|jest obiad).
+Spotkanie zaczyna się za {czas}, (link jest w kalendarzu|sala numer cztery).
+Proszę zadzwonić za {czas}, (teraz mam pacjenta|linia jest zajęta).
+Poczekaj {czas}, (tylko się ubiorę|zaraz oddzwonię).
+
+[blisko granicy]
+Musimy to (obgadać|przedyskutować|ustalić) (w domu|z mężem|z żoną), (oddzwonię|damy znać).
+(Kuba|Asia|Tomek) niech (odda|dopłaci) gotówką, bo (znowu zapomni|nie ma przy sobie karty).
+Prześlę (pani|panu) numer (polisy|sprawy|zgłoszenia), resztę (załatwi pan z ubezpieczycielem|zrobi serwis).
+(Zapłaci|Rozliczy się) (pani|pan), jak (wszystko sprawdzi|skończymy|będzie po robocie).
+(I jak|I co), jest (szansa|jakaś nadzieja) na (ten termin|tę pracę|naprawę)?
+Ten pan sam się zgłosił i (chce to załatwić|pokryje szkodę) ze swojego ubezpieczenia.
+(Ktoś|Jakiś samochód) (zastawił|zajął) (bramę|moje miejsce|wjazd), (nie wie pan kto|pewnie goście).
+(Kosztuje|Wychodzi) {kwota_mala}, (płatne na miejscu|rachunek wystawię po robocie).
+(Leczenie|Zabieg) jest na fundusz, (nic pani nie płaci|nie trzeba dopłacać).
+(Mąż|Dziadek|Wujek) miał (zabieg|badanie), ale (wszystko jest dobrze|już wraca do siebie|jutro wychodzi).
+(Złamał|Skręcił) (rękę|nogę|palec), ale (to nic groźnego|założyli mu gips|za tydzień będzie biegał).
+(Policja|Straż miejska) przyjechała (pod blok|na osiedle), bo (ktoś hałasował|był fałszywy alarm|zastawiono wjazd).
+Uważaj na (tych oszustów|dziwne telefony), (mówili o tym w radiu|sąsiadka taki dostała).
+Proszę nikomu nie (podawać|dyktować) (kodów|haseł) przez telefon, (nawet nam|bank nigdy o to nie pyta).
+Nikt od nas nie (poprosi|zapyta) (pani|pana) o (kod|hasło|przelew).
+Może (pani|pan) spokojnie (zadzwonić na infolinię|przyjść do oddziału|sprawdzić to w aplikacji), (nie ma pośpiechu|ja poczekam).
+(Zablokowaliśmy|Odrzuciliśmy) (tę płatność|tę transakcję), (nic pani nie musi robić|pieniądze są na koncie).
+(Nowa karta przyjdzie|Nowy dowód będzie) (za tydzień|w środę), (nic nie trzeba dopłacać|stary proszę oddać).
+(Wygrałam|Wygraliśmy) (w bingo|mecz|konkurs szkolny), (ale radość|trzeba to uczcić).
+(Dostałem|Dostałam) (premię|podwyżkę|zwrot podatku), (idziemy na kolację|odkładam na wakacje).
+(Promocja|Wyprzedaż) (trwa do niedzieli|jest w całym sklepie), (kurtki są po stówie|wzięłam dwie pary).
+(Sprzedaję|Kupiłem) (rower|wózek|meble) (po dzieciach|z ogłoszenia), (jest w dobrym stanie|trzeba po to podjechać).
+(Zaliczka|Kaucja) (jest zwrotna|to dwieście złotych), (umowę podpiszemy na miejscu|może pani wpłacić, jak przyjedzie).
+Kod do (domofonu|skrytki|furtki) (masz w wiadomości|wysłałem ci rano|jest ten sam co zawsze).
+(Zaloguj się|Wejdź) na (dziennik|stronę szkoły|pocztę), (tam są oceny|wysłałam ci zdjęcia).
+(Zainstalowałam|Ściągnąłem) (aplikację do biegania|mapę na wyjazd|nową grę), (fajna|polecam ci).
+(Włącz kamerę|Udostępnij ekran), bo (cię nie widzę|nie widzimy slajdów).
+(Pośpiesz się|Szybko), bo (zaczyna się film|obiad stygnie|spóźnimy się do kina).
+Nic nie mów (tacie|babci|Zosi), (kupiliśmy prezent|to niespodzianka na urodziny).
+Dzwonię z (biblioteki|przychodni|kwiaciarni|serwisu rowerowego), (książka już jest|bukiet gotowy|rower do odbioru).
+(Mówi|Tu) {osoba} z (działu kadr|sekretariatu|magazynu), (przysłałem pani umowę|brakuje podpisu|przyszła dostawa).
+(To dobrze|Świetnie|Cieszę się), że (pani pyta|pan to sprawdza), (ostrożności nigdy za wiele|tak trzeba robić).
+(Termin płatności|Rachunek) jest do końca miesiąca, (nie ma odsetek|można rozłożyć na raty).
+(Naprawa|Usługa|Robota) (kosztowała|wyszła) {kwota_mala}, (faktura jest w środku|zapłaciłem kartą).
+
+[liczby i pieniądze]
+(Prowizja|Marża|Zadatek) (to|wynosi) (dziesięć|pięć|trzy) procent, czyli (u pana|w tym przypadku) {kwota}.
+(Rata|Miesięczna rata) wyjdzie (tysiąc dziewięćset|dwa tysiące sto|osiemset złotych), (przez dwadzieścia lat|przy stałej stopie).
+Połowę (mamy ze swoich|zapłacimy od razu), (drugą da bank|resztę pożyczy nam brat|a reszta w ratach).
+Sprawdziliśmy (zdolność|historię kredytową), (wychodzi|bank może dać) do {kwota}.
+(Ile|Jaką kwotę) (chcieliby państwo|pani chce) pożyczyć i na (ile lat|jaki okres)?
+(Oprocentowanie spadło|Odsetki wzrosły) o pół punktu, (dla pana to kilkadziesiąt złotych|rata prawie się nie zmieni).
+(Mieszkanie|Auto|Działka) kosztuje {kwota}, (da się jeszcze negocjować|to cena bez garażu).
+(Zejdę|Spuszczę) (pięćset|trzysta|sto) złotych, (jeśli odbierze pan sam|ale nie więcej).
+Mogę dać {kwota}, (co pan na to|proszę się zastanowić).
+(Policzyłam wydatki|Zsumowałem rachunki) i wyszło {kwota} (za pół roku|na rok).
+(Pensja|Wypłata|Premia) (przyszła dziesiątego|będzie w piątek), (zapłacimy wtedy czynsz|odłożę trochę).
+Na lokacie (uzbierało się|jest już) {kwota}, (nie ruszajmy tego|starczy na wakacje).
+(Dziadek dał|Babcia dała) (wnukom|dzieciom) po (sto|dwieście) złotych (na święta|na urodziny).
+Na (wesele|remont|wyjazd) (poszło|pójdzie) {kwota}, (trochę dużo|ale warto).
+Ubezpieczenie (pokryje|zwróci) (całość|większość), (przelew będzie w ciągu miesiąca|proszę tylko wysłać zdjęcia).
+(Kupujący|Nowy właściciel) zapłaci (po podpisaniu umowy|u notariusza), tak (będzie bezpiecznie|się umówiliśmy).
+Zbieramy (po dwadzieścia|po pięćdziesiąt) złotych na (kwiaty|remont ławki|wigilię), (jak ktoś chce|można dać przy okazji).
+(Spadek|Taki prezent) trzeba zgłosić w urzędzie, (mamy na to pół roku|wtedy nie ma podatku).
+(Dobra wiadomość|Miła niespodzianka), (czynsz będzie niższy|rata spadnie|przyszedł zwrot z ubezpieczenia).
+
+[mówimy o oszustach]
+(Na zebraniu|W klubie|W telewizji) mówili o (oszustach|naciągaczach|fałszywych policjantach), (ludzie tracą majątek|trzeba uważać).
+(Sąsiadka|Ciocia|Koleżanka) (dała się nabrać|prawie się nabrała) na (wnuczka|policjanta|inwestycję), (szkoda kobiety|dobrze, że w banku ją zatrzymali).
+(Niech pani się rozłączy|Proszę odłożyć słuchawkę) i sama (zadzwoni do nas|sprawdzi numer na karcie), (tak jest najbezpieczniej|my poczekamy).
+Nie potrzebuję od (pani|pana) (żadnych haseł|żadnych danych|niczego), (dzwonię tylko z informacją|chciałam tylko powiadomić).
+(Bank|Policja) nigdy nie (prosi|pyta) o (hasła|gotówkę|przelewy), (proszę o tym pamiętać|powtarzam to każdemu).

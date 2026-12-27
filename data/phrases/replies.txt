@@ -1,0 +1,203 @@
+[krótkie]
+Tak, słucham.
+Halo?
+Halo, kto mówi?
+Dzień dobry.
+Tak, to ja.
+Tak, przy telefonie.
+Dobrze.
+Aha, rozumiem.
+No dobrze, i co teraz?
+Chwileczkę.
+Proszę mówić głośniej, bo źle słyszę.
+Może pan powtórzyć?
+Nie, dziękuję.
+Nie jestem zainteresowana.
+Proszę poczekać, wezmę coś do pisania.
+Już zapisuję.
+Tak, zgadza się.
+Nie, to nie ja.
+Przepraszam, ale nie rozumiem.
+Do widzenia.
+Dziękuję, do widzenia.
+
+[strach]
+O Boże, co się stało?
+Jezus Maria, czy on żyje?
+Matko Boska, a co z nim?
+Jaki kredyt, ja nie brałam żadnego kredytu.
+Ale ja nie robiłem żadnego przelewu.
+To niemożliwe, przecież wczoraj sprawdzałam konto.
+Ojej, to co ja mam teraz zrobić?
+Strasznie się zdenerwowałam.
+Ręce mi się trzęsą, proszę mówić powoli.
+A czy moje pieniądze są bezpieczne?
+Kto mógł mi to zrobić?
+Synku, czy nic ci się nie stało?
+
+[odpowiedzi]
+Mam trochę oszczędności, ale to na czarną godzinę.
+Nie mam tyle pieniędzy w domu.
+W domu mam może parę tysięcy.
+Tak, mam przy sobie kartę.
+Przyszedł mi jakiś SMS z cyframi.
+Mam podać ten kod?
+Jak się wchodzi do tej aplikacji?
+Nie umiem tego zainstalować, wnuk mi zawsze pomaga.
+Mam ten program otworzyć na telefonie czy na komputerze?
+Idę po okulary, proszę chwilę zaczekać.
+Do banku mam piętnaście minut autobusem.
+Mam wypłacić wszystko?
+A ile ta kaucja wynosi?
+Nikomu nie powiem.
+Dobrze, nie rozłączam się.
+
+[ostrożność]
+Nie podam panu żadnego kodu.
+Nie podaję haseł przez telefon.
+Nic nie będę instalować.
+Nie będę niczego przelewać.
+A skąd mam wiedzieć, że pan jest naprawdę z banku?
+Zaraz sama zadzwonię do banku i zapytam.
+Najpierw zadzwonię do syna.
+Muszę o tym porozmawiać z mężem.
+Rozłączam się i dzwonię na policję.
+To mi wygląda na oszustwo.
+Proszę do mnie więcej nie dzwonić.
+Pójdę jutro do oddziału i to wyjaśnię.
+Bank nigdy nie prosi o takie rzeczy.
+Dlaczego mam nikomu nie mówić?
+Moja córka pracuje w banku, zaraz ją zapytam.
+Słyszałam w telewizji o takich telefonach.
+
+[krótkie]
+No tak.
+Nie wiem.
+Jasne.
+Zaraz sprawdzę.
+Momencik, szukam okularów.
+A o co chodzi?
+A skąd pan dzwoni?
+W jakiej sprawie?
+Coś się stało?
+Naprawdę?
+Nie słyszę pana.
+Dobrze, zapamiętam.
+Oczywiście.
+Świetnie, bardzo się cieszę.
+W porządku.
+Już jadę.
+To ja się zastanowię.
+Proszę oddzwonić później.
+
+[strach]
+To jakaś pomyłka.
+Ja nigdzie nie wysyłałam pieniędzy.
+Nie znam nikogo takiego.
+Czy moje konto jest puste?
+Jestem w szoku.
+Słabo mi, muszę usiąść.
+Proszę mi pomóc.
+Czemu on sam do mnie nie zadzwonił?
+To niemożliwe, on przecież jest w pracy.
+
+[odpowiedzi]
+W domu nie trzymam pieniędzy.
+Mam konto tylko w jednym banku.
+Mieszkam sama, mąż nie żyje.
+Kartę mam w portfelu.
+Nie mam internetu w telefonie.
+Nie wiem, gdzie to kliknąć.
+Na ekranie nic się nie pojawiło.
+Wyskoczyło mi jakieś okienko.
+Mam tu napisane, żeby nikomu nie podawać kodu.
+Nie pamiętam hasła, mam zapisane w zeszycie.
+Zaraz pójdę do banku.
+A ile to będzie kosztować?
+Ile mam zapłacić?
+Komu mam to dać?
+Czy ja te pieniądze dostanę z powrotem?
+Mogę zapytać córkę?
+
+[ostrożność]
+Wolę pójść do oddziału.
+Nie ufam takim telefonom.
+Proszę podać nazwisko, sprawdzę pana.
+Nie mam zamiaru nic wypłacać.
+Nie kliknę w żaden link.
+Jeżeli to policja, to przyjdę na komendę.
+Koniec rozmowy.
+
+[pytania]
+Mam podać (jakieś hasło|hasło|numer karty|PIN|PESEL)?
+Czy muszę podać (hasło|kod|numer karty|swoje dane)?
+Potrzebuje (pan|pani) ode mnie jakiegoś (kodu|hasła|numeru)?
+Mam coś (zainstalować|wpłacić|podpisać|przelać|potwierdzić)?
+Czy trzeba (coś wpłacić|coś dopłacić|gdzieś jechać|przyjść osobiście)?
+Czy to jest pilne?
+Muszę decydować teraz?
+Mogę o tym porozmawiać z (mężem|żoną|córką|synem)?
+Czy moje pieniądze przepadną?
+A jakie jest oprocentowanie?
+Czy z moim kontem wszystko w porządku?
+Do kiedy mam się zdecydować?
+Przyjdę w (czwartek|poniedziałek|przyszłym tygodniu).
+To przyjdę osobiście i podpiszę.
+Muszę się nad tym zastanowić.
+
+[rodzina pyta]
+A na co ci tyle?
+Ile ci brakuje?
+Tyle to ja mam (na książeczce|w banku), nie w domu.
+To ty, (Michałku|Kasiu|Pawełku)?
+Poznaję, oczywiście, co słychać?
+Jesteś przeziębiony, taki masz inny głos?
+A rodzice o tym wiedzą?
+Zaraz się ubiorę i pójdę.
+Poczekaj, tylko znajdę okulary.
+Mogę dać ci połowę.
+
+[zdziwienie]
+Ja w nic nie grałam.
+Płacę wszystko w terminie.
+Nie zamawiałem żadnej paczki.
+Pierwszy raz o tym słyszę.
+Nikt mnie o tym nie zawiadomił.
+Skąd ma pan mój numer?
+Mam w domu chorą mamę, to nie może tak być.
+Ale przecież wczoraj wszystko działało.
+To jakaś pomyłka, proszę sprawdzić jeszcze raz.
+Muszę usiąść, bo mi się zrobiło słabo.
+
+[zgoda]
+Dobrze, już piszę.
+No to zaraz wezmę torebkę.
+Mam kartkę i długopis.
+Już otwieram laptopa.
+Dobrze, jak pan uważa.
+Zrobię, jak pani mówi.
+Mam to przed oczami.
+Tu jest dużo różnych przycisków.
+Nie widzę nic takiego.
+Dobrze, to czekam.
+
+[spokojne sprawy]
+Zastanowię się i zadzwonię.
+Podejdę w poniedziałek.
+Ile mam na to czasu?
+Czy mam coś zabrać?
+Zapytam męża i dam znać.
+Świetnie, to jesteśmy umówieni.
+A do której państwo pracują?
+Mogę to załatwić przez internet?
+Bardzo dziękuję za telefon.
+Miło, że pani zadzwoniła.
+(Jaki policjant|Jaki bank|Jaki kurier), (o co chodzi|gdzie ty jesteś)?
+(Przyszło|Pokazało się|Mam), (sześć cyfr|jakiś numer|wiadomość).
+I co, (wejdą mi|dostaną się) (do banku|na konto)?
+(Straciłam|Straciłem) już raz (pieniądze|oszczędności), (zgłaszałam to|boję się).
+(Ten kwadratowy|Ten po lewej|Ten na górze)?
+Aż mi się (wierzyć nie chce|ręce trzęsą).
+To (niedobrze|straszne), a co na to (rodzice|lekarze|policja)?
+(Dzwoń|Zadzwoń) na (policję|pogotowie)!
+(Ja|Przecież ja) (jestem w Krakowie|nigdzie nie wyjeżdżałam|siedzę w domu)!

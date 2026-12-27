@@ -1,0 +1,34 @@
+{
+  "osoba": [
+    "Anna Kowalska", "Piotr Nowak", "Marek Wiśniewski", "Katarzyna Zielińska", "Tomasz Lewandowski",
+    "Adam Wójcik", "Magdalena Kamińska", "Krzysztof Mazur", "Paweł Krawczyk", "Joanna Dąbrowska",
+    "Michał Zając", "Robert Król", "Ewa Jankowska", "Jan Pawlak", "Barbara Michalska", "Andrzej Wrona"
+  ],
+  "stopien": ["aspirant", "komisarz", "podkomisarz", "sierżant", "starszy aspirant", "inspektor", "starszy sierżant"],
+  "banku": [
+    "banku", "pani banku", "pana banku", "państwa banku", "Narodowego Banku Polskiego", "centrali banku",
+    "banku spółdzielczego", "banku Pekao", "Alior Banku", "Santandera", "mBanku", "Banku Millennium"
+  ],
+  "bank": ["bank spółdzielczy", "Bank Pekao", "Alior Bank", "Santander", "mBank", "Bank Millennium", "oddział banku"],
+  "czas": [
+    "pięć minut", "dziesięć minut", "kwadrans", "kilka minut", "parę minut", "piętnaście minut", "pół godziny",
+    "dwadzieścia minut", "trzy minuty"
+  ],
+  "kwota": [
+    "dwa tysiące złotych", "pięć tysięcy złotych", "osiem tysięcy", "dziesięć tysięcy złotych", "piętnaście tysięcy",
+    "dwadzieścia tysięcy złotych", "trzydzieści tysięcy", "czterdzieści pięć tysięcy", "pięćdziesiąt tysięcy złotych",
+    "osiemdziesiąt tysięcy złotych", "sto tysięcy", "dwieście tysięcy złotych"
+  ],
+  "kwota_mala": [
+    "dwadzieścia złotych", "czterdzieści dziewięć złotych", "sto złotych", "sto pięćdziesiąt złotych", "dwieście złotych",
+    "trzysta złotych", "pięćset złotych", "osiemset złotych", "tysiąc złotych"
+  ],
+  "dzien": [
+    "jutro", "pojutrze", "w poniedziałek", "we wtorek", "w środę", "w czwartek", "w piątek", "w sobotę",
+    "w przyszłym tygodniu"
+  ],
+  "godzina": [
+    "o dziewiątej", "o dziesiątej", "o jedenastej trzydzieści", "o trzynastej", "o piętnastej", "o siedemnastej",
+    "po południu", "rano", "przed południem"
+  ]
+}

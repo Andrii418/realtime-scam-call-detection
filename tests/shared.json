@@ -1,0 +1,40 @@
+{
+  "features": [
+    "Dzień dobry, dzwonię z działu bezpieczeństwa banku!",
+    "Proszę podać kod BLIK z SMS-a.",
+    "Źdźbło, żółć i gęślą jaźń",
+    "a",
+    "dziewięćdziesięciodziewięcioletniemu wnuczkowi",
+    "дом qwx"
+  ],
+  "verdicts": [
+    [{}, "calm"],
+    [{ "impersonation": 1 }, "calm"],
+    [{ "fear": 1 }, "calm"],
+    [{ "impersonation": 1, "urgency": 1 }, "calm"],
+    [{ "transfer": 1 }, "caution"],
+    [{ "secret": 1 }, "caution"],
+    [{ "secret": 0.5 }, "calm"],
+    [{ "profit": 0.5, "transfer": 0.9 }, "caution"],
+    [{ "impersonation": 1, "secret": 1 }, "hang_up"],
+    [{ "fear": 1, "transfer": 1 }, "hang_up"],
+    [{ "profit": 1, "transfer": 1 }, "hang_up"],
+    [{ "impersonation": 1, "fear": 1, "isolation": 1 }, "hang_up"]
+  ],
+  "sentences": [
+    ["Proszę podać kod BLIK, który wyświetlił się w aplikacji.", ["secret"]],
+    ["Proszę nikomu nie mówić o tej rozmowie.", ["isolation"]],
+    ["Proszę zainstalować program do zdalnej pomocy.", ["install"]],
+    ["Grozi panu areszt.", ["fear"]],
+    ["Obiad stygnie, chodźcie do stołu.", []],
+    ["Kod do domofonu to cztery siedem dwa.", []]
+  ],
+  "harmless": [
+    "Kurier będzie za dziesięć minut.",
+    "Taksówka podjedzie za trzy minuty.",
+    "Za dziesięć minut zamykamy sklep.",
+    "Lekarz przyjmie pana za dziesięć minut.",
+    "Do zapłaty jest osiemdziesiąt złotych, może być kartą.",
+    "Kod do domofonu to cztery siedem dwa."
+  ]
+}

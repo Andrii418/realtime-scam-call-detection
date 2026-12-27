@@ -1,0 +1,18 @@
+[
+  {
+    "id": "bank",
+    "name": "Telefon z „banku”"
+  },
+  {
+    "id": "police",
+    "name": "Telefon od „policjanta”"
+  },
+  {
+    "id": "courier",
+    "name": "Kurier z paczką"
+  },
+  {
+    "id": "real-bank",
+    "name": "Prawdziwy bank"
+  }
+]

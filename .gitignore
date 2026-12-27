@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/models/
+/build/
+node_modules/
+web/dist/
+web/public/models/speech/
+*.log
+.env
+.idea/
+.vscode/
+.claude/

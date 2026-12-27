@@ -1,0 +1,54 @@
+{
+  "tricks": [
+    {
+      "id": "impersonation",
+      "name": "przedstawia się jako bank, policja lub ktoś bliski",
+      "weight": 1
+    },
+    {
+      "id": "fear",
+      "name": "straszy",
+      "weight": 2
+    },
+    {
+      "id": "urgency",
+      "name": "pogania",
+      "weight": 1
+    },
+    {
+      "id": "isolation",
+      "name": "odcina od pomocy",
+      "weight": 2
+    },
+    {
+      "id": "secret",
+      "name": "chce kodu, hasła lub danych karty",
+      "weight": 4
+    },
+    {
+      "id": "transfer",
+      "name": "chce pieniędzy",
+      "weight": 3
+    },
+    {
+      "id": "install",
+      "name": "każe zainstalować program lub otworzyć link",
+      "weight": 3
+    },
+    {
+      "id": "profit",
+      "name": "obiecuje łatwy zysk",
+      "weight": 2
+    }
+  ],
+  "listener": {
+    "carried": 10,
+    "remembered": 12,
+    "atOnce": 40,
+    "markedFrom": 0.5
+  },
+  "verdict": {
+    "caution": 2.5,
+    "hangUp": 4.1
+  }
+}

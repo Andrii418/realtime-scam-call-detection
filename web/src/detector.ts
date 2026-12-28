@@ -28,11 +28,7 @@ export async function loadDetector(model: Uint8Array, vocabulary: Vocabulary): P
   };
 }
 
-async function bytesOf(answer: Response): Promise<Uint8Array<ArrayBuffer>> {
-  return new Uint8Array(await answer.arrayBuffer());
-}
-
-async function download(address: string, report: Report): Promise<Uint8Array<ArrayBuffer>> {
+async function download(address: string, report: Report): Promise<ArrayBuffer> {
   const answer = await fetch(address);
   if (!answer.ok) throw new Error(`${address}: ${answer.status}`);
   let bytes = 0;
@@ -43,7 +39,7 @@ async function download(address: string, report: Report): Promise<Uint8Array<Arr
       flow.enqueue(part);
     },
   });
-  return bytesOf(new Response(answer.body!.pipeThrough(counter)));
+  return new Response(answer.body!.pipeThrough(counter)).arrayBuffer();
 }
 
 async function openShelf(): Promise<Cache | undefined> {
@@ -54,11 +50,11 @@ async function openShelf(): Promise<Cache | undefined> {
   }
 }
 
-async function network(report: Report): Promise<Uint8Array<ArrayBuffer>> {
+async function network(report: Report): Promise<ArrayBuffer> {
   const address = `/models/tricks.onnx?${MODELS.version}`;
   const shelf = await openShelf();
   const kept = await shelf?.match(address);
-  if (kept) return bytesOf(kept);
+  if (kept) return kept.arrayBuffer();
   const model = await download(address, report);
   for (const outdated of (await shelf?.keys()) ?? []) await shelf?.delete(outdated);
   await shelf?.put(address, new Response(model)).catch(() => undefined);
@@ -68,5 +64,5 @@ async function network(report: Report): Promise<Uint8Array<ArrayBuffer>> {
 export async function fetchDetector(report: Report): Promise<Score> {
   const vocabulary = fetch(`/models/vocabulary.json?${MODELS.version}`).then((answer) => answer.json() as Promise<Vocabulary>);
   const [model, words] = await Promise.all([network(report), vocabulary]);
-  return loadDetector(model, words);
+  return loadDetector(new Uint8Array(model), words);
 }

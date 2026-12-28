@@ -3,42 +3,50 @@
     {
       "id": "impersonation",
       "name": "podaje się za kogoś",
-      "weight": 1
+      "weight": 1,
+      "reason": "Nazwa banku, policji albo głos „wnuczka” ma uśpić czujność. Przedstawić może się każdy, a numer na ekranie da się podrobić."
     },
     {
       "id": "fear",
       "name": "straszy",
-      "weight": 2
+      "weight": 2,
+      "reason": "Zła wiadomość na początku odbiera spokój. W strachu trudniej zadać proste pytanie."
     },
     {
       "id": "urgency",
       "name": "pogania",
-      "weight": 1
+      "weight": 1,
+      "reason": "Pośpiech ma sprawić, że nie zdążysz nikogo zapytać. Prawdziwy bank i prawdziwa policja poczekają."
     },
     {
       "id": "isolation",
       "name": "odcina od pomocy",
-      "weight": 2
+      "weight": 2,
+      "reason": "Zakaz rozmowy z bliskimi chroni tylko oszusta. Jedno pytanie do rodziny zwykle kończy całą sprawę."
     },
     {
       "id": "secret",
       "name": "chce kodu lub hasła",
-      "weight": 4
+      "weight": 4,
+      "reason": "Kod działa jak podpis. Bank nie prosi przez telefon o kody ani hasła."
     },
     {
       "id": "transfer",
       "name": "chce pieniędzy",
-      "weight": 3
+      "weight": 3,
+      "reason": "Bank nie prosi o przelew na „bezpieczne konto”, a policja nie zbiera kaucji przez telefon."
     },
     {
       "id": "install",
       "name": "każe coś zainstalować",
-      "weight": 3
+      "weight": 3,
+      "reason": "Taki program pokazuje rozmówcy ekran i pozwala klikać za właściciela."
     },
     {
       "id": "profit",
       "name": "kusi łatwym zyskiem",
-      "weight": 2
+      "weight": 2,
+      "reason": "Pewny i szybki zysk nie istnieje. Pierwsza mała wypłata ma zachęcić do dużej wpłaty."
     }
   ],
   "callers": [
@@ -84,5 +92,25 @@
   "verdict": {
     "caution": 2.5,
     "hangUp": 4.1
+  },
+  "states": {
+    "calm": {
+      "word": "Spokojnie",
+      "advice": "Na razie nic podejrzanego.",
+      "ending": "Brzmi zwyczajnie.",
+      "closing": "Nic w tej rozmowie nie przypominało oszustwa. Pewności to nie daje, dlatego kodów, haseł i numeru karty i tak nie podawaj przez telefon."
+    },
+    "caution": {
+      "word": "Uważaj",
+      "advice": "Niczego nie podawaj, nie instaluj i nie przelewaj.",
+      "ending": "Brzmi podejrzanie.",
+      "closing": "Padły zdania, jakich używają oszuści. Zanim cokolwiek zrobisz, sprawdź, kto naprawdę dzwonił."
+    },
+    "hang_up": {
+      "word": "Rozłącz się",
+      "advice": "Tak rozmawiają oszuści. Odłóż słuchawkę i niczego nie rób.",
+      "ending": "Brzmi fałszywie.",
+      "closing": "Tak rozmawiają oszuści. Nie rób nic z tego, o co prosił rozmówca."
+    }
   }
 }

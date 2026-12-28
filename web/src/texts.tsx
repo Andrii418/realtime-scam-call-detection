@@ -1,35 +1,9 @@
 import type { ReactNode } from "react";
+import rules from "./rules.json";
 import type { Step } from "./summary";
 import type { State } from "./verdict";
 
-interface StateTexts {
-  word: string;
-  advice: string;
-  ending: string;
-  closing: string;
-}
-
-export const STATES: Record<State, StateTexts> = {
-  calm: {
-    word: "Spokojnie",
-    advice: "Na razie nic podejrzanego.",
-    ending: "Brzmi zwyczajnie.",
-    closing:
-      "Nic w tej rozmowie nie przypominało oszustwa. Pewności to nie daje, dlatego kodów, haseł i numeru karty i tak nie podawaj przez telefon.",
-  },
-  caution: {
-    word: "Uważaj",
-    advice: "Niczego nie podawaj, nie instaluj i nie przelewaj.",
-    ending: "Brzmi podejrzanie.",
-    closing: "Padły zdania, jakich używają oszuści. Zanim cokolwiek zrobisz, sprawdź, kto naprawdę dzwonił.",
-  },
-  hang_up: {
-    word: "Rozłącz się",
-    advice: "Tak rozmawiają oszuści. Odłóż słuchawkę i niczego nie rób.",
-    ending: "Brzmi fałszywie.",
-    closing: "Tak rozmawiają oszuści. Nie rób nic z tego, o co prosił rozmówca.",
-  },
-};
+type StateTexts = (typeof rules.states)["calm"];
 
 const LISTENING = { word: "Słucham", advice: "Za chwilę pojawią się tu słowa z rozmowy." };
 const SILENCE = { word: "Nie słyszę", advice: "Włącz głośnik i przysuń telefon bliżej." };
@@ -41,23 +15,14 @@ const UNHEARD = {
 
 export function duringCall(state: State, heard: boolean, quiet: boolean): Pick<StateTexts, "word" | "advice"> {
   if (state === "calm" && quiet) return SILENCE;
-  return heard ? STATES[state] : LISTENING;
+  return heard ? rules.states[state] : LISTENING;
 }
 
 export function afterCall(state: State, heard: boolean): Pick<StateTexts, "ending" | "closing"> {
-  return heard ? STATES[state] : UNHEARD;
+  return heard ? rules.states[state] : UNHEARD;
 }
 
-export const REASONS: Record<string, string> = {
-  impersonation: "Nazwa banku, policji albo głos „wnuczka” ma uśpić czujność. Przedstawić może się każdy, a numer na ekranie da się podrobić.",
-  fear: "Zła wiadomość na początku odbiera spokój. W strachu trudniej zadać proste pytanie.",
-  urgency: "Pośpiech ma sprawić, że nie zdążysz nikogo zapytać. Prawdziwy bank i prawdziwa policja poczekają.",
-  isolation: "Zakaz rozmowy z bliskimi chroni tylko oszusta. Jedno pytanie do rodziny zwykle kończy całą sprawę.",
-  secret: "Kod działa jak podpis. Bank nie prosi przez telefon o kody ani hasła.",
-  transfer: "Bank nie prosi o przelew na „bezpieczne konto”, a policja nie zbiera kaucji przez telefon.",
-  install: "Taki program pokazuje rozmówcy ekran i pozwala klikać za właściciela.",
-  profit: "Pewny i szybki zysk nie istnieje. Pierwsza mała wypłata ma zachęcić do dużej wpłaty.",
-};
+export const REASONS = Object.fromEntries(rules.tricks.map(({ id, reason }) => [id, reason]));
 
 export const STEPS: Record<Step, ReactNode> = {
   call_back: "Nie oddzwaniaj na ten numer. Odczekaj pół minuty i ręcznie wybierz numer banku z karty albo numer bliskiej osoby.",

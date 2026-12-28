@@ -1,6 +1,21 @@
+<div align="center">
+
+<img src="web/public/icon.svg" width="72" alt="">
+
 # Ringtrue
 
 **Listens to a phone call and warns, while it is still going on, that the caller may be a scammer.**
+
+[![tests](https://github.com/Andrii418/realtime-scam-call-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/Andrii418/realtime-scam-call-detection/actions/workflows/tests.yml)
+![Python 3.13](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?logo=onnx&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
+</div>
 
 ![The start page, a warning, an alarm and the summary after a call](docs/ringtrue.png)
 
@@ -11,6 +26,8 @@ conversation down and shows one of three states, large enough to read from acros
 The voice draws a mountain horizon as the call goes on, and the colour of the sky is the state. When a call becomes
 suspicious, the sentences that gave the caller away are highlighted and named on the horizon like peaks on a panorama.
 After the call, a summary shows which techniques were used, in which sentences, and what to do next.
+
+![The same call on a phone: the start page, a warning, an alarm and what to do next](docs/phone.png)
 
 A suspicious call can be reported with one button. Reports from the last 30 days become a panorama of their own on the
 start page: every peak is someone scammers pretend to be, and its height is the number of reports.
@@ -47,16 +64,42 @@ one person can send, the server remembers a salted hash of the sender's address 
 
 ## How it is built
 
-| Part | Technology |
+| Part | What it does |
 | --- | --- |
-| [`web`](web) | React and TypeScript, with Vosk and ONNX Runtime compiled to WebAssembly |
-| [`server`](server) | FastAPI and PostgreSQL, collects and counts reports |
-| [`ringtrue`](ringtrue) | PyTorch, prepares the data, trains the model and exports it for the browser |
+| [`ringtrue`](ringtrue) | Python and PyTorch: prepares the data, trains the model, exports it and checks recordings |
+| [`server`](server) | FastAPI and PostgreSQL: collects and counts reports |
+| [`web`](web) | React and TypeScript, with Vosk and ONNX Runtime compiled to WebAssembly: the page |
+
+The rules and the names and explanations of the techniques are kept in Python and written to a file for the page, so both
+judge a call in the same way.
 
 The models are downloaded when someone starts the first call, with visible progress, and stay in the browser, so later
 visits start at once.
 
-## Running
+## Checking a recording
+
+A recording or a transcript of a call can be checked in the terminal. Both models are in the repository, so Python 3.13
+is enough:
+
+```
+pip install -e ".[check]"
+python -m ringtrue.check web/public/calls/bank.mp3
+```
+
+It prints the conversation with the techniques it noticed, the verdict and an explanation. `?` means *Uważaj* and `!`
+means *Rozłącz się*:
+
+```
+0:10 ? niestety tak ktoś właśnie bierze kredyt na pani nazwisko na dwadzieścia tysięcy złotych  [straszy]
+0:17 ? ale ja nie brałam żadnego kredytu
+0:21 ? dlatego dzwonię mamy tylko kilka minut żeby to zatrzymać  [podaje się za kogoś, pogania]
+0:27 ? to co ja mam teraz zrobić
+0:30 ! proszę się nie rozłączać i nikomu nie mówić o tej rozmowie  [odcina od pomocy]
+```
+
+With `--json` the result can be read by another program.
+
+## Running the page
 
 The page needs Node 22:
 
@@ -73,7 +116,7 @@ server creates its table by itself and reads the address of the database from `D
 `postgresql://user:password@localhost:5432/ringtrue`:
 
 ```
-pip install -e .[server]
+pip install -e ".[server]"
 uvicorn server.main:app
 ```
 
@@ -94,7 +137,7 @@ Needs Python 3.13 and these files in `models/`:
   [piper-voices](https://huggingface.co/rhasspy/piper-voices)
 
 ```
-pip install -e .[server,training,dev]
+pip install -e ".[training]"
 python -m ringtrue.vocabulary
 python -m ringtrue.speech
 python -m ringtrue.train
@@ -107,11 +150,22 @@ python -m ringtrue.export
 | `ringtrue.vocabulary` | cuts the language model's vocabulary down to Polish |
 | `ringtrue.speech` | speaks the sentences and writes down what the recogniser hears |
 | `ringtrue.train` | fine-tunes the language model, on a graphics card if there is one |
-| `ringtrue.export` | converts the network and the rules for the browser |
+| `ringtrue.export` | converts the network for the browser and writes the rules |
+| `ringtrue.rules` | writes only the rules and texts for the page |
 | `ringtrue.calls samples` | records the sample calls |
 | `ringtrue.exam samples` | replays whole calls sentence by sentence and shows what was noticed |
 
-Tests: `pytest` and, in `web`, `npm test`. The test that uses a real database runs when `TEST_DATABASE_URL` is set.
+## Tests
+
+```
+pip install -e ".[server,check,dev]"
+pytest
+cd web
+npm test
+```
+
+The test that uses a real database runs when `TEST_DATABASE_URL` is set. Every push runs all tests, also with a real
+database, checks the code style and builds the page.
 
 ## Limits
 

@@ -1,4 +1,3 @@
-import json
 from pathlib import Path
 
 import numpy as np
@@ -8,12 +7,11 @@ import torch
 from onnxruntime.quantization import QuantType, quantize_dynamic
 from onnxruntime.quantization.matmul_nbits_quantizer import MatMulNBitsQuantizer
 
+from ringtrue import rules
 from ringtrue.features import encode, words_of
-from ringtrue.listener import AT_ONCE, CARRIED, MARKED_FROM, REMEMBERED, torch_scorer
-from ringtrue.paths import BUILD, WEB_MODELS, WEB_RULES
+from ringtrue.listener import torch_scorer
+from ringtrue.paths import BUILD, WEB_MODELS
 from ringtrue.train import load_network
-from ringtrue.tricks import CALLERS, NAMES, TRICKS
-from ringtrue.verdict import CAUTION_FROM, HANG_UP_FROM, WEIGHTS
 
 EXAMPLES = (
     "dzień dobry dzwonię z działu bezpieczeństwa banku",
@@ -44,19 +42,9 @@ def to_onnx(network: torch.nn.Module) -> float:
     return packed.stat().st_size / 1e6
 
 
-def write_rules() -> None:
-    rules = {
-        "tricks": [{"id": trick, "name": NAMES[trick], "weight": WEIGHTS[trick]} for trick in TRICKS],
-        "callers": [{"id": caller, "name": name} for caller, name in CALLERS.items()],
-        "listener": {"carried": CARRIED, "remembered": REMEMBERED, "atOnce": AT_ONCE, "markedFrom": MARKED_FROM},
-        "verdict": {"caution": CAUTION_FROM, "hangUp": HANG_UP_FROM},
-    }
-    WEB_RULES.write_text(json.dumps(rules, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
-
 def main() -> None:
     size = to_onnx(load_network())
-    write_rules()
+    rules.main()
     print(f"{size:.1f} MB")
 
 

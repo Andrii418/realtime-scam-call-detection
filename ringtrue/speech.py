@@ -51,6 +51,7 @@ def say(lines: list[str], speaker: str, folder: Path, pace: float = 1.0) -> list
 
 def load(file: Path) -> np.ndarray:
     sound, rate = soundfile.read(file, dtype="float32")
+    sound = sound.mean(axis=1) if sound.ndim > 1 else sound
     return resample_poly(sound, RATE, rate).astype(np.float32) if rate != RATE else sound
 
 

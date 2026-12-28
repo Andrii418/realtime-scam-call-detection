@@ -41,6 +41,40 @@
       "weight": 2
     }
   ],
+  "callers": [
+    {
+      "id": "bank",
+      "name": "Bank"
+    },
+    {
+      "id": "police",
+      "name": "Policja"
+    },
+    {
+      "id": "family",
+      "name": "Rodzina"
+    },
+    {
+      "id": "office",
+      "name": "Urząd"
+    },
+    {
+      "id": "investment",
+      "name": "Doradca inwestycyjny"
+    },
+    {
+      "id": "delivery",
+      "name": "Kurier lub sklep"
+    },
+    {
+      "id": "support",
+      "name": "Pomoc techniczna"
+    },
+    {
+      "id": "other",
+      "name": "Ktoś inny"
+    }
+  ],
   "listener": {
     "carried": 10,
     "remembered": 12,

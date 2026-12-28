@@ -11,6 +11,7 @@
   --poster: "Sofia Sans Condensed Variable", "Arial Narrow", sans-serif;
   --out: cubic-bezier(0.16, 1, 0.3, 1);
   color-scheme: light;
+  scroll-behavior: smooth;
   color: var(--ink);
   background: var(--calm);
   font: 400 19px/1.45 "Atkinson Hyperlegible Next Variable", "Segoe UI", sans-serif;
@@ -38,7 +39,10 @@ ul {
   list-style: none;
 }
 
-button {
+button,
+fieldset {
+  min-width: 0;
+  margin: 0;
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -177,7 +181,14 @@ time {
   background: var(--ink);
 }
 
-.ground button {
+.ground nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.ground button,
+.share button {
   min-height: 56px;
   padding: 0 30px;
   color: var(--text);
@@ -187,9 +198,15 @@ time {
   transition: background 0.5s;
 }
 
-.ground button:hover {
+.ground button:hover,
+.share button:hover {
   color: var(--ink);
   background: #fff;
+}
+
+.ground nav a {
+  padding: 14px 0;
+  font-size: 21px;
 }
 
 .ground time {
@@ -244,31 +261,44 @@ time {
   transition: background 0.2s, color 0.2s, box-shadow 0.2s;
 }
 
-.listen:hover:enabled {
+.listen:hover {
   color: var(--ink);
   background: #fff;
 }
 
-.listen:disabled {
-  color: #b9c6c0;
-  cursor: progress;
-}
-
 .note {
-  max-width: 28em;
-  min-height: calc(1.45em + 13px);
+  max-width: 32em;
+  min-height: 1.45em;
   margin-top: 14px;
 }
 
-.note.loading::after {
-  content: "";
-  display: block;
-  width: 100%;
-  height: 3px;
-  margin-top: 10px;
+.arriving {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 28em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+progress {
+  flex: 1;
+  appearance: none;
+  height: 4px;
+  border: 0;
+  background: rgb(13 26 22 / 0.26);
+}
+
+progress::-webkit-progress-bar {
+  background: none;
+}
+
+progress::-webkit-progress-value {
   background: var(--ink);
-  transform-origin: left;
-  animation: wait 1.8s ease-in-out infinite;
+}
+
+progress::-moz-progress-bar {
+  background: var(--ink);
 }
 
 .examples {
@@ -337,21 +367,89 @@ time {
   opacity: 0.26;
 }
 
-.examples button:hover:enabled .horizon,
+.horizon .near {
+  clip-path: inset(0 calc((1 - var(--drawn)) * 100%) 0 0);
+  transition: clip-path 0.4s linear;
+}
+
+.examples button:hover .horizon,
 .examples button:focus-visible .horizon {
   transform: none;
 }
 
-.examples button:hover:enabled .name .sign {
+.examples button:hover .name .sign {
   transform: translateX(4px);
-}
-
-.examples button:disabled {
-  cursor: progress;
 }
 
 .examples button:focus-visible {
   outline-offset: -4px;
+}
+
+.reports {
+  background: var(--caution);
+}
+
+.reports h2,
+.share h2 {
+  font: 800 clamp(44px, 5.4vw, 92px) / 0.9 var(--poster);
+  letter-spacing: -0.03em;
+}
+
+.reports h2 {
+  padding: clamp(40px, 6vw, 84px) var(--edge) 0;
+}
+
+.reports > p {
+  max-width: 52em;
+  padding: 18px var(--edge) clamp(28px, 4vw, 56px);
+}
+
+.range {
+  display: grid;
+  grid-template-columns: repeat(var(--peaks), minmax(0, 1fr));
+  grid-auto-rows: auto clamp(180px, 34dvh, 340px);
+  overflow: clip;
+}
+
+.range li {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+}
+
+.range li > p {
+  padding: 0 6px 8px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.range b {
+  display: block;
+  margin-bottom: 4px;
+  font: 800 clamp(44px, 4.6vw, 76px) / 0.86 var(--poster);
+}
+
+.range div {
+  position: relative;
+}
+
+.range div::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: calc(var(--height) * 86%);
+  left: calc(50% - 1px);
+  width: 2px;
+  background: currentColor;
+}
+
+.range svg {
+  position: absolute;
+  bottom: 0;
+  left: -50%;
+  width: 200%;
+  height: calc(var(--height) * 86%);
+  fill: var(--ground, var(--ink));
 }
 
 .live {
@@ -523,6 +621,80 @@ mark {
   font: 800 26px/1.08 var(--poster);
 }
 
+.share {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 28px clamp(32px, 6vw, 110px);
+  padding: clamp(32px, 4.6vw, 64px) var(--edge) clamp(36px, 5vw, 72px);
+  color: #fff;
+  background: var(--ink);
+}
+
+.share h2:focus {
+  outline: none;
+}
+
+.share h2 + p {
+  max-width: 26em;
+  margin-top: 18px;
+}
+
+.share fieldset {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 28px;
+  border: 0;
+}
+
+.share legend {
+  padding: 0 0 12px;
+  font-weight: 700;
+}
+
+.share label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  font: 700 clamp(26px, 2.3vw, 34px) / 1 var(--poster);
+  cursor: pointer;
+}
+
+.share input {
+  flex: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.share input:checked {
+  border-width: 7px;
+}
+
+.share form p {
+  max-width: 34em;
+  margin: 20px 0;
+}
+
+.share form p:last-child {
+  margin: 14px 0 0;
+}
+
+.share.sent {
+  --ground: var(--paper);
+  margin-bottom: -1px;
+  padding-bottom: 0;
+}
+
+.share .range {
+  grid-column: 1 / -1;
+  margin: 28px calc(-1 * var(--edge)) 0;
+}
+
 .tricks,
 .record {
   position: relative;
@@ -644,19 +816,6 @@ mark {
   }
 }
 
-@keyframes wait {
-  0% {
-    transform: scaleX(0);
-  }
-  60%,
-  100% {
-    transform: scaleX(1);
-  }
-  100% {
-    opacity: 0;
-  }
-}
-
 @media (max-width: 860px) {
   :root {
     font-size: 18px;
@@ -754,6 +913,17 @@ mark {
     display: none;
   }
 
+  .start .ground {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .ground nav {
+    gap: 16px;
+  }
+
   .ground button {
     flex: 1;
     padding: 0 12px;
@@ -767,8 +937,26 @@ mark {
   }
 
   .closing,
+  .share,
   .tricks > ul > li {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .share fieldset {
+    gap: 12px 16px;
+  }
+
+  .range {
+    grid-template-columns: repeat(min(4, var(--peaks)), minmax(0, 1fr));
+    grid-auto-rows: auto 170px;
+  }
+
+  .range li > p {
+    font-size: 16px;
+  }
+
+  .range li:nth-child(n + 5) > p {
+    padding-top: 26px;
   }
 
   .tricks h3 {
@@ -828,6 +1016,10 @@ mark {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+
   *,
   *::before,
   *::after {

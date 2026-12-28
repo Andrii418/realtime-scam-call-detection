@@ -72,6 +72,15 @@ export function rowsFor(labels: Extent[], rows: number): number[] {
   });
 }
 
+export function summit(seed: number, points = 41): number[] {
+  const middle = (points - 1) / 2;
+  return Array.from({ length: points }, (_, place) => {
+    const near = 1 - Math.abs(place - middle) / middle;
+    const wave = Math.sin(seed * 91.7 + place * 47.3) * 43758.5;
+    return near ** 1.3 * (1 - 0.3 * (wave - Math.floor(wave)) * (1 - near ** 8));
+  });
+}
+
 export function silhouette(heights: number[], width: number, height: number): string {
   const pitch = width / Math.max(1, heights.length - 1);
   const points = heights.map((value, place) => `L${(place * pitch).toFixed(1)} ${(height * (1 - value)).toFixed(1)}`);

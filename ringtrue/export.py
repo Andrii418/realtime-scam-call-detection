@@ -12,7 +12,7 @@ from ringtrue.features import encode, words_of
 from ringtrue.listener import AT_ONCE, CARRIED, MARKED_FROM, REMEMBERED, torch_scorer
 from ringtrue.paths import BUILD, WEB_MODELS, WEB_RULES
 from ringtrue.train import load_network
-from ringtrue.tricks import NAMES, TRICKS
+from ringtrue.tricks import CALLERS, NAMES, TRICKS
 from ringtrue.verdict import CAUTION_FROM, HANG_UP_FROM, WEIGHTS
 
 EXAMPLES = (
@@ -47,6 +47,7 @@ def to_onnx(network: torch.nn.Module) -> float:
 def write_rules() -> None:
     rules = {
         "tricks": [{"id": trick, "name": NAMES[trick], "weight": WEIGHTS[trick]} for trick in TRICKS],
+        "callers": [{"id": caller, "name": name} for caller, name in CALLERS.items()],
         "listener": {"carried": CARRIED, "remembered": REMEMBERED, "atOnce": AT_ONCE, "markedFrom": MARKED_FROM},
         "verdict": {"caution": CAUTION_FROM, "hangUp": HANG_UP_FROM},
     }

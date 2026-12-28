@@ -1,6 +1,8 @@
 import { Wordmark } from "./marks";
 import { Panorama } from "./Panorama";
+import type { Reports } from "./reports";
 import type { Pin, Tape } from "./ridge";
+import { Share } from "./Share";
 import { clock, NAMES, stepsFor, summary } from "./summary";
 import { afterCall, REASONS, STEPS } from "./texts";
 import type { Example, Line } from "./useCall";
@@ -12,12 +14,15 @@ interface Props {
   tape: Tape;
   pins: Pin[];
   example?: Example;
+  reports?: Reports;
+  onReports: (reports: Reports) => void;
   onAgain: () => void;
 }
 
-export function Report({ state, lines, tape, pins, example, onAgain }: Props) {
+export function Report({ state, lines, tape, pins, example, reports, onReports, onAgain }: Props) {
   const found = state === "calm" ? [] : summary(lines);
-  const steps = stepsFor(state, found.map(({ trick }) => trick));
+  const tricks = found.map(({ trick }) => trick);
+  const steps = stepsFor(state, tricks);
   const seconds = tape.levels.length * tape.step;
   const { ending, closing } = afterCall(state, lines.length > 0);
   return (
@@ -44,9 +49,13 @@ export function Report({ state, lines, tape, pins, example, onAgain }: Props) {
         <Panorama tape={tape} pins={pins} state={state} span={Math.max(seconds, 1)} live={false} />
         <footer className="ground">
           <time>{clock(seconds)}</time>
-          <button onClick={onAgain}>Nowa rozmowa</button>
+          <nav>
+            {tricks.length > 0 && <a href="#zgloszenie">Zgłoś</a>}
+            <button onClick={onAgain}>Nowa rozmowa</button>
+          </nav>
         </footer>
       </section>
+      {tricks.length > 0 && <Share {...{ tricks, reports, onReports }} example={Boolean(example)} />}
       {found.length > 0 && (
         <section className="tricks">
           <h2>Sztuczki z tej rozmowy</h2>

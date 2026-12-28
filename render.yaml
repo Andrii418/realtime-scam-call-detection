@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ringtrue-reports
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install ".[server]"
+    startCommand: uvicorn server.main:app --host 0.0.0.0 --port $PORT --no-access-log
+    healthCheckPath: /api/health
+    buildFilter:
+      paths:
+        - server/**
+        - ringtrue/tricks.py
+        - pyproject.toml
+        - render.yaml
+        - .python-version
+    envVars:
+      - key: DATABASE_URL
+        sync: false

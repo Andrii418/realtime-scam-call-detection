@@ -1,7 +1,8 @@
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Live } from "./Live";
-import { spanFor } from "./ridge";
 import { Report } from "./Report";
+import { fetchReports, type Reports } from "./reports";
+import { spanFor } from "./ridge";
 import { pinsFor, worst } from "./summary";
 import { Sky } from "./Sky";
 import { Start } from "./Start";
@@ -13,6 +14,7 @@ const COLOURS: Record<State, string> = { calm: "#c5d5cd", caution: "#f3b90f", ha
 
 export function App() {
   const { phase, problem, example, lines, partial, quiet, tape, begin, finish, again } = useCall();
+  const [reports, setReports] = useState<Reports>();
   const live = phase === "listening";
   const over = phase === "ended";
   const highest = worst(lines);
@@ -21,6 +23,10 @@ export function App() {
   const pins = useMemo(() => pinsFor(lines), [lines]);
   const span = example ? example.seconds + 1 : spanFor(tape.levels.length * tape.step);
   const from = Math.min(1, (pins.at(-1)?.from ?? 0) / span);
+
+  useEffect(() => {
+    fetchReports().then(setReports, () => undefined);
+  }, []);
 
   useEffect(() => {
     document.title = live ? `${word} · Ringtrue` : "Ringtrue";
@@ -41,9 +47,9 @@ export function App() {
           onFinish={finish}
         />
       ) : over ? (
-        <Report {...{ state, lines, tape, pins, example }} onAgain={again} />
+        <Report {...{ state, lines, tape, pins, example, reports }} onReports={setReports} onAgain={again} />
       ) : (
-        <Start phase={phase} problem={problem} onListen={() => begin()} onExample={begin} />
+        <Start {...{ phase, problem, reports }} onListen={() => begin()} onExample={begin} />
       )}
     </div>
   );

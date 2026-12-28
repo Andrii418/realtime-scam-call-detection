@@ -10,3 +10,14 @@ NAMES = {
     "install": "każe coś zainstalować",
     "profit": "kusi łatwym zyskiem",
 }
+
+CALLERS = {
+    "bank": "Bank",
+    "police": "Policja",
+    "family": "Rodzina",
+    "office": "Urząd",
+    "investment": "Doradca inwestycyjny",
+    "delivery": "Kurier lub sklep",
+    "support": "Pomoc techniczna",
+    "other": "Ktoś inny",
+}

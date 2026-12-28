@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import calls from "./calls.json";
-import { Listener, type Heard, type Score } from "./listener";
+import { Listener, type Heard } from "./listener";
+import { firstVisit, loadTools } from "./models";
 import type { Tape } from "./ridge";
 import type { Ears } from "./speech";
 
-export type Phase = "loading" | "failed" | "ready" | "asking" | "listening" | "ended";
+export type Phase = "ready" | "loading" | "asking" | "listening" | "ended";
 export type Example = (typeof calls)[number];
 
 export interface Line extends Heard {
@@ -12,22 +13,9 @@ export interface Line extends Heard {
   to: number;
 }
 
-interface Tools {
-  score: Score;
-  speech: typeof import("./speech");
-}
-
 const QUIET = 0.004;
 const PATIENCE = 8;
 const LAST_LOOK = 2600;
-
-let tools: Promise<Tools> | undefined;
-
-async function prepare(): Promise<Tools> {
-  const [detector, speech] = await Promise.all([import("./detector"), import("./speech")]);
-  const [score] = await Promise.all([detector.fetchDetector(), speech.loadSpeech()]);
-  return { score, speech };
-}
 
 function explain(error: unknown): string {
   if (!navigator.mediaDevices) return "Mikrofon działa tylko na stronie z adresem https albo na tym samym komputerze.";
@@ -41,7 +29,7 @@ function explain(error: unknown): string {
 }
 
 export function useCall() {
-  const [phase, setPhase] = useState<Phase>("loading");
+  const [phase, setPhase] = useState<Phase>("ready");
   const [problem, setProblem] = useState("");
   const [example, setExample] = useState<Example>();
   const [lines, setLines] = useState<Line[]>([]);
@@ -52,14 +40,7 @@ export function useCall() {
   const stop = useRef<() => void>(undefined);
 
   useEffect(() => {
-    tools ??= prepare();
-    tools.then(
-      () => setPhase("ready"),
-      () => {
-        setProblem("Nie udało się wczytać rozpoznawania mowy. Sprawdź połączenie i odśwież stronę.");
-        setPhase("failed");
-      },
-    );
+    if (!firstVisit) loadTools().catch(() => undefined);
   }, []);
 
   useEffect(() => {
@@ -79,8 +60,19 @@ export function useCall() {
     setPartial("");
     setQuiet(false);
     setTape(recorded);
+    setPhase("loading");
+    const context = new AudioContext();
+    void context.resume();
+    const giveUp = (reason: string) => {
+      void context.close();
+      if (!current()) return;
+      setProblem(reason);
+      setPhase("ready");
+    };
+    const tools = await loadTools().catch(() => undefined);
+    if (!tools || !current()) return giveUp("Nie udało się pobrać rozpoznawania mowy. Sprawdź połączenie i spróbuj jeszcze raz.");
+    const { score, speech } = tools;
     setPhase(chosen ? "listening" : "asking");
-    const { score, speech } = await tools!;
     const listener = new Listener(score);
     let work = Promise.resolve();
     let silence = 0;
@@ -109,15 +101,13 @@ export function useCall() {
       }, LAST_LOOK);
     try {
       const end = chosen
-        ? await speech.playCall(`/calls/${chosen.id}.mp3`, ears, over)
-        : await speech.listenToMicrophone(ears);
+        ? await speech.playCall(context, `/calls/${chosen.id}.mp3`, ears, over)
+        : await speech.listenToMicrophone(context, ears);
       if (!current()) return end();
       stop.current = end;
       setPhase("listening");
     } catch (error) {
-      if (!current()) return;
-      setProblem(explain(error));
-      setPhase("ready");
+      giveUp(explain(error));
     }
   }, []);
 

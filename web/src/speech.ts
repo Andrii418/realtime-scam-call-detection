@@ -1,4 +1,5 @@
-import { createModel, type KaldiRecognizer, type Model } from "vosk-browser";
+import { Model, type KaldiRecognizer } from "vosk-browser";
+import type { Report } from "./models";
 
 export interface Ears {
   partial: (text: string) => void;
@@ -6,15 +7,43 @@ export interface Ears {
   sound: (loudness: number, seconds: number) => void;
 }
 
-let loading: Promise<Model> | undefined;
+let model: Model;
+let worker: Worker;
 
-export function loadSpeech(): Promise<Model> {
-  loading ??= createModel("/models/speech/polish.tar.gz", -1);
-  return loading;
+function openModel(): Model {
+  const Plain = window.Worker;
+  window.Worker = class extends Plain {
+    constructor(script: string | URL) {
+      super(`/speech.js#${encodeURIComponent(String(script))}`);
+      worker = this;
+    }
+  };
+  try {
+    return new Model("/models/speech/polish.tar.gz", -1);
+  } finally {
+    window.Worker = Plain;
+  }
+}
+
+export function loadSpeech(report: Report): Promise<void> {
+  model = openModel();
+  const loading = new AbortController();
+  const { signal } = loading;
+  return new Promise((resolve, reject) => {
+    const settle = (loaded: boolean) => {
+      loading.abort();
+      if (loaded) return resolve();
+      worker.terminate();
+      reject(new Error("The speech model did not load"));
+    };
+    model.addEventListener("progress", (event) => report((event as CustomEvent<{ bytes: number }>).detail.bytes), { signal });
+    model.addEventListener("load", (event) => settle((event as CustomEvent<{ result: boolean }>).detail.result), { signal });
+    model.addEventListener("error", () => settle(false), { signal });
+    worker.addEventListener("error", () => settle(false), { signal });
+  });
 }
 
 async function attach(context: AudioContext, source: AudioNode, ears: Ears): Promise<KaldiRecognizer> {
-  const model = await loadSpeech();
   const recogniser = new model.KaldiRecognizer(context.sampleRate);
   recogniser.setWords(true);
   recogniser.on("partialresult", (message) => {
@@ -41,20 +70,24 @@ function release(context: AudioContext, recogniser: KaldiRecognizer): void {
   setTimeout(() => recogniser.remove(), 1500);
 }
 
-export async function listenToMicrophone(ears: Ears): Promise<() => void> {
+export async function listenToMicrophone(context: AudioContext, ears: Ears): Promise<() => void> {
   const stream = await navigator.mediaDevices.getUserMedia({
     audio: { channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: true },
   });
-  const context = new AudioContext();
-  const recogniser = await attach(context, context.createMediaStreamSource(stream), ears);
-  return () => {
-    stream.getTracks().forEach((track) => track.stop());
-    release(context, recogniser);
-  };
+  const switchOff = () => stream.getTracks().forEach((track) => track.stop());
+  try {
+    const recogniser = await attach(context, context.createMediaStreamSource(stream), ears);
+    return () => {
+      switchOff();
+      release(context, recogniser);
+    };
+  } catch (error) {
+    switchOff();
+    throw error;
+  }
 }
 
-export async function playCall(url: string, ears: Ears, ended: () => void): Promise<() => void> {
-  const context = new AudioContext();
+export async function playCall(context: AudioContext, url: string, ears: Ears, ended: () => void): Promise<() => void> {
   const file = await (await fetch(url)).arrayBuffer();
   const source = context.createBufferSource();
   source.buffer = await context.decodeAudioData(file);

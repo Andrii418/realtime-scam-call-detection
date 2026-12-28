@@ -15,6 +15,8 @@
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
+### [Open the website](https://ringtrue-weld.vercel.app)
+
 </div>
 
 ![The start page, a warning, an alarm and the summary after a call](docs/ringtrue.png)
